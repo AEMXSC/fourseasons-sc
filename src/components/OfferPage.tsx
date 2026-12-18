@@ -3,89 +3,31 @@
 /**
  * One offer record on a Four Seasons offer page: the site's own header, title band, hero,
  * introduction, dates and booking bar, built on fourseasons.com's markup and class names so its
- * stylesheet (public/fs) styles it as is. Framed by SC Studio, it shows the draft as the author
- * types (lib/studio.ts); otherwise it shows the record as previewed or published.
+ * stylesheet (public/fs) styles it as is. An offer that includes experiences lists them from the
+ * experience records, so their duration is never typed twice. Framed by SC Studio, it shows the
+ * draft of whichever of its records the author is editing (useStudioGraph).
  */
-import { useEffect, useState } from 'react';
-import { FOOTER_HTML } from '@/lib/footer-html';
 import { LABELS } from '@/lib/labels';
-import { formatDate, formatNights, toOffer, type Locale, type Tier } from '@/lib/offer';
-import { draftFor, isStudioOrigin } from '@/lib/studio';
+import { formatDate, formatNights, toOffer } from '@/lib/offer';
+import { linked, toExperience, toProperty } from '@/lib/records';
+import { Footer, PropertyNav } from './Chrome';
+import type { PageProps } from './types';
+import useStudioGraph, { field } from './useStudioGraph';
 
-/**
- * Universal Editor's markers on an element that shows one field of the record (a JSON pointer under
- * data: `cta/label`). Text is edited in place; any other type is selected and edited in the form.
- */
-const field = (prop: string, label: string, type = 'text') => ({
-  'data-aue-prop': prop, 'data-aue-type': type, 'data-aue-label': label,
-});
-
-interface Props {
-  org: string;
-  site: string;
-  path: string;
-  tier: Tier;
-  locale: Locale;
-  base: string; // the site's origin on this tier, for uploaded images
-  initial: Record<string, unknown> | null;
-}
-
-export default function OfferPage({ org, site, path, tier, locale, base, initial }: Props) {
-  const [data, setData] = useState(initial);
+export default function OfferPage({ org, site, tier, locale, base, root, graph: initial }: PageProps) {
+  const graph = useStudioGraph(org, site, initial);
+  const rec = graph[root];
+  const data = rec?.data ?? null;
+  const path = rec?.path ?? root;
   const t = LABELS[locale];
   const offer = toOffer(data, base);
-
-  useEffect(() => {
-    if (window.parent === window) return undefined;
-    const onMessage = (e: MessageEvent) => {
-      if (e.source !== window.parent || !isStudioOrigin(e.origin, window.location.origin)) return;
-      const draft = draftFor(e.data, org, site, path);
-      if (draft) setData(draft);
-    };
-    window.addEventListener('message', onMessage);
-    window.parent.postMessage({ type: 'structured-content-ready' }, '*'); // carries no data
-    return () => window.removeEventListener('message', onMessage);
-  }, [org, site, path]);
+  const experiences = linked(graph, offer.experiences, 'experience');
+  const firstProperty = experiences.map((x) => graph[toExperience(x.data).property]).find(Boolean);
+  const propertyName = firstProperty ? toProperty(firstProperty.data).name : '';
 
   return (
     <div lang={locale}>
-      <nav aria-label="Top Navigation" className="Navigation Navigation--isPropertyNav">
-        <div className="Navigation-lg nav-lg is-StickExpanded">
-          <div className="Navigation-background">
-            <div className="Navigation-background-blur">
-              <div className="Navigation-topBar">
-                <a className="CTA CTA--text--light Navigation-link" href="https://www.fourseasons.com/find_a_hotel_or_resort/">All Hotels and Resorts</a>
-                <span className="CTA CTA--text--light Navigation-link">{t.language}</span>
-              </div>
-              <div className="Navigation-bar">
-                <a href="https://www.fourseasons.com/" className="Navigation-logoContainer">
-                  <div className="Navigation-logo"><span className="visuallyhidden">Four Seasons</span></div>
-                </a>
-                <div className="Navigation-linksContainer">
-                  <a className="CTA CTA--text--light Navigation-pageName ty-h2" href="https://www.fourseasons.com/toronto/">{t.property}</a>
-                  <div className="Navigation-links">
-                    <div className="Navigation-mainLinksContainer" role="navigation" aria-label="Main Links Navigation">
-                      <ul className="Navigation-mainLinks">
-                        {t.nav.map((label) => (
-                          <li key={label} className="NavigationItem NavigationItem--collapsed NavigationItem--mainLink">
-                            <div className={`NavigationItem-link${label === t.offers ? ' NavigationItem-link--activeCategory' : ''}`}>
-                              <span className="CTA CTA--text--light">{label}</span>
-                            </div>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-                <div className="Navigation-ctaGroup">
-                  <a className="CTA CTA--secondary--light Navigation-cta" href={offer.cta.url || undefined}>{t.checkRates}</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </nav>
-      <div className="Navigation-bodySpacer Navigation-bodySpacer--expanded" />
+      <PropertyNav t={t} propertyName={propertyName} active={t.offers} ctaUrl={offer.cta.url} />
 
       {/* The record, marked as Universal Editor marks content, for SC Studio's bridge (layout.tsx):
           a click in a field's form reveals it here, and the visual editor edits it in place. */}
@@ -172,7 +114,7 @@ export default function OfferPage({ org, site, path, tier, locale, base, initial
             </div>
           </div>
         </div>
-        {offer.included.length > 0 && (
+        {(offer.included.length > 0 || experiences.length > 0) && (
           <div className="BodySection BodySection--light">
             <div className="OfferDetailsList">
               <div className="OfferDetailsList-inclusions">
@@ -185,6 +127,17 @@ export default function OfferPage({ org, site, path, tier, locale, base, initial
                           <div className="Heading BulletedList-heading"><h2 className="Heading-title ty-c1">{t.included}</h2></div>
                           <ul className="BulletedList-list">
                             {offer.included.map((item) => <li key={item} className="BulletedList-item">{item}</li>)}
+                            {experiences.map((x) => {
+                              const e = toExperience(x.data);
+                              return (
+                                // the experience's own record: its draft updates this line as the author types
+                                <li key={x.path} className="BulletedList-item" data-content-path={x.path}>
+                                  <span {...field('title', 'Title')}>{e.title}</span>
+                                  {e.durationMinutes && <>, <span {...field('durationMinutes', 'Duration (minutes)', 'number')}>{e.durationMinutes}</span>{'\u00a0'}min</>}
+                                  {e.schedule && <>, <span {...field('schedule', 'Schedule')}>{e.schedule}</span></>}
+                                </li>
+                              );
+                            })}
                           </ul>
                         </div>
                       </div>
@@ -199,7 +152,7 @@ export default function OfferPage({ org, site, path, tier, locale, base, initial
       </div>
       </div>
 
-      <div dangerouslySetInnerHTML={{ __html: FOOTER_HTML }} />
+      <Footer />
     </div>
   );
 }

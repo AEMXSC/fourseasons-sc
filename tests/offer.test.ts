@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { formatDate, formatNights, isRecordPath, localeOf, recordUrl, splitPath, toOffer } from '../src/lib/offer.ts';
-import { draftFor, isStudioOrigin } from '../src/lib/studio.ts';
+import { draftOf, isStudioOrigin } from '../src/lib/studio.ts';
 
 const base = 'https://main--sc-studio-h6--aemxsc.aem.page';
 
@@ -31,7 +31,7 @@ test('an offer takes the record fields as they are', () => {
   }, base);
   assert.deepEqual(offer, {
     headline: 'Spring escape', body: 'Two nights.', ends: '2027-05-31', minimumStay: 2, included: ['Breakfast', 'Spa credit'],
-    image: { src: 'https://x.test/a.jpeg', alt: 'Suite' }, cta: { label: 'Book now', url: 'https://example.com/book' },
+    image: { src: 'https://x.test/a.jpeg', alt: 'Suite' }, cta: { label: 'Book now', url: 'https://example.com/book' }, experiences: [],
   });
 });
 
@@ -43,7 +43,7 @@ test('an uploaded image is served by the site; unsafe values are dropped, not in
   assert.equal(toOffer({ minimumStay: 0 }, base).minimumStay, null);
   assert.equal(toOffer({ minimumStay: '2' }, base).minimumStay, null);
   assert.deepEqual(toOffer(null, base), {
-    headline: '', body: '', ends: '', minimumStay: null, included: [], image: { src: '', alt: '' }, cta: { label: '', url: '' },
+    headline: '', body: '', ends: '', minimumStay: null, included: [], image: { src: '', alt: '' }, cta: { label: '', url: '' }, experiences: [],
   });
 });
 
@@ -59,13 +59,13 @@ test('dates read as Four Seasons writes them, per locale', () => {
   assert.equal(formatDate('', 'en'), '');
 });
 
-test("only Studio's draft of this very record is taken", () => {
+test("Studio's draft of a record in this site is taken, with its path", () => {
   const msg = { type: 'structured-content', org: 'aemxsc', site: 'sc-studio-h6', path: '/fr/offers/spring', data: { headline: 'x' } };
-  assert.deepEqual(draftFor(msg, 'aemxsc', 'sc-studio-h6', '/fr/offers/spring'), { headline: 'x' });
-  assert.equal(draftFor(msg, 'aemxsc', 'sc-studio-h6', '/offers/spring'), null);
-  assert.equal(draftFor({ ...msg, site: 'other' }, 'aemxsc', 'sc-studio-h6', '/fr/offers/spring'), null);
-  assert.equal(draftFor({ ...msg, data: [] }, 'aemxsc', 'sc-studio-h6', '/fr/offers/spring'), null);
-  assert.equal(draftFor('hello', 'aemxsc', 'sc-studio-h6', '/fr/offers/spring'), null);
+  assert.deepEqual(draftOf(msg, 'aemxsc', 'sc-studio-h6'), { path: '/fr/offers/spring', data: { headline: 'x' } });
+  assert.equal(draftOf({ ...msg, site: 'other' }, 'aemxsc', 'sc-studio-h6'), null);
+  assert.equal(draftOf({ ...msg, data: [] }, 'aemxsc', 'sc-studio-h6'), null);
+  assert.equal(draftOf({ ...msg, path: 3 }, 'aemxsc', 'sc-studio-h6'), null);
+  assert.equal(draftOf('hello', 'aemxsc', 'sc-studio-h6'), null);
 });
 
 test("Studio's origins, and localhost only when the app is local", () => {

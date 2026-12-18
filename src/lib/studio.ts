@@ -12,10 +12,10 @@ const LOCAL = /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 /** Studio's origins, or local Studio when this app runs locally too. */
 export const isStudioOrigin = (origin: string, self: string) => STUDIO.test(origin) || (LOCAL.test(self) && LOCAL.test(origin));
 
-/** The draft's fields when the message is Studio's draft of this very record, else null. */
-export function draftFor(message: unknown, org: string, site: string, path: string): Record<string, unknown> | null {
+/** Studio's draft of any record in this site, with its path, else null. A page applies it to the record it read from that path. */
+export function draftOf(message: unknown, org: string, site: string): { path: string; data: Record<string, unknown> } | null {
   const m = message as { type?: unknown; org?: unknown; site?: unknown; path?: unknown; data?: unknown } | null;
-  if (m?.type !== 'structured-content' || m.org !== org || m.site !== site || m.path !== path) return null;
+  if (m?.type !== 'structured-content' || m.org !== org || m.site !== site || typeof m.path !== 'string') return null;
   if (!m.data || typeof m.data !== 'object' || Array.isArray(m.data)) return null;
-  return m.data as Record<string, unknown>;
+  return { path: m.path, data: m.data as Record<string, unknown> };
 }

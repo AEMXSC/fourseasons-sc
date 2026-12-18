@@ -16,6 +16,22 @@ export interface Labels {
   checkRates: string;
   missing: Record<Tier, string>; // no record on the tier asked for
   language: string;
+  // the property, experience, campaign and guest-app pages
+  overview: string;
+  experiences: string;
+  wellness: string;
+  amenities: string;
+  duration: string;
+  schedule: string;
+  hotel: string;
+  reserve: string;
+  participating: string;
+  featuredOffers: string;
+  campaignEnds: string;
+  appStay: string;
+  appToday: string;
+  appNote: string;
+  missingRecord: Record<Tier, string>;
 }
 
 export const LABELS: Record<Locale, Labels> = {
@@ -31,6 +47,21 @@ export const LABELS: Record<Locale, Labels> = {
     checkRates: 'Check Rates',
     missing: { preview: 'This offer has not been previewed yet.', live: 'This offer has not been published yet.' },
     language: 'English',
+    overview: 'Hotel Overview',
+    experiences: 'Experiences',
+    wellness: 'Wellness Experiences',
+    amenities: 'Amenities',
+    duration: 'Duration',
+    schedule: 'Schedule',
+    hotel: 'Hotel',
+    reserve: 'Reserve',
+    participating: 'Participating Hotels and Resorts',
+    featuredOffers: 'Featured Offers',
+    campaignEnds: 'Through',
+    appStay: 'Your Stay',
+    appToday: 'Today',
+    appNote: 'Guest app: web version of a native screen',
+    missingRecord: { preview: 'This content has not been previewed yet.', live: 'This content has not been published yet.' },
   },
   fr: {
     property: 'Four Seasons Hotel Toronto',
@@ -44,5 +75,20 @@ export const LABELS: Record<Locale, Labels> = {
     checkRates: 'Vérifier les tarifs',
     missing: { preview: 'Cette offre n’a pas encore été prévisualisée.', live: 'Cette offre n’a pas encore été publiée.' },
     language: 'Français',
+    overview: 'Aperçu de l’hôtel',
+    experiences: 'Expériences',
+    wellness: 'Expériences bien-être',
+    amenities: 'Services et équipements',
+    duration: 'Durée',
+    schedule: 'Horaire',
+    hotel: 'Hôtel',
+    reserve: 'Réserver',
+    participating: 'Hôtels et complexes participants',
+    featuredOffers: 'Offres en vedette',
+    campaignEnds: 'Jusqu’au',
+    appStay: 'Votre séjour',
+    appToday: 'Aujourd’hui',
+    appNote: 'Application client : version web d’un écran natif',
+    missingRecord: { preview: 'Ce contenu n’a pas encore été prévisualisé.', live: 'Ce contenu n’a pas encore été publié.' },
   },
 };

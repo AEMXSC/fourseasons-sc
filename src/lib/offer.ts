@@ -15,6 +15,7 @@ export interface Offer {
   minimumStay: number | null; // nights
   included: string[];
   cta: { label: string; url: string };
+  experiences: string[]; // record paths of the experiences the offer includes
 }
 
 /** A record path the app may read: /offers/spring, /fr/offers/spring. No extension, no `..`. */
@@ -24,19 +25,23 @@ export interface Site { org: string; site: string }
 
 // an AEM org or site name: it goes into the record URL, so nothing else gets through
 const NAME = /^[a-z0-9][a-z0-9-]{0,62}$/;
-// an offer record lives under /offers, or under a language folder (/fr/offers)
-const OFFER = /^(\/[a-z]{2})?\/offers(\/|$)/;
+// a record lives in one of the demo's folders, or under a language folder (/fr/offers)
+const RECORD = /^(\/[a-z]{2})?\/(offers|properties|experiences|campaigns|restaurants)(\/|$)/;
 
 /**
  * ?path= as SC Studio fills it: a record path in the default site, or /{org}/{site}{path} to read
- * another site. The prefix is taken only when what follows is an offer path, so /fr/offers/x
+ * another site. The prefix is taken only when what follows is a record folder, so /fr/offers/x
  * stays a French record in the default site.
  */
 export function splitPath(path: string, fallback: Site): Site & { path: string } {
   const [, org = '', site = '', ...rest] = path.split('/');
   const record = `/${rest.join('/')}`;
-  return NAME.test(org) && NAME.test(site) && OFFER.test(record) ? { org, site, path: record } : { ...fallback, path };
+  return NAME.test(org) && NAME.test(site) && RECORD.test(record) ? { org, site, path: record } : { ...fallback, path };
 }
+
+/** A reference field's value: a record path in one of the demo's folders, never a URL. */
+export const isRefPath = (value: unknown): value is string => typeof value === 'string'
+  && isRecordPath(value) && RECORD.test(value) && !/^\/[a-z]{2}\//.test(value);
 
 /** The site's French copies live under /fr (its `locations` sheet); everything else is English. */
 export const localeOf = (path: string): Locale => (/^\/fr(\/|$)/.test(path) ? 'fr' : 'en');
@@ -48,8 +53,11 @@ export const recordUrl = (org: string, site: string, path: string, tier: Tier) =
 
 const text = (v: unknown) => (typeof v === 'string' ? v.trim() : '');
 
+/** A list of reference fields' record paths; anything else is dropped. */
+export const refsOf = (value: unknown): string[] => (Array.isArray(value) ? value.filter(isRefPath) : []);
+
 /** An image field: the standard Image ({ src, alt }) or a URL; an uploaded one (./media_…) is served by the site. */
-function imageOf(value: unknown, base: string): Offer['image'] {
+export function imageOf(value: unknown, base: string): Offer['image'] {
   const img = (value && typeof value === 'object' ? value : { src: value }) as { src?: unknown; alt?: unknown };
   let src = text(img.src);
   if (src.startsWith('./')) src = `${base}${src.slice(1)}`;
@@ -69,6 +77,7 @@ export function toOffer(data: Record<string, unknown> | null | undefined, base: 
     minimumStay: Number.isInteger(d.minimumStay) && (d.minimumStay as number) > 0 ? d.minimumStay as number : null,
     included: Array.isArray(d.included) ? d.included.map(text).filter(Boolean) : [],
     cta: { label: text(cta.label), url: /^https?:\/\//.test(url) ? url : '' },
+    experiences: refsOf(d.experiences),
   };
 }
 

@@ -1,0 +1,99 @@
+/*
+ * The demo's own pieces, on top of fourseasons.com's stylesheets (public/fs): experience cards,
+ * the campaign listing, the hero placeholder (images come from Bynder in the demo) and the guest
+ * app's phone screen. Typography comes from the site's ty-* classes; this file only lays out.
+ */
+
+.fs-heroPlaceholder {
+  height: clamp(120px, 18vw, 280px);
+  width: 100%;
+  background: linear-gradient(160deg, #2e2e2e 0%, #1a1a1a 60%, #111 100%);
+}
+
+/* .fs-section sits on the site's .container, whose own padding rule loads later: win on specificity */
+.fs-section.container { padding-top: 64px; padding-bottom: 24px; }
+.fs-section-title { margin: 0 0 32px; text-align: center; }
+
+.fs-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 32px;
+}
+
+.fs-card { display: flex; flex-direction: column; background: #fff; color: #000; }
+.fs-card-image { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.fs-card-image--empty { background: linear-gradient(160deg, #e9e6e1, #cfc9c0); }
+.fs-card-body { display: grid; gap: 10px; padding: 18px 0 0; }
+.fs-card-tag { color: #666; text-transform: uppercase; letter-spacing: .12em; }
+.fs-card-title { margin: 0; }
+.fs-card-title a { color: inherit; text-decoration: none; }
+.fs-card-title a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.fs-card-meta { display: grid; gap: 4px; margin: 0; border-top: 1px solid #d8d8d8; padding-top: 10px; }
+.fs-card-meta div { display: flex; justify-content: space-between; gap: 12px; }
+.fs-card-meta dt { color: #666; }
+.fs-card-meta dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+.fs-amenities {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 8px 32px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+.fs-amenities li { border-bottom: 1px solid #e4e4e4; padding: 10px 0; }
+
+.fs-campaignProperty + .fs-campaignProperty { margin-top: 56px; }
+.fs-campaignProperty-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 20px; border-bottom: 1px solid #000; padding-bottom: 10px; }
+.fs-campaignProperty-head h3 { margin: 0; }
+.fs-campaignProperty-head a { color: inherit; text-decoration: none; }
+.fs-campaignProperty-head span { color: #666; text-transform: uppercase; letter-spacing: .12em; }
+
+.fs-offerLinks { max-width: 900px; margin: 0 auto; padding: 0; list-style: none; }
+.fs-offerLinks li { border-bottom: 1px solid #e4e4e4; padding: 14px 0; }
+.fs-offerLinks a { color: inherit; }
+
+/* The guest app: one phone-sized screen, labelled as a web version of a native screen. */
+.fs-appStage {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 16px;
+  min-height: 100vh;
+  padding: 32px 16px;
+  background: #ece9e4;
+}
+.fs-phone {
+  width: min(390px, 100%);
+  min-height: 760px;
+  overflow: hidden;
+  border-radius: 36px;
+  background: #fff;
+  box-shadow: 0 24px 60px rgb(0 0 0 / 18%);
+}
+.fs-app-head { display: flex; justify-content: center; padding: 28px 0 22px; background: #000; }
+.fs-app-logo { width: 120px; height: auto; }
+.fs-app-body { padding: 28px 24px; }
+.fs-app-eyebrow { margin: 0 0 6px; color: #666; text-transform: uppercase; letter-spacing: .12em; }
+.fs-app-title { margin: 0 0 28px; }
+.fs-app-section { margin: 0 0 12px; text-transform: uppercase; letter-spacing: .12em; }
+.fs-app-list { margin: 0; padding: 0; list-style: none; }
+.fs-app-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 12px;
+  border-top: 1px solid #e4e4e4;
+  padding: 14px 0;
+}
+.fs-app-time { grid-column: 1 / -1; color: #666; }
+.fs-app-name { font-weight: 600; }
+.fs-app-chip {
+  align-self: center;
+  border: 1px solid #000;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.fs-appNote { margin: 0; color: #555; }
