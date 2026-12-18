@@ -32,6 +32,9 @@ export interface Labels {
   appToday: string;
   appNote: string;
   missingRecord: Record<Tier, string>;
+  gallery: string;
+  inThisOffer: string;
+  moreAt: string; // followed by the hotel's name
 }
 
 export const LABELS: Record<Locale, Labels> = {
@@ -62,6 +65,9 @@ export const LABELS: Record<Locale, Labels> = {
     appToday: 'Today',
     appNote: 'Guest app: web version of a native screen',
     missingRecord: { preview: 'This content has not been previewed yet.', live: 'This content has not been published yet.' },
+    gallery: 'Gallery',
+    inThisOffer: 'Experiences in This Offer',
+    moreAt: 'More Experiences at',
   },
   fr: {
     property: 'Four Seasons Hotel Toronto',
@@ -90,5 +96,8 @@ export const LABELS: Record<Locale, Labels> = {
     appToday: 'Aujourd’hui',
     appNote: 'Application client : version web d’un écran natif',
     missingRecord: { preview: 'Ce contenu n’a pas encore été prévisualisé.', live: 'Ce contenu n’a pas encore été publié.' },
+    gallery: 'Galerie',
+    inThisOffer: 'Expériences incluses dans l’offre',
+    moreAt: 'Autres expériences à',
   },
 };

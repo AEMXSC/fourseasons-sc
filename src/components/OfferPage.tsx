@@ -11,6 +11,7 @@ import { LABELS } from '@/lib/labels';
 import { formatDate, formatNights, toOffer } from '@/lib/offer';
 import { linked, toExperience, toProperty } from '@/lib/records';
 import { Footer, PropertyNav } from './Chrome';
+import RelatedExperiences from './RelatedExperiences';
 import type { PageProps } from './types';
 import useStudioGraph, { field } from './useStudioGraph';
 
@@ -147,6 +148,11 @@ export default function OfferPage({ org, site, tier, locale, base, root, graph: 
                 </div>
               </div>
             </div>
+          </div>
+        )}
+        {experiences.length > 0 && (
+          <div className="BodySection BodySection--light">
+            <RelatedExperiences id="offer-experiences-h" title={t.inThisOffer} recs={experiences} t={t} tier={tier} base={base} />
           </div>
         )}
       </div>

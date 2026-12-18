@@ -6,9 +6,10 @@
  * in SC Studio updates this page as the author types.
  */
 import { LABELS } from '@/lib/labels';
-import { linked, toProperty } from '@/lib/records';
+import { linked, toExperience, toProperty } from '@/lib/records';
 import { Footer, Intro, PropertyNav, TitleHero } from './Chrome';
 import ExperienceCard from './ExperienceCard';
+import Gallery from './Gallery';
 import type { PageProps } from './types';
 import useStudioGraph, { field } from './useStudioGraph';
 
@@ -18,6 +19,10 @@ export default function PropertyPage({ org, site, tier, locale, base, root, grap
   const rec = graph[root];
   const p = toProperty(rec?.data, base);
   const experiences = linked(graph, p.experiences, 'experience');
+  const gallery = [
+    ...(rec ? [{ path: rec.path, ...p.image, caption: p.name }] : []),
+    ...experiences.map((x) => { const e = toExperience(x.data, base); return { path: x.path, ...e.image, caption: e.title }; }),
+  ];
   return (
     <div lang={locale}>
       <PropertyNav t={t} propertyName={p.name} active={t.overview} ctaUrl={p.bookingUrl} />
@@ -33,6 +38,7 @@ export default function PropertyPage({ org, site, tier, locale, base, root, grap
           <div className="BodySection BodySection--dark BodySection--hero-top-padding">
             {p.summary && <Intro fieldProps={field('summary', 'Summary')}>{p.summary}</Intro>}
           </div>
+          <Gallery items={gallery} t={t} />
           {experiences.length > 0 && (
             <section className="fs-section container" aria-labelledby="experiences-h">
               <h2 id="experiences-h" className="fs-section-title ty-h2">{t.experiences}</h2>

@@ -25,7 +25,8 @@ published content. The hero moment: one experience record (Oceanfront Sunrise Yo
   Website · property page (`&view=property`), Guest app (`/app`), Website · experience page;
   `property` · Website · property page, Guest app; `campaign` · Website · campaign. All use
   `https://fourseasons-sc.vercel.app…?tier={tier}&path=/{org}/{site}{path}`.
-- Records have no images yet: in the demo they come from Bynder. Pages show a plain placeholder.
+- Record images are demo stand-ins made with ew-image-studio (Gemini), stored on the site under `/media/fs/`; in the demo the Bynder picker replaces them. A record without an image shows a plain placeholder.
+- Property pages add a gallery of the property's and its experiences' images; offer pages list their experiences as cards; experience pages list the other experiences at the same hotel.
 
 ## How it works
 

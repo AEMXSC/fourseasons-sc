@@ -5,9 +5,10 @@
  * link. Duration, schedule and hotel sit in the site's table list, as the offer page's dates do.
  */
 import { LABELS } from '@/lib/labels';
-import { toExperience, toProperty } from '@/lib/records';
+import { linked, toExperience, toProperty } from '@/lib/records';
 import { Footer, Intro, PropertyNav, TitleHero } from './Chrome';
 import { hrefFor } from './ExperienceCard';
+import RelatedExperiences from './RelatedExperiences';
 import type { PageProps } from './types';
 import useStudioGraph, { field } from './useStudioGraph';
 
@@ -18,6 +19,7 @@ export default function ExperiencePage({ org, site, tier, locale, base, root, gr
   const x = toExperience(rec?.data, base);
   const propertyRec = x.property ? graph[x.property] : undefined;
   const property = toProperty(propertyRec?.data, base);
+  const others = linked(graph, property.experiences, 'experience').filter((e) => e.path !== rec?.path);
   const rows: [string, React.ReactNode][] = [];
   if (x.durationMinutes) rows.push([t.duration, <span key="d"><span {...field('durationMinutes', 'Duration (minutes)', 'number')}>{x.durationMinutes}</span>{' '}min</span>]);
   if (x.schedule) rows.push([t.schedule, <span key="s" {...field('schedule', 'Schedule')}>{x.schedule}</span>]);
@@ -63,6 +65,11 @@ export default function ExperiencePage({ org, site, tier, locale, base, root, gr
               </div>
             )}
           </div>
+          {others.length > 0 && (
+            <div className="BodySection BodySection--light">
+              <RelatedExperiences id="more-experiences-h" title={`${t.moreAt} ${property.name}`} recs={others} t={t} tier={tier} base={base} />
+            </div>
+          )}
         </div>
       </div>
       <Footer />

@@ -97,3 +97,21 @@
   white-space: nowrap;
 }
 .fs-appNote { margin: 0; color: #555; }
+
+/* Gallery: a scroll-snapping strip of the page's record images, full width under the intro. */
+.fs-gallery { padding: 64px 0 24px; }
+.fs-gallery-strip {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  --fs-gallery-inset: max(24px, calc((100vw - 1200px) / 2));
+  padding: 0 var(--fs-gallery-inset) 16px;
+  scroll-padding-inline: var(--fs-gallery-inset); /* snap to the inset, not the edge */
+  scrollbar-width: thin;
+}
+.fs-gallery-strip:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.fs-gallery-item { flex: 0 0 auto; margin: 0; scroll-snap-align: start; }
+.fs-gallery-item img { display: block; height: clamp(220px, 32vw, 440px); aspect-ratio: 3 / 2; object-fit: cover; }
+.fs-gallery-item:first-child img { aspect-ratio: 16 / 9; }
+.fs-gallery-item figcaption { padding-top: 10px; color: inherit; opacity: .75; }
