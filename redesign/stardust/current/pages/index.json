@@ -1,0 +1,1696 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-23T02:27:43.591Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "index",
+  "url": "https://www.fourseasons.com/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-23T02:27:43.591Z",
+  "finalUrl": "https://www.fourseasons.com/",
+  "title": "Four Seasons Hotels and Resorts | Luxury Hotels | Four Seasons",
+  "description": "Discover luxury hotels and resorts worldwide with Four Seasons Hotels and Resorts. Plan your dream vacation, wedding, or business trip in style.",
+  "og": {
+    "title": "Four Seasons Hotels and Resorts | Luxury Hotels | Four Seasons",
+    "description": "Discover luxury hotels and resorts worldwide with Four Seasons Hotels and Resorts. Plan your dream vacation, wedding, or business trip in style.",
+    "image": null,
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "DiscoverFour Seasons"
+    },
+    {
+      "tag": "h2",
+      "text": "YOUR LANA’I STORY STARTS HERE"
+    },
+    {
+      "tag": "h2",
+      "text": "Featured Properties"
+    },
+    {
+      "tag": "h3",
+      "text": "Bora Bora"
+    },
+    {
+      "tag": "h3",
+      "text": "Bora Bora"
+    },
+    {
+      "tag": "h2",
+      "text": "Explore More with Four Seasons"
+    },
+    {
+      "tag": "h2",
+      "text": "The Four Seasons story"
+    },
+    {
+      "tag": "h4",
+      "text": "About"
+    },
+    {
+      "tag": "h4",
+      "text": "Reservations"
+    },
+    {
+      "tag": "h4",
+      "text": "News"
+    },
+    {
+      "tag": "h4",
+      "text": "More"
+    }
+  ],
+  "body": [
+    "Hotels & Resorts",
+    "Residence Rentals",
+    "Residences",
+    "Dining",
+    "Private Jet",
+    "Yachts",
+    "More...Meetings & EventsWinter TravelNew OpeningsMagazineDiscoverShopWeddingsMulti-destination ItinerariesGift CardFour Seasons for Good",
+    "Whether staying for business or leisure, discover our most inspiring properties all around the world.",
+    "Bora Bora@media only screen and (min-width: 0px) { .Image-ratioContainer.Image-g0VPVlG_zpyjbSfS5tcri::after { padding-bottom: calc(100% / 1.7777777777777777); } } @media only screen and (min-width: 701px) { .Image-ratioContainer.Image-g0VPVlG_zpyjbSfS5tcri::after { padding-bottom: calc(100% / 1.7777777777777777); } } @media only screen and (min-width: 961px) { .Image-ratioContainer.Image-g0VPVlG_zpyjbSfS5tcri::after { padding-bottom: calc(100% / 1.7777777777777777); } } @media only screen and (min-width: 1701px) { .Image-ratioContainer.Image-g0VPVlG_zpyjbSfS5tcri::after { padding-bottom: calc(100% / 1.7777777777777777); } } @media only screen and (min-width: px) { .Image-ratioContainer.Image-g0VPVlG_zpyjbSfS5tcri::after { padding-bottom: calc(100% / 1.7777777777777777); } }Lose yourself in a private island paradise, where the waters teem with native fish and colourful coral.View propertyBora BoraLose yourself in a private island paradise, where the waters teem with native fish and colourful coral.",
+    "@media only screen and (min-width: 0px) { .Image-ratioContainer.Image-gUId6GMMtmKxRgs0lCty4::after { padding-bottom: calc(100% / 1.7777777777777777); } } @media only screen and (min-width: 701px) { .Image-ratioContainer.Image-gUId6GMMtmKxRgs0lCty4::after { padding-bottom: calc(100% / 1.7777777777777777); } } @media only screen and (min-width: 961px) { .Image-ratioContainer.Image-gUId6GMMtmKxRgs0lCty4::after { padding-bottom: calc(100% / 1.7777777777777777); } } @media only screen and (min-width: 1701px) { .Image-ratioContainer.Image-gUId6GMMtmKxRgs0lCty4::after { padding-bottom: calc(100% / 1.7777777777777777); } } @media only screen and (min-width: px) { .Image-ratioContainer.Image-gUId6GMMtmKxRgs0lCty4::after { padding-bottom: calc(100% / 1.7777777777777777); } }A World That Knows You by HeartDiscover a world that doesn’t just welcome you – but that truly knows you. Across our global collection of destinations, we invite you to experience a more personal, intuitive level of service and care where every moment is tailored to you.Learn More",
+    "Discover a world that doesn’t just welcome you – but that truly knows you. Across our global collection of destinations, we invite you to experience a more personal, intuitive level of service and care where every moment is tailored to you.",
+    "About Us",
+    "Four Seasons for Good",
+    "Health and Safety",
+    "Careers",
+    "Contact Us",
+    "Request an Invoice",
+    "Find a Reservation",
+    "Email Preferences",
+    "Press Room",
+    "New Openings",
+    "Magazine",
+    "Newsletter",
+    "Shop",
+    "Private Jet",
+    "Yachts",
+    "Residences",
+    "Villa & Residence Rentals",
+    "Gift Cards",
+    "facebook",
+    "instagram",
+    "youtube",
+    "Legal Notice",
+    "Cookie Preferences",
+    "Do Not Sell My Personal Information",
+    "Accessibility Policy",
+    "Modern Slavery Statement",
+    "©Four Seasons Hotels Limited 1997-2026. All Rights Reserved."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "SKIP TO MAIN CONTENT",
+      "href": "#main"
+    },
+    {
+      "label": "DOWNLOAD THE APP",
+      "href": "/mobileapp/"
+    },
+    {
+      "label": "All Hotels and Resorts",
+      "href": "/find_a_hotel_or_resort/"
+    },
+    {
+      "label": "Sign In",
+      "href": null
+    },
+    {
+      "label": "Go to the Four Seasons home page",
+      "href": "/"
+    },
+    {
+      "label": "Hotels & Resorts",
+      "href": "/find_a_hotel_or_resort/"
+    },
+    {
+      "label": "Residence Rentals",
+      "href": "/villa-residence-rentals/"
+    },
+    {
+      "label": "Residences",
+      "href": "/residences/private_residences/"
+    },
+    {
+      "label": "Dining",
+      "href": "/dining/"
+    },
+    {
+      "label": "Private Jet",
+      "href": "https://www.fourseasons.com/privatejet/"
+    },
+    {
+      "label": "Yachts",
+      "href": "https://www.fourseasonsyachts.com/?utm_source=fshr&utm_medium=web&utm_campaign=yachtstopnav"
+    },
+    {
+      "label": "More...",
+      "href": null
+    },
+    {
+      "label": "Check Rates",
+      "href": "https://reservations.fourseasons.com/en?cawConfig.customBooker=true"
+    },
+    {
+      "label": "Go to the Four Seasons home page",
+      "href": null
+    },
+    {
+      "label": "Play or pause video",
+      "href": null
+    },
+    {
+      "label": "Discover new flavours",
+      "href": "/dining/?_s_icmp=home_hero_cta"
+    },
+    {
+      "label": "Find Your Voyage",
+      "href": "https://www.fourseasonsyachts.com/voyages?utm_source=fshr&utm_medium=web&utm_campaign=fsyachtheaderctabox&_s_icmp=home_hero_cta"
+    },
+    {
+      "label": "Find your dream-worthy escape",
+      "href": "https://www.fourseasons.com/winter-travel/?_s_icmp=home_hero_cta"
+    },
+    {
+      "label": "Check in - Check out",
+      "href": null
+    },
+    {
+      "label": "1 Room - 2 Adults",
+      "href": null
+    },
+    {
+      "label": "Check Rates",
+      "href": null
+    },
+    {
+      "label": "All Hotels and Resorts",
+      "href": "/find_a_hotel_or_resort/?_s_icmp=home_hero_icon_menu"
+    },
+    {
+      "label": "Residences",
+      "href": "/residences/private_residences/?_s_icmp=home_hero_icon_menu"
+    },
+    {
+      "label": "Villa & Residence Rentals",
+      "href": "/villa-residence-rentals/?_s_icmp=home_hero_icon_menu"
+    },
+    {
+      "label": "Dining",
+      "href": "/dining/?_s_icmp=home_hero_icon_menu"
+    },
+    {
+      "label": "Private Jet",
+      "href": "https://www.fourseasons.com/privatejet/?_s_icmp=home_hero_icon_menu"
+    },
+    {
+      "label": "Yachts",
+      "href": "https://www.fourseasonsyachts.com?utm_source=fshr&utm_medium=web&utm_campaign=fsyachtsicon&_s_icmp=home_hero_icon_menu"
+    },
+    {
+      "label": "Winter Travel",
+      "href": "/campaigns/corporate/winter-travel/?_s_icmp=home_hero_icon_menu"
+    },
+    {
+      "label": "Discover Now",
+      "href": "https://www.fourseasons.com/lanai/?_s_icmp=hp_hero_takeover_banner_marketing_lanai"
+    },
+    {
+      "label": "Residences",
+      "href": null
+    },
+    {
+      "label": "Hotels and Resorts",
+      "href": null
+    },
+    {
+      "label": "Villa & Residence Rentals",
+      "href": null
+    },
+    {
+      "label": "View all Hotels and Resorts",
+      "href": "/find_a_hotel_or_resort/"
+    },
+    {
+      "label": "View property",
+      "href": "/borabora/"
+    },
+    {
+      "label": "Previous slide",
+      "href": null
+    },
+    {
+      "label": "Next slide",
+      "href": null
+    },
+    {
+      "label": "Learn More",
+      "href": "https://www.fourseasons.com/a-world-that-knows-you-by-heart/"
+    },
+    {
+      "label": "Discover our Story",
+      "href": "/about_four_seasons/"
+    },
+    {
+      "label": "About Us",
+      "href": "https://www.fourseasons.com/about_four_seasons/"
+    },
+    {
+      "label": "Four Seasons for Good",
+      "href": "/landing-pages/corporate/esg/"
+    },
+    {
+      "label": "Health and Safety",
+      "href": "/leadwithcare/"
+    },
+    {
+      "label": "Careers",
+      "href": "https://careers.fourseasons.com"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact-us/"
+    },
+    {
+      "label": "Request an Invoice",
+      "href": "https://www.fourseasons.com/folio-request/"
+    },
+    {
+      "label": "Find a Reservation",
+      "href": "https://reservations.fourseasons.com/find-reservations"
+    },
+    {
+      "label": "Email Preferences",
+      "href": "https://www.fourseasons.com/email-sign-up/"
+    },
+    {
+      "label": "Press Room",
+      "href": "https://press.fourseasons.com/"
+    },
+    {
+      "label": "New Openings",
+      "href": "https://www.fourseasons.com/newopenings/"
+    },
+    {
+      "label": "Magazine",
+      "href": "https://www.fourseasons.com/magazine/"
+    },
+    {
+      "label": "Newsletter",
+      "href": "/email-sign-up/"
+    },
+    {
+      "label": "Shop",
+      "href": "https://shop.fourseasons.com/"
+    },
+    {
+      "label": "Private Jet",
+      "href": "https://www.fourseasons.com/privatejet/"
+    },
+    {
+      "label": "Yachts",
+      "href": "https://www.fourseasonsyachts.com/?utm_source=fshr&utm_medium=web&utm_campaign=yachtsfooter"
+    },
+    {
+      "label": "Residences",
+      "href": "/residences/private_residences/"
+    },
+    {
+      "label": "Villa & Residence Rentals",
+      "href": "/villa-residence-rentals/"
+    },
+    {
+      "label": "Gift Cards",
+      "href": "https://fourseasons.buyatab.com/custom/fourseasons/giftcard/"
+    },
+    {
+      "label": "facebook",
+      "href": "https://www.facebook.com/FourSeasons"
+    },
+    {
+      "label": "instagram",
+      "href": "https://www.instagram.com/fourseasons/"
+    },
+    {
+      "label": "youtube",
+      "href": "https://www.youtube.com/fourseasons"
+    },
+    {
+      "label": "Legal Notice",
+      "href": "/legal/"
+    },
+    {
+      "label": "Cookie Preferences",
+      "href": null
+    },
+    {
+      "label": "Do Not Sell My Personal Information",
+      "href": "/content/fshr/pages/en/do-not-sell-my-personal-information"
+    },
+    {
+      "label": "Accessibility Policy",
+      "href": "/legal/accessibility-policy/"
+    },
+    {
+      "label": "Modern Slavery Statement",
+      "href": "/content/dam/fourseasons/images/web/FSH/PDFs/Four-Seasons-2026-Modern-Slavery-Statement.pdf"
+    },
+    {
+      "label": "Legal Notice",
+      "href": "https://www.fourseasons.com/legal/"
+    },
+    {
+      "label": "Cookie Preferences",
+      "href": null
+    },
+    {
+      "label": "Agree",
+      "href": null
+    }
+  ],
+  "links": [
+    "https://www.fourseasons.com/#main",
+    "https://www.fourseasons.com/mobileapp/",
+    "https://www.fourseasons.com/find_a_hotel_or_resort/",
+    "https://reservations.fourseasons.com/profile",
+    "https://www.fourseasons.com/",
+    "https://www.fourseasons.com/fr/",
+    "https://www.fourseasons.com/de/",
+    "https://www.fourseasons.com/es/",
+    "https://www.fourseasons.com/es-es/",
+    "https://www.fourseasons.com/zh/",
+    "https://www.fourseasons.com/ar/",
+    "https://www.fourseasons.com/jp/",
+    "https://www.fourseasons.com/ru/",
+    "https://www.fourseasons.com/zh_hant/",
+    "https://www.fourseasons.com/br/",
+    "https://www.fourseasons.com/pt/",
+    "https://www.fourseasons.com/it/",
+    "https://www.fourseasons.com/kr/",
+    "https://www.fourseasons.com/tr/",
+    "https://www.fourseasons.com/villa-residence-rentals/",
+    "https://www.fourseasons.com/residences/private_residences/",
+    "https://www.fourseasons.com/dining/",
+    "https://www.fourseasons.com/privatejet/",
+    "https://www.fourseasonsyachts.com/?utm_source=fshr&utm_medium=web&utm_campaign=yachtstopnav",
+    "https://www.fourseasons.com/meetings_and_events/",
+    "https://www.fourseasons.com/campaigns/corporate/winter-travel/",
+    "https://www.fourseasons.com/newopenings/",
+    "https://www.fourseasons.com/magazine/",
+    "https://www.fourseasons.com/discover/",
+    "https://shop.fourseasons.com/",
+    "https://www.fourseasons.com/weddings/",
+    "https://www.fourseasons.com/exclusive-itineraries/",
+    "https://fourseasons.buyatab.com/custom/fourseasons/giftcard",
+    "https://www.fourseasons.com/esg/",
+    "https://reservations.fourseasons.com/en?cawConfig.customBooker=true",
+    "https://www.fourseasons.com/content/fshr/pages/en/mobileapp.html",
+    "https://www.fourseasons.com/dining/discover-dining/",
+    "https://www.fourseasons.com/dining/award-winning-dining/",
+    "https://www.fourseasons.com/dining/breakfast/",
+    "https://www.fourseasons.com/dining/wellness/",
+    "https://www.fourseasons.com/dining/chinese-cuisine/",
+    "https://www.fourseasons.com/dining/hotel-bars/",
+    "https://www.fourseasons.com/dining/festive/",
+    "https://www.fourseasons.com/campaigns/corporate/winter-travel/americas/",
+    "https://www.fourseasons.com/campaigns/corporate/winter-travel/europe-middle-east-africa/",
+    "https://www.fourseasons.com/campaigns/corporate/winter-travel/asia-pacific/",
+    "https://www.fourseasons.com/campaigns/corporate/winter-travel/premier-suites-villas/",
+    "https://www.fourseasons.com/privatejet/campaigns/upcoming-departures/",
+    "https://www.fourseasonsyachts.com/",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/abudhabi?_s_sit=hotels%20and%20resorts|header%20search%20bar|abudhabi&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/alexandria?_s_sit=hotels%20and%20resorts|header%20search%20bar|alexandria&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/amaalaredsea?_s_sit=hotels%20and%20resorts|header%20search%20bar|amaalaredsea&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/amman?_s_sit=hotels%20and%20resorts|header%20search%20bar|amman&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/anguilla?_s_sit=hotels%20and%20resorts|header%20search%20bar|anguilla&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/athens?_s_sit=hotels%20and%20resorts|header%20search%20bar|athens&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/atlanta?_s_sit=hotels%20and%20resorts|header%20search%20bar|atlanta&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/austin?_s_sit=hotels%20and%20resorts|header%20search%20bar|austin&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/oceanclub?_s_sit=hotels%20and%20resorts|header%20search%20bar|oceanclub&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/bahrain?_s_sit=hotels%20and%20resorts|header%20search%20bar|bahrain&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/baku?_s_sit=hotels%20and%20resorts|header%20search%20bar|baku&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/jimbaranbay?_s_sit=hotels%20and%20resorts|header%20search%20bar|jimbaranbay&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/sayan?_s_sit=hotels%20and%20resorts|header%20search%20bar|sayan&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/baltimore?_s_sit=hotels%20and%20resorts|header%20search%20bar|baltimore&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/bangkok?_s_sit=hotels%20and%20resorts|header%20search%20bar|bangkok&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/beijing?_s_sit=hotels%20and%20resorts|header%20search%20bar|beijing&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/beirut?_s_sit=hotels%20and%20resorts|header%20search%20bar|beirut&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/bengaluru?_s_sit=hotels%20and%20resorts|header%20search%20bar|bengaluru&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/bogota?_s_sit=hotels%20and%20resorts|header%20search%20bar|bogota&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/casamedina?_s_sit=hotels%20and%20resorts|header%20search%20bar|casamedina&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/borabora?_s_sit=hotels%20and%20resorts|header%20search%20bar|borabora&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/boston?_s_sit=hotels%20and%20resorts|header%20search%20bar|boston&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/onedalton?_s_sit=hotels%20and%20resorts|header%20search%20bar|onedalton&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/budapest?_s_sit=hotels%20and%20resorts|header%20search%20bar|budapest&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/buenosaires?_s_sit=hotels%20and%20resorts|header%20search%20bar|buenosaires&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/cabodelsol?_s_sit=hotels%20and%20resorts|header%20search%20bar|cabodelsol&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/eastcape?_s_sit=hotels%20and%20resorts|header%20search%20bar|eastcape&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/caironp?_s_sit=hotels%20and%20resorts|header%20search%20bar|caironp&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/cairofr?_s_sit=hotels%20and%20resorts|header%20search%20bar|cairofr&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/cartagena?_s_sit=hotels%20and%20resorts|header%20search%20bar|cartagena&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/casablanca?_s_sit=hotels%20and%20resorts|header%20search%20bar|casablanca&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/chiangmai?_s_sit=hotels%20and%20resorts|header%20search%20bar|chiangmai&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/chicago?_s_sit=hotels%20and%20resorts|header%20search%20bar|chicago&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/costarica?_s_sit=hotels%20and%20resorts|header%20search%20bar|costarica&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/dalian?_s_sit=hotels%20and%20resorts|header%20search%20bar|dalian&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/denver?_s_sit=hotels%20and%20resorts|header%20search%20bar|denver&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/doha?_s_sit=hotels%20and%20resorts|header%20search%20bar|doha&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/thepearlqatar?_s_sit=hotels%20and%20resorts|header%20search%20bar|thepearlqatar&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/dominicanrepublic?_s_sit=hotels%20and%20resorts|header%20search%20bar|dominicanrepublic&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/dubaijb?_s_sit=hotels%20and%20resorts|header%20search%20bar|dubaijb&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/dubaidifc?_s_sit=hotels%20and%20resorts|header%20search%20bar|dubaidifc&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/florence?_s_sit=hotels%20and%20resorts|header%20search%20bar|florence&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/fortlauderdale?_s_sit=hotels%20and%20resorts|header%20search%20bar|fortlauderdale&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/capferrat?_s_sit=hotels%20and%20resorts|header%20search%20bar|capferrat&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/geneva?_s_sit=hotels%20and%20resorts|header%20search%20bar|geneva&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/goldentriangle?_s_sit=hotels%20and%20resorts|header%20search%20bar|goldentriangle&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/gstaad?_s_sit=hotels%20and%20resorts|header%20search%20bar|gstaad&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/guangzhou?_s_sit=hotels%20and%20resorts|header%20search%20bar|guangzhou&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/hampshire?_s_sit=hotels%20and%20resorts|header%20search%20bar|hampshire&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/hangzhoucentre?_s_sit=hotels%20and%20resorts|header%20search%20bar|hangzhoucentre&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/hangzhou?_s_sit=hotels%20and%20resorts|header%20search%20bar|hangzhou&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/hualalai?_s_sit=hotels%20and%20resorts|header%20search%20bar|hualalai&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/lanai?_s_sit=hotels%20and%20resorts|header%20search%20bar|lanai&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/maui?_s_sit=hotels%20and%20resorts|header%20search%20bar|maui&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/oahu?_s_sit=hotels%20and%20resorts|header%20search%20bar|oahu&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/hoian?_s_sit=hotels%20and%20resorts|header%20search%20bar|hoian&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/hongkong?_s_sit=hotels%20and%20resorts|header%20search%20bar|hongkong&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/houston?_s_sit=hotels%20and%20resorts|header%20search%20bar|houston&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/istanbul?_s_sit=hotels%20and%20resorts|header%20search%20bar|istanbul&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/bosphorus?_s_sit=hotels%20and%20resorts|header%20search%20bar|bosphorus&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/jacksonhole?_s_sit=hotels%20and%20resorts|header%20search%20bar|jacksonhole&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/jakarta?_s_sit=hotels%20and%20resorts|header%20search%20bar|jakarta&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/johannesburg?_s_sit=hotels%20and%20resorts|header%20search%20bar|johannesburg&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/kohsamui?_s_sit=hotels%20and%20resorts|header%20search%20bar|kohsamui&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/kualalumpur?_s_sit=hotels%20and%20resorts|header%20search%20bar|kualalumpur&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/kuwait?_s_sit=hotels%20and%20resorts|header%20search%20bar|kuwait&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/kyoto?_s_sit=hotels%20and%20resorts|header%20search%20bar|kyoto&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/langkawi?_s_sit=hotels%20and%20resorts|header%20search%20bar|langkawi&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/lasvegas?_s_sit=hotels%20and%20resorts|header%20search%20bar|lasvegas&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/lisbon?_s_sit=hotels%20and%20resorts|header%20search%20bar|lisbon&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/london?_s_sit=hotels%20and%20resorts|header%20search%20bar|london&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/towerbridge?_s_sit=hotels%20and%20resorts|header%20search%20bar|towerbridge&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/losangeles?_s_sit=hotels%20and%20resorts|header%20search%20bar|losangeles&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/beverlywilshire?_s_sit=hotels%20and%20resorts|header%20search%20bar|beverlywilshire&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/westlakevillage?_s_sit=hotels%20and%20resorts|header%20search%20bar|westlakevillage&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/macau?_s_sit=hotels%20and%20resorts|header%20search%20bar|macau&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/grandsuitesmacau?_s_sit=hotels%20and%20resorts|header%20search%20bar|grandsuitesmacau&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/madinah?_s_sit=hotels%20and%20resorts|header%20search%20bar|madinah&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/madrid?_s_sit=hotels%20and%20resorts|header%20search%20bar|madrid&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/maldiveskh?_s_sit=hotels%20and%20resorts|header%20search%20bar|maldiveskh&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/maldiveslg?_s_sit=hotels%20and%20resorts|header%20search%20bar|maldiveslg&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/maldivesvoavah?_s_sit=hotels%20and%20resorts|header%20search%20bar|maldivesvoavah&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/mallorca?_s_sit=hotels%20and%20resorts|header%20search%20bar|mallorca&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/marrakech?_s_sit=hotels%20and%20resorts|header%20search%20bar|marrakech&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/mauritius?_s_sit=hotels%20and%20resorts|header%20search%20bar|mauritius&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/megeve?_s_sit=hotels%20and%20resorts|header%20search%20bar|megeve&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/mexico?_s_sit=hotels%20and%20resorts|header%20search%20bar|mexico&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/miami?_s_sit=hotels%20and%20resorts|header%20search%20bar|miami&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/surfside?_s_sit=hotels%20and%20resorts|header%20search%20bar|surfside&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/milan?_s_sit=hotels%20and%20resorts|header%20search%20bar|milan&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/minneapolis?_s_sit=hotels%20and%20resorts|header%20search%20bar|minneapolis&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/montreal?_s_sit=hotels%20and%20resorts|header%20search%20bar|montreal&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/mumbai?_s_sit=hotels%20and%20resorts|header%20search%20bar|mumbai&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/mykonos?_s_sit=hotels%20and%20resorts|header%20search%20bar|mykonos&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/napavalley?_s_sit=hotels%20and%20resorts|header%20search%20bar|napavalley&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/naplesbeachclub?_s_sit=hotels%20and%20resorts|header%20search%20bar|naplesbeachclub&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/nashville?_s_sit=hotels%20and%20resorts|header%20search%20bar|nashville&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/nevis?_s_sit=hotels%20and%20resorts|header%20search%20bar|nevis&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/neworleans?_s_sit=hotels%20and%20resorts|header%20search%20bar|neworleans&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/newyork?_s_sit=hotels%20and%20resorts|header%20search%20bar|newyork&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/newyorkdowntown?_s_sit=hotels%20and%20resorts|header%20search%20bar|newyorkdowntown&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/orlando?_s_sit=hotels%20and%20resorts|header%20search%20bar|orlando&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/osaka?_s_sit=hotels%20and%20resorts|header%20search%20bar|osaka&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/explorerpalau?_s_sit=hotels%20and%20resorts|header%20search%20bar|explorerpalau&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/palmbeach?_s_sit=hotels%20and%20resorts|header%20search%20bar|palmbeach&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/siliconvalley?_s_sit=hotels%20and%20resorts|header%20search%20bar|siliconvalley&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/paris?_s_sit=hotels%20and%20resorts|header%20search%20bar|paris&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/philadelphia?_s_sit=hotels%20and%20resorts|header%20search%20bar|philadelphia&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/prague?_s_sit=hotels%20and%20resorts|header%20search%20bar|prague&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/puertorico?_s_sit=hotels%20and%20resorts|header%20search%20bar|puertorico&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/naviva?_s_sit=hotels%20and%20resorts|header%20search%20bar|naviva&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/puntamita?_s_sit=hotels%20and%20resorts|header%20search%20bar|puntamita&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/rabat?_s_sit=hotels%20and%20resorts|header%20search%20bar|rabat&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/redseashuraisland?_s_sit=hotels%20and%20resorts|header%20search%20bar|redseashuraisland&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/riyadh?_s_sit=hotels%20and%20resorts|header%20search%20bar|riyadh&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/northsandiego?_s_sit=hotels%20and%20resorts|header%20search%20bar|northsandiego&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/sanfrancisco?_s_sit=hotels%20and%20resorts|header%20search%20bar|sanfrancisco&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/embarcadero?_s_sit=hotels%20and%20resorts|header%20search%20bar|embarcadero&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/santabarbara?_s_sit=hotels%20and%20resorts|header%20search%20bar|santabarbara&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/santafe?_s_sit=hotels%20and%20resorts|header%20search%20bar|santafe&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/scottsdale?_s_sit=hotels%20and%20resorts|header%20search%20bar|scottsdale&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/seattle?_s_sit=hotels%20and%20resorts|header%20search%20bar|seattle&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/seoul?_s_sit=hotels%20and%20resorts|header%20search%20bar|seoul&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/serengeti?_s_sit=hotels%20and%20resorts|header%20search%20bar|serengeti&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/seychelles?_s_sit=hotels%20and%20resorts|header%20search%20bar|seychelles&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/seychellesdesroches?_s_sit=hotels%20and%20resorts|header%20search%20bar|seychellesdesroches&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/sharmelsheikh?_s_sit=hotels%20and%20resorts|header%20search%20bar|sharmelsheikh&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/shenzhen?_s_sit=hotels%20and%20resorts|header%20search%20bar|shenzhen&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/singapore?_s_sit=hotels%20and%20resorts|header%20search%20bar|singapore&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/stlouis?_s_sit=hotels%20and%20resorts|header%20search%20bar|stlouis&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/suzhou?_s_sit=hotels%20and%20resorts|header%20search%20bar|suzhou&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/sydney?_s_sit=hotels%20and%20resorts|header%20search%20bar|sydney&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/tamarindo?_s_sit=hotels%20and%20resorts|header%20search%20bar|tamarindo&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/taormina?_s_sit=hotels%20and%20resorts|header%20search%20bar|taormina&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/tianjin?_s_sit=hotels%20and%20resorts|header%20search%20bar|tianjin&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/tokyo?_s_sit=hotels%20and%20resorts|header%20search%20bar|tokyo&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/otemachi?_s_sit=hotels%20and%20resorts|header%20search%20bar|otemachi&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/toronto?_s_sit=hotels%20and%20resorts|header%20search%20bar|toronto&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/tunis?_s_sit=hotels%20and%20resorts|header%20search%20bar|tunis&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/vail?_s_sit=hotels%20and%20resorts|header%20search%20bar|vail&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/venice?_s_sit=hotels%20and%20resorts|header%20search%20bar|venice&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/washington?_s_sit=hotels%20and%20resorts|header%20search%20bar|washington&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/whistler?_s_sit=hotels%20and%20resorts|header%20search%20bar|whistler&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/abudhabi?_s_sit=private%20residences|header%20search%20bar|abudhabi&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/abu-dhabi-at-saadiyat-beach?_s_sit=private%20residences|header%20search%20bar|abu-dhabi-at-saadiyat-beach&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/triple-bay?_s_sit=private%20residences|header%20search%20bar|triple-bay&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/anguilla?_s_sit=private%20residences|header%20search%20bar|anguilla&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/austin?_s_sit=private%20residences|header%20search%20bar|austin&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/oceanclub?_s_sit=private%20residences|header%20search%20bar|oceanclub&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/bahrain-bay?_s_sit=private%20residences|header%20search%20bar|bahrain-bay&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/baltimore?_s_sit=private%20residences|header%20search%20bar|baltimore&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/bangkok?_s_sit=private%20residences|header%20search%20bar|bangkok&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/beijing?_s_sit=private%20residences|header%20search%20bar|beijing&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/belize?_s_sit=private%20residences|header%20search%20bar|belize&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/bengaluru?_s_sit=private%20residences|header%20search%20bar|bengaluru&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/boston?_s_sit=private%20residences|header%20search%20bar|boston&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/cabodelsol?_s_sit=private%20residences|header%20search%20bar|cabodelsol&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/cartagena?_s_sit=private%20residences|header%20search%20bar|cartagena&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/charleston?_s_sit=private%20residences|header%20search%20bar|charleston&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/cherrycreek?_s_sit=private%20residences|header%20search%20bar|cherrycreek&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/coconut-grove?_s_sit=private%20residences|header%20search%20bar|coconut-grove&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/costarica?_s_sit=private%20residences|header%20search%20bar|costarica&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/deer-valley?_s_sit=private%20residences|header%20search%20bar|deer-valley&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/denver?_s_sit=private%20residences|header%20search%20bar|denver&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/tropicalia?_s_sit=private%20residences|header%20search%20bar|tropicalia&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/dubai-at-jumeirah?_s_sit=private%20residences|header%20search%20bar|dubai-at-jumeirah&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/dubaidifc?_s_sit=private%20residences|header%20search%20bar|dubaidifc&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/fortlauderdale?_s_sit=private%20residences|header%20search%20bar|fortlauderdale&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/hangzhou?_s_sit=private%20residences|header%20search%20bar|hangzhou&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/hoian?_s_sit=private%20residences|header%20search%20bar|hoian&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/houston?_s_sit=private%20residences|header%20search%20bar|houston&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/istanbul?_s_sit=private%20residences|header%20search%20bar|istanbul&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/jacksonhole?_s_sit=private%20residences|header%20search%20bar|jacksonhole&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/jacksonville?_s_sit=private%20residences|header%20search%20bar|jacksonville&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/jakarta?_s_sit=private%20residences|header%20search%20bar|jakarta&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/jeddah-at-the-corniche?_s_sit=private%20residences|header%20search%20bar|jeddah-at-the-corniche&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/kohsamui?_s_sit=private%20residences|header%20search%20bar|kohsamui&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/kualalumpur?_s_sit=private%20residences|header%20search%20bar|kualalumpur&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/kyoto?_s_sit=private%20residences|header%20search%20bar|kyoto&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/lake-austin?_s_sit=private%20residences|header%20search%20bar|lake-austin&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/las-vegas?_s_sit=private%20residences|header%20search%20bar|las-vegas&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/london_20_grosvenor_square?_s_sit=private%20residences|header%20search%20bar|london_20_grosvenor_square&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/los_angeles_residences?_s_sit=private%20residences|header%20search%20bar|los_angeles_residences&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/eastcape?_s_sit=private%20residences|header%20search%20bar|eastcape&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/madrid?_s_sit=private%20residences|header%20search%20bar|madrid&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/marrakech?_s_sit=private%20residences|header%20search%20bar|marrakech&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/mauritius?_s_sit=private%20residences|header%20search%20bar|mauritius&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/miami?_s_sit=private%20residences|header%20search%20bar|miami&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/surfside?_s_sit=private%20residences|header%20search%20bar|surfside&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/minneapolis?_s_sit=private%20residences|header%20search%20bar|minneapolis&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/montreal?_s_sit=private%20residences|header%20search%20bar|montreal&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/mumbai?_s_sit=private%20residences|header%20search%20bar|mumbai&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/napavalley?_s_sit=private%20residences|header%20search%20bar|napavalley&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/naplesbeachclub?_s_sit=private%20residences|header%20search%20bar|naplesbeachclub&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/nashville?_s_sit=private%20residences|header%20search%20bar|nashville&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/nevis?_s_sit=private%20residences|header%20search%20bar|nevis&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/madinaty?_s_sit=private%20residences|header%20search%20bar|madinaty&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/new-orleans?_s_sit=private%20residences|header%20search%20bar|new-orleans&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/newyorkdowntown?_s_sit=private%20residences|header%20search%20bar|newyorkdowntown&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/onedalton?_s_sit=private%20residences|header%20search%20bar|onedalton&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/orlando-florian-park?_s_sit=private%20residences|header%20search%20bar|orlando-florian-park&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/puertorico?_s_sit=private%20residences|header%20search%20bar|puertorico&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/puntamita?_s_sit=private%20residences|header%20search%20bar|puntamita&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/the-pearl-qatar?_s_sit=private%20residences|header%20search%20bar|the-pearl-qatar&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/redseashuraisland?_s_sit=private%20residences|header%20search%20bar|redseashuraisland&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/sanfrancisco?_s_sit=private%20residences|header%20search%20bar|sanfrancisco&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/706-mission-san-francisco?_s_sit=private%20residences|header%20search%20bar|706-mission-san-francisco&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/seattle?_s_sit=private%20residences|header%20search%20bar|seattle&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/seaway?_s_sit=private%20residences|header%20search%20bar|seaway&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/seychelles?_s_sit=private%20residences|header%20search%20bar|seychelles&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/seychellesdesroches?_s_sit=private%20residences|header%20search%20bar|seychellesdesroches&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/sharmelsheikh?_s_sit=private%20residences|header%20search%20bar|sharmelsheikh&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/tamarindo?_s_sit=private%20residences|header%20search%20bar|tamarindo&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/telluride?_s_sit=private%20residences|header%20search%20bar|telluride&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/the-park-gstaad?_s_sit=private%20residences|header%20search%20bar|the-park-gstaad&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/toronto?_s_sit=private%20residences|header%20search%20bar|toronto&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/vail?_s_sit=private%20residences|header%20search%20bar|vail&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/washington-dc?_s_sit=private%20residences|header%20search%20bar|washington-dc&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/whistler?_s_sit=private%20residences|header%20search%20bar|whistler&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/anguilla/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|anguilla&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/oceanclub/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|oceanclub&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/jimbaranbay/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|jimbaranbay&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/borabora/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|borabora&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/chiangmai/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|chiangmai&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/costarica/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|costarica&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/thepearlqatar/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|thepearlqatar&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/fortlauderdale/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|fortlauderdale&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/capferrat/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|capferrat&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/hangzhou/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|hangzhou&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/hoian/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|hoian&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/houston/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|houston&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/jacksonhole/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|jacksonhole&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/kohsamui/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|kohsamui&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/kualalumpur/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|kualalumpur&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/kyoto/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|kyoto&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/towerbridge/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|towerbridge&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/cabodelsol/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|cabodelsol&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/eastcape/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|eastcape&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/maldiveslg/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|maldiveslg&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/maldivesvoavah/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|maldivesvoavah&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/mauritius/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|mauritius&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/surfside/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|surfside&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/napavalley/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|napavalley&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/nevis/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|nevis&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/philadelphia/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|philadelphia&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/puertorico/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|puertorico&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/puntamita/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|puntamita&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/northsandiego/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|northsandiego&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/seychelles/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|seychelles&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/seychellesdesroches/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|seychellesdesroches&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/sharmelsheikh/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|sharmelsheikh&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/tamarindo/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|tamarindo&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/vail/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|vail&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/whistler/villa-residence-rentals?_s_sit=private%20retreats|header%20search%20bar|whistler&c=t",
+    "https://www.fourseasons.com/dining/?_s_icmp=home_hero_cta",
+    "https://www.fourseasons.com/content/fshr/pages/en/privatejet/journeys/african-wonders?_s_sit=private%20jet|header%20search%20bar|african-wonders&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/privatejet/journeys/ancient-explorer?_s_sit=private%20jet|header%20search%20bar|ancient-explorer&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/privatejet/journeys/asia-unveiled?_s_sit=private%20jet|header%20search%20bar|asia-unveiled&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/privatejet/journeys/coastlines-and-culture?_s_sit=private%20jet|header%20search%20bar|coastlines-and-culture&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/privatejet/journeys/grand-horizons?_s_sit=private%20jet|header%20search%20bar|grand-horizons&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/privatejet/journeys/international-intrigue?_s_sit=private%20jet|header%20search%20bar|international-intrigue&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/privatejet/journeys/new-world-icons?_s_sit=private%20jet|header%20search%20bar|new-world-icons&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/privatejet/journeys/timeless-encounters?_s_sit=private%20jet|header%20search%20bar|timeless-encounters&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/privatejet/journeys/uncharted-discovery?_s_sit=private%20jet|header%20search%20bar|uncharted-discovery&c=t",
+    "https://www.fourseasons.com/content/fshr/pages/en/privatejet/journeys/world-of-adventures?_s_sit=private%20jet|header%20search%20bar|world-of-adventures&c=t",
+    "https://www.fourseasons.com/privatejet/journeys/find-your-trip/",
+    "https://www.fourseasonsyachts.com/voyages?utm_source=fshr&utm_medium=web&utm_campaign=fsyachtheaderctabox&_s_icmp=home_hero_cta",
+    "https://www.fourseasons.com/winter-travel/?_s_icmp=home_hero_cta",
+    "https://www.fourseasons.com/find_a_hotel_or_resort/?_s_icmp=home_hero_icon_menu",
+    "https://www.fourseasons.com/residences/private_residences/?_s_icmp=home_hero_icon_menu",
+    "https://www.fourseasons.com/villa-residence-rentals/?_s_icmp=home_hero_icon_menu",
+    "https://www.fourseasons.com/dining/?_s_icmp=home_hero_icon_menu",
+    "https://www.fourseasons.com/privatejet/?_s_icmp=home_hero_icon_menu",
+    "https://www.fourseasonsyachts.com/?utm_source=fshr&utm_medium=web&utm_campaign=fsyachtsicon&_s_icmp=home_hero_icon_menu",
+    "https://www.fourseasons.com/campaigns/corporate/winter-travel/?_s_icmp=home_hero_icon_menu",
+    "https://www.fourseasons.com/#",
+    "https://www.fourseasons.com/lanai/?_s_icmp=hp_hero_takeover_banner_marketing_lanai",
+    "https://www.fourseasons.com/borabora/",
+    "https://www.fourseasons.com/costarica/",
+    "https://www.fourseasons.com/fortlauderdale/",
+    "https://www.fourseasons.com/hualalai/",
+    "https://www.fourseasons.com/lanai/",
+    "https://www.fourseasons.com/maui/",
+    "https://www.fourseasons.com/oahu/",
+    "https://www.fourseasons.com/puntamita/",
+    "https://www.fourseasons.com/tamarindo/",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/bahrain-bay",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/deer-valley",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/istanbul",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/jeddah-at-the-corniche",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/nevis",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/new-orleans",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/redseashuraisland",
+    "https://www.fourseasons.com/content/fshr/pages/en/residences/private_residences/706-mission-san-francisco",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/anguilla/villa-residence-rentals",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/jimbaranbay/villa-residence-rentals",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/costarica/villa-residence-rentals",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/jacksonhole/villa-residence-rentals",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/kyoto/villa-residence-rentals",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/puntamita/villa-residence-rentals",
+    "https://www.fourseasons.com/content/fshr/pages/en/properties/tamarindo/villa-residence-rentals",
+    "https://www.fourseasons.com/a-world-that-knows-you-by-heart/",
+    "https://shop.fourseasons.com/en-ca/",
+    "https://www.fourseasonsyachts.com/discover?utm_source=fshr&utm_medium=web&utm_campaign=fsym2026q4",
+    "https://www.fourseasons.com/about_four_seasons/",
+    "https://www.fourseasons.com/landing-pages/corporate/esg/",
+    "https://www.fourseasons.com/leadwithcare/",
+    "https://careers.fourseasons.com/",
+    "https://www.fourseasons.com/contact-us/",
+    "https://www.fourseasons.com/folio-request/",
+    "https://reservations.fourseasons.com/find-reservations",
+    "https://www.fourseasons.com/email-sign-up/",
+    "https://press.fourseasons.com/",
+    "https://www.fourseasonsyachts.com/?utm_source=fshr&utm_medium=web&utm_campaign=yachtsfooter",
+    "https://fourseasons.buyatab.com/custom/fourseasons/giftcard/",
+    "https://www.facebook.com/FourSeasons",
+    "https://www.instagram.com/fourseasons/",
+    "https://www.youtube.com/fourseasons",
+    "https://www.fourseasons.com/legal/",
+    "https://www.fourseasons.com/privacy/",
+    "https://www.fourseasons.com/content/fshr/pages/en/do-not-sell-my-personal-information",
+    "https://www.fourseasons.com/legal/accessibility-policy/",
+    "https://www.fourseasons.com/content/dam/fourseasons/images/web/FSH/PDFs/Four-Seasons-2026-Modern-Slavery-Statement.pdf",
+    "https://www.fourseasons.com/do-not-sell-my-personal-information/",
+    "https://www.fourseasons.com/cookiepolicy/",
+    "https://www.onetrust.com/solutions/consent-and-preferences/"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.fourseasons.com/alt/fshr/design3/images/favicon/mstile-70x70.png",
+        "alt": "Four Seasons App",
+        "w": 128,
+        "h": 128
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-150,5459-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/FSH/FSH_4400_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-150,5459-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/FSH/FSH_4400_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,0000-2499,5556-1406,0000/publish/content/dam/fourseasons/images/web/LCP/LCP_007_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,0000-2499,5556-1406,0000/publish/content/dam/fourseasons/images/web/LCP/LCP_007_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.720,1327-974,2561-2013,2611-1132,4594/publish/content/dam/fourseasons/images/web/LCP/LCP_336_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.720,1327-974,2561-2013,2611-1132,4594/publish/content/dam/fourseasons/images/web/LCP/LCP_336_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-281,2500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MAO/MAO_254_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-281,2500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MAO/MAO_254_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/JTT/JTT_540_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/JTT/JTT_540_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,2500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/YCT/YCT_095_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,2500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/YCT/YCT_095_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-181,5985-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MVE/MVE_1321_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-181,5985-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MVE/MVE_1321_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1680.0,0000-853,3333-2048,0000-682,6667/publish/content/dam/fourseasons/images/web/KOE/KOE_Nathan-Copan_202611_13.jpg",
+        "alt": "",
+        "w": 1680,
+        "h": 560
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-152,7500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/BOR/BOR_004_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-141,0018-1897,0000-1067,0625/publish/content/dam/fourseasons/images/web/COS/COS_3231_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-313,6940-2997,9230-1686,3316/publish/content/dam/fourseasons/images/web/FTL/FTL_067_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-379,4079-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/KON/KON_1286_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-130,2500-2044,0000-1149,7500/publish/content/dam/fourseasons/images/web/MAN/MAN_2785_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.76,3300-391,1313-2850,0252-1603,1392/publish/content/dam/fourseasons/images/web/MAU/MAU_3317_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.4,4444-0,0000-2995,5556-1685,0000/publish/content/dam/fourseasons/images/web/OAH/OAH_565_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/PUN/PUN_1455_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-474,9772-2400,0000-1350,0000/publish/content/dam/fourseasons/images/web/TMR/TMR_2432_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-152,7500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/BOR/BOR_004_original.jpg",
+        "alt": "Island and row of overwater bungalows along lagoon",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-141,0018-1897,0000-1067,0625/publish/content/dam/fourseasons/images/web/COS/COS_3231_original.jpg",
+        "alt": "",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-313,6940-2997,9230-1686,3316/publish/content/dam/fourseasons/images/web/FTL/FTL_067_original.jpg",
+        "alt": "Aerial view of an outdoor pool surrounded by grey lounge chairs and umbrellas, creating a relaxing atmosphere.",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-379,4079-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/KON/KON_1286_original.jpg",
+        "alt": "",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-130,2500-2044,0000-1149,7500/publish/content/dam/fourseasons/images/web/MAN/MAN_2785_original.jpg",
+        "alt": "",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/PUN/PUN_1455_original.jpg",
+        "alt": "",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-474,9772-2400,0000-1350,0000/publish/content/dam/fourseasons/images/web/TMR/TMR_2432_original.jpg",
+        "alt": "",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-152,7500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/BOR/BOR_004_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-141,0018-1897,0000-1067,0625/publish/content/dam/fourseasons/images/web/COS/COS_3231_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-313,6940-2997,9230-1686,3316/publish/content/dam/fourseasons/images/web/FTL/FTL_067_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-379,4079-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/KON/KON_1286_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-130,2500-2044,0000-1149,7500/publish/content/dam/fourseasons/images/web/MAN/MAN_2785_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.76,3300-391,1313-2850,0252-1603,1392/publish/content/dam/fourseasons/images/web/MAU/MAU_3317_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.4,4444-0,0000-2995,5556-1685,0000/publish/content/dam/fourseasons/images/web/OAH/OAH_565_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/PUN/PUN_1455_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-474,9772-2400,0000-1350,0000/publish/content/dam/fourseasons/images/web/TMR/TMR_2432_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-9,2500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/BAA/BAA_030_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/DVH/DVH_002_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,0000-1600,0000-900,0000/publish/content/dam/fourseasons/images/web/ISP/ISP_017_aspect16x9.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-80,1335-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/JEP/JEP_006_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-133,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/NEP/NEP_1233_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,0000-2892,9752-1627,2985/publish/content/dam/fourseasons/images/web/NLN/NLN_881_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-507,3908-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/RSS/RSS_110_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/SFO/SFO_133_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-9,2500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/BAA/BAA_030_original.jpg",
+        "alt": "Large dining table and chairs, kitchen with bar counter and large window in background",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/DVH/DVH_002_original.jpg",
+        "alt": "Rendering of ski slopes",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-0,0000-1600,0000-900,0000/publish/content/dam/fourseasons/images/web/ISP/ISP_017_aspect16x9.jpg",
+        "alt": "",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-80,1335-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/JEP/JEP_006_original.jpg",
+        "alt": "Rendering of residence interior",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-133,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/NEP/NEP_1233_original.jpg",
+        "alt": "",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-507,3908-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/RSS/RSS_110_original.jpg",
+        "alt": "Hammam with soft, warm lighting",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/SFO/SFO_133_original.jpg",
+        "alt": "Residence interior",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-9,2500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/BAA/BAA_030_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/DVH/DVH_002_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,0000-1600,0000-900,0000/publish/content/dam/fourseasons/images/web/ISP/ISP_017_aspect16x9.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-80,1335-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/JEP/JEP_006_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-133,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/NEP/NEP_1233_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,0000-2892,9752-1627,2985/publish/content/dam/fourseasons/images/web/NLN/NLN_881_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-507,3908-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/RSS/RSS_110_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/SFO/SFO_133_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-2,7500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/AIP/AIP_002_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-66,6875-2157,0000-1213,3125/publish/content/dam/fourseasons/images/web/BAL/BAL_2600_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,0000-1600,0000-900,0000/publish/content/dam/fourseasons/images/web/COS/COS_1994_aspect16x9.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,1250-5996,0000-3372,7500/publish/content/dam/fourseasons/images/web/JAC/JAC_1862_aspect16x9.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-156,2500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/KYO/KYO_481_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-273,3848-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/PUN/PUN_1264_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/TMR/TMR_1996_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-2,7500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/AIP/AIP_002_original.jpg",
+        "alt": "Modern tropical villa with poolside lounge chairs, dining pergola and surrounding palm trees.",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-66,6875-2157,0000-1213,3125/publish/content/dam/fourseasons/images/web/BAL/BAL_2600_original.jpg",
+        "alt": "Pool and view of Four-Bedroom Premier Residence at dusk",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-0,0000-1600,0000-900,0000/publish/content/dam/fourseasons/images/web/COS/COS_1994_aspect16x9.jpg",
+        "alt": "A luxurious oceanfront villa surrounded by lush greenery, with a private infinity pool and panoramic views of the ocean and nearby islands.",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-0,1250-5996,0000-3372,7500/publish/content/dam/fourseasons/images/web/JAC/JAC_1862_aspect16x9.jpg",
+        "alt": "Granite residence living room with vaulted wood ceiling, stone fireplace, grey sofas and a circular chandelier, opening to a balcony with forest view",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-156,2500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/KYO/KYO_481_original.jpg",
+        "alt": "Living room sofa, armchair with plush purple pillows by open patio door, chairs",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-273,3848-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/PUN/PUN_1264_original.jpg",
+        "alt": "View over infinity swimming pool looking over ocean, covered patio at side",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.400.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/TMR/TMR_1996_original.jpg",
+        "alt": "",
+        "w": 400,
+        "h": 225
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-2,7500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/AIP/AIP_002_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-66,6875-2157,0000-1213,3125/publish/content/dam/fourseasons/images/web/BAL/BAL_2600_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,0000-1600,0000-900,0000/publish/content/dam/fourseasons/images/web/COS/COS_1994_aspect16x9.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-0,1250-5996,0000-3372,7500/publish/content/dam/fourseasons/images/web/JAC/JAC_1862_aspect16x9.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-156,2500-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/KYO/KYO_481_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-273,3848-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/PUN/PUN_1264_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/TMR/TMR_1996_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-141,6109-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/FSH/FSH_4400_original.jpg",
+        "alt": "",
+        "w": 1530,
+        "h": 861
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-192,0000-2048,0000-1152,0000/publish/content/dam/fourseasons/images/web/FSH/FSH_Retail-Napa-Shoot_202612_55.jpg",
+        "alt": "",
+        "w": 1530,
+        "h": 861
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,4444-0,0000-2999,1111-1687,0000/publish/content/dam/fourseasons/images/web/JTT/JTT_613_original.jpg",
+        "alt": "",
+        "w": 1530,
+        "h": 861
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/fshr/design3/images/FS_Brand_Logo2.svg",
+        "alt": "Four Seasons Hotels and resorts",
+        "w": 220,
+        "h": 102
+      },
+      {
+        "src": "https://cdn.cookielaw.org/logos/4213aba3-d916-4bc5-872c-d9f437f5b46a/99f3285c-28ee-4e5b-ac47-cae4af8f0e82/c32d83a3-eb66-4784-8afa-0308296dbff5/tree_large.png",
+        "alt": "Company Logo",
+        "w": 490,
+        "h": 256
+      },
+      {
+        "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+        "alt": "Powered by Onetrust",
+        "w": 568,
+        "h": 53
+      }
+    ],
+    "allImgCount": 97,
+    "cssBackgrounds": [],
+    "modals": [
+      "DestinationDestinationFind a Hotel or ResortAbu DhabiAlexandriaAMAALA at Triple BayAmmanAnguillaAthens (Astir Palace)AtlantaAustinBahamas (The Ocean Club)Bahrain BayBakuBali at Jimbaran BayBali at SayanBaltimoreBangkok at Chao Phraya RiverBeijingBeirutBengaluru (Bangalore)BogotáBogotá (Casa Medina)Bora BoraBudapestBuenos AiresBostonOne Dalton Street, BostonCairo at Nile PlazaCairo at The First ResidenceCartagenaCasablancaChiang Mai, ThailandChicagoCabo Del SolLos Cabos (East Cape)DalianDenverDohaDoha (The Pearl-Qatar)Dominican Republic at TropicaliaDubai at Jumeirah BeachDubai DIFCFlorenceFort LauderdaleGenevaGolden Triangle, ThailandGrand-Hôtel du Cap-Ferrat, A Four Seasons HotelGstaadGuangzhouHampshireHangzhou at Hangzhou CentreHangzhou at West LakeHawaii, HualalaiHawaii, LanaiHawaii, Lanai (Koele)Hawaii, MauiHawaii, Oahu at Ko OlinaHoi An, Vietnam (The Nam Hai)Hong KongHoustonIstanbul at SultanahmetIstanbul at the BosphorusJackson HoleJakartaJohannesburgKoh Samui, ThailandKuala LumpurKuwaitKyotoLangkawiLas VegasLisbonLondon at Park LaneLondon at Tower BridgeLos Angeles at Beverly HillsBeverly Wilshire, Beverly Hills, A Four Seasons HotelLos Angeles, Westlake VillageMadinahMadridMaldives at Kuda HuraaMaldives at Landaa GiraavaruMaldives Private Island at Voavah, Baa AtollMallorcaMarrakechMauritiusMegèveMexico CityMiamiMiami Beach, SurfsideMilanMinneapolisMontrealMumbaiMykonosMacaoThe Grand Suites (Macao)Napa ValleyNashvilleNevisNew OrleansNaples Beach ClubNew YorkNew York DowntownOrlandoOsakaPalau Explorer (Cruising Resort)Palm BeachPalo Alto, Silicon ValleyParisPeninsula Papagayo, Costa RicaPhiladelphiaPraguePuerto RicoPunta Mita, MéxicoPunta Mita (Naviva®)Rabat at Kasr Al BahrRed Sea at Shura IslandRiyadhSan Diego, Aviara (Residence rental)San FranciscoSan Francisco at EmbarcaderoSanta BarbaraSanta FeScottsdaleSeattleSeoulSerengetiSeychellesSeychelles at Desroches IslandSharm El SheikhShenzhenSingaporeSt. LouisSydneySuzhouTaormina (San Domenico Palace)TianjinTorontoTunisTamarindo, MéxicoTokyo at MarunouchiTokyo at OtemachiVailVeniceWashington, DCWhistlerCheck in — Check outCheck in - Check outGuests1 Room - 2 AdultsAdd Promo CodeCheck RatesHide",
+      "DestinationDestinationFind a Hotel or ResortAbu DhabiAlexandriaAMAALA at Triple BayAmmanAnguillaAthens (Astir Palace)AtlantaAustinBahamas (The Ocean Club)Bahrain BayBakuBali at Jimbaran BayBali at SayanBaltimoreBangkok at Chao Phraya RiverBeijingBeirutBengaluru (Bangalore)BogotáBogotá (Casa Medina)Bora BoraBudapestBuenos AiresBostonOne Dalton Street, BostonCairo at Nile PlazaCairo at The First ResidenceCartagenaCasablancaChiang Mai, ThailandChicagoCabo Del SolLos Cabos (East Cape)DalianDenverDohaDoha (The Pearl-Qatar)Dominican Republic at TropicaliaDubai at Jumeirah BeachDubai DIFCFlorenceFort LauderdaleGenevaGolden Triangle, ThailandGrand-Hôtel du Cap-Ferrat, A Four Seasons HotelGstaadGuangzhouHampshireHangzhou at Hangzhou CentreHangzhou at West LakeHawaii, HualalaiHawaii, LanaiHawaii, Lanai (Koele)Hawaii, MauiHawaii, Oahu at Ko OlinaHoi An, Vietnam (The Nam Hai)Hong KongHoustonIstanbul at SultanahmetIstanbul at the BosphorusJackson HoleJakartaJohannesburgKoh Samui, ThailandKuala LumpurKuwaitKyotoLangkawiLas VegasLisbonLondon at Park LaneLondon at Tower BridgeLos Angeles at Beverly HillsBeverly Wilshire, Beverly Hills, A Four Seasons HotelLos Angeles, Westlake VillageMadinahMadridMaldives at Kuda HuraaMaldives at Landaa GiraavaruMaldives Private Island at Voavah, Baa AtollMallorcaMarrakechMauritiusMegèveMexico CityMiamiMiami Beach, SurfsideMilanMinneapolisMontrealMumbaiMykonosMacaoThe Grand Suites (Macao)Napa ValleyNashvilleNevisNew OrleansNaples Beach ClubNew YorkNew York DowntownOrlandoOsakaPalau Explorer (Cruising Resort)Palm BeachPalo Alto, Silicon ValleyParisPeninsula Papagayo, Costa RicaPhiladelphiaPraguePuerto RicoPunta Mita, MéxicoPunta Mita (Naviva®)Rabat at Kasr Al BahrRed Sea at Shura IslandRiyadhSan Diego, Aviara (Residence rental)San FranciscoSan Francisco at EmbarcaderoSanta BarbaraSanta FeScottsdaleSeattleSeoulSerengetiSeychellesSeychelles at Desroches IslandSharm El SheikhShenzhenSingaporeSt. LouisSydneySuzhouTaormina (San Domenico Palace)TianjinTorontoTunisTamarindo, MéxicoTokyo at MarunouchiTokyo at OtemachiVailVeniceWashington, DCWhistlerCheck in — Check outCheck in - Check outGuests1 Room - 2 AdultsCheck Rates",
+      "We and our third-party partners use cookies, pixels and other technology to collect information you provide to us and information about your interaction with our site to enhance site navigation, analyze site usage, and assist in our marketing efforts and customer service. By clicking Agree or Cookie Settings, you acknowledge our privacy practices described in our Privacy Notice, and you accept our Legal Notice (which contains important waivers). Privacy NoticeLegal NoticeCookie Preferences Agree",
+      "Privacy Preferences CenterWhen you visit our website, we or our third-party partners may store or retrieve information on your browser, mostly in the form of cookies. We use this information to make the site work as you expect it to, to conduct analytics, to provide you with online advertisements that are based on your interests, for advertising measurement purposes, to provide personalized content, and for other purposes as described in our Cookie Notice. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to find out more and change our default settings. Please Note: These choices are specific to your browser or device. You must reset your preferences if you clear cookies or use a different browser or device. Do Not Sell My Personal Information. Under certain privacy laws, you have the right to direct a business not to “sell” or “share” your information for targeted advertising purposes. You can exercise your right to opt-out at any time by taking both of the following steps: (1) opt out of Targeting cookies by sliding the toggles below to the LEFT, and (2) submitting a request using our Do Not Sell or Share My Personal Information form to be added to our suppression list. To learn more about your privacy rights, see our Privacy Notice or Cookie Notice. Cookie NoticePrivacy Notice Manage Consent PreferencesStrictly Necessary CookiesAlways ActiveThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work.Cookies DetailsFunctional Cookies Functional Cookies These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.Cookies DetailsPerformance Cookies Performance Cookies These cookies facilitate measurement and analytics for improved browsing and customer experience. They may be set by us or by third party providers whose services we have added to our pages. We use this information to measure website activity, count visits and traffic sources, know which pages are the most and least popular and see how visitors move around the site.Cookies DetailsTargeting Cookies Targeting Cookies These cookies may be set through our site by third-party social media and advertising partners. They may be used by those companies to uniquely identify your browser or device across sites over time to show you ads relevant to your interests, and for attribution, reporting and research purposes.Cookies DetailsBack ButtonCookie List Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox label label Confirm My Choices"
+    ],
+    "videos": [
+      {
+        "src": "https://www.fourseasons.com/alt/vid-opt/~av1..webm/content/dam/fourseasons/video/FSH/MB_Chiang_Mai_AmbientHeader_16x9_11MB.mp4",
+        "poster": null,
+        "autoplay": true,
+        "loop": true,
+        "muted": true
+      }
+    ],
+    "iframes": [
+      {
+        "src": null,
+        "title": "Chat box"
+      }
+    ]
+  },
+  "customProps": {
+    "--font-neue-helvetica": "\"Neue Helvetica\"",
+    "--font-saol-display": "\"Saol Display\"",
+    "--font-eb-Garamond": "\"EB Garamond\"",
+    "--font-monotype-garamond": "\"Monotype Garamond\"",
+    "--font-cairo": "\"Cairo\"",
+    "--font-fs-iconfont": "\"fs-iconfont\"",
+    "--font-open-sans": "\"Open Sans\"",
+    "--breakpoint-md": "701px",
+    "--breakpoint-header": "1101px",
+    "--wide-grid-container-width-sm": "670px",
+    "--wide-grid-container-width-md": "714px",
+    "--wide-grid-container-width-lg": "1260px",
+    "--wide-grid-container-width-xl": "1680px",
+    "--color-black": "var(--color-black)",
+    "--color-white": "var(--color-white)",
+    "--color-neutral-0": "var(--color-neutral-0)",
+    "--color-neutral-100": "var(--color-neutral-100)",
+    "--color-neutral-200": "var(--color-neutral-200)",
+    "--color-neutral-300": "var(--color-neutral-300)",
+    "--color-neutral-400": "var(--color-neutral-400)",
+    "--color-neutral-500": "var(--color-neutral-500)",
+    "--color-neutral-600": "var(--color-neutral-600)",
+    "--color-neutral-700": "var(--color-neutral-700)",
+    "--color-neutral-800": "var(--color-neutral-800)",
+    "--color-neutral-900": "var(--color-neutral-900)",
+    "--color-neutral-1000": "var(--color-neutral-1000)",
+    "--color-neutral-1100": "var(--color-neutral-1100)",
+    "--color-neutral-1200": "var(--color-neutral-1200)",
+    "--color-neutral-1300": "var(--color-neutral-1300)",
+    "--color-neutral-1400": "var(--color-neutral-1400)",
+    "--color-neutral-1500": "var(--color-neutral-1500)",
+    "--color-neutral-1600": "var(--color-neutral-1600)",
+    "--color-neutral-1700": "var(--color-neutral-1700)",
+    "--color-red-100": "var(--color-red-100)",
+    "--color-red-200": "var(--color-red-200)",
+    "--color-red-300": "var(--color-red-300)",
+    "--color-red-400": "var(--color-red-400)",
+    "--color-red-500": "var(--color-red-500)",
+    "--color-red-600": "var(--color-red-600)",
+    "--color-red-700": "var(--color-red-700)",
+    "--color-red-800": "var(--color-red-800)",
+    "--color-red-900": "var(--color-red-900)",
+    "--color-red-1000": "var(--color-red-1000)",
+    "--color-red-1100": "var(--color-red-1100)",
+    "--color-red-1200": "var(--color-red-1200)",
+    "--color-yellow-100": "var(--color-yellow-100)",
+    "--color-yellow-200": "var(--color-yellow-200)",
+    "--color-yellow-300": "var(--color-yellow-300)",
+    "--color-yellow-400": "var(--color-yellow-400)",
+    "--color-yellow-500": "var(--color-yellow-500)",
+    "--color-yellow-600": "var(--color-yellow-600)",
+    "--color-yellow-700": "var(--color-yellow-700)",
+    "--color-yellow-800": "var(--color-yellow-800)",
+    "--color-yellow-900": "var(--color-yellow-900)",
+    "--color-yellow-1000": "var(--color-yellow-1000)",
+    "--color-yellow-1100": "var(--color-yellow-1100)",
+    "--color-yellow-1200": "var(--color-yellow-1200)",
+    "--color-green-100": "var(--color-green-100)",
+    "--color-green-200": "var(--color-green-200)",
+    "--color-green-300": "var(--color-green-300)",
+    "--color-green-400": "var(--color-green-400)",
+    "--color-green-500": "var(--color-green-500)",
+    "--color-green-600": "var(--color-green-600)",
+    "--color-green-700": "var(--color-green-700)",
+    "--color-green-800": "var(--color-green-800)",
+    "--color-green-900": "var(--color-green-900)",
+    "--color-green-1000": "var(--color-green-1000)",
+    "--color-green-1100": "var(--color-green-1100)",
+    "--color-green-1200": "var(--color-green-1200)",
+    "--color-blue-100": "var(--color-blue-100)",
+    "--color-blue-200": "var(--color-blue-200)",
+    "--color-blue-300": "var(--color-blue-300)",
+    "--color-blue-400": "var(--color-blue-400)",
+    "--color-blue-500": "var(--color-blue-500)",
+    "--color-blue-600": "var(--color-blue-600)",
+    "--color-blue-700": "var(--color-blue-700)",
+    "--color-blue-800": "var(--color-blue-800)",
+    "--color-blue-900": "var(--color-blue-900)",
+    "--color-blue-1000": "var(--color-blue-1000)",
+    "--color-blue-1100": "var(--color-blue-1100)",
+    "--color-blue-1200": "var(--color-blue-1200)",
+    "--color-eci-green-100": "var(--color-eci-green-100)",
+    "--color-eci-green-200": "var(--color-eci-green-200)",
+    "--color-eci-green-300": "var(--color-eci-green-300)",
+    "--color-eci-green-400": "var(--color-eci-green-400)",
+    "--color-eci-green-500": "var(--color-eci-green-500)",
+    "--color-eci-green-600": "var(--color-eci-green-600)",
+    "--color-eci-green-700": "var(--color-eci-green-700)",
+    "--color-eci-green-800": "var(--color-eci-green-800)",
+    "--color-eci-green-900": "var(--color-eci-green-900)",
+    "--color-eci-green-1000": "var(--color-eci-green-1000)",
+    "--color-eci-green-1100": "var(--color-eci-green-1100)",
+    "--color-eci-green-1200": "var(--color-eci-green-1200)",
+    "--color-eci-lime-green-100": "var(--color-eci-lime-green-100)",
+    "--color-eci-lime-green-200": "var(--color-eci-lime-green-200)",
+    "--color-eci-lime-green-300": "var(--color-eci-lime-green-300)",
+    "--color-eci-lime-green-400": "var(--color-eci-lime-green-400)",
+    "--color-eci-lime-green-500": "var(--color-eci-lime-green-500)",
+    "--color-eci-lime-green-600": "var(--color-eci-lime-green-600)",
+    "--color-eci-lime-green-700": "var(--color-eci-lime-green-700)",
+    "--color-eci-lime-green-800": "var(--color-eci-lime-green-800)",
+    "--color-eci-lime-green-900": "var(--color-eci-lime-green-900)",
+    "--color-eci-lime-green-1000": "var(--color-eci-lime-green-1000)",
+    "--color-eci-lime-green-1100": "var(--color-eci-lime-green-1100)",
+    "--color-eci-lime-green-1200": "var(--color-eci-lime-green-1200)",
+    "--color-eci-powder-blue-100": "var(--color-eci-powder-blue-100)",
+    "--color-eci-powder-blue-200": "var(--color-eci-powder-blue-200)",
+    "--color-eci-powder-blue-300": "var(--color-eci-powder-blue-300)",
+    "--color-eci-powder-blue-400": "var(--color-eci-powder-blue-400)",
+    "--color-eci-powder-blue-500": "var(--color-eci-powder-blue-500)",
+    "--color-eci-powder-blue-600": "var(--color-eci-powder-blue-600)",
+    "--color-eci-powder-blue-700": "var(--color-eci-powder-blue-700)",
+    "--color-eci-powder-blue-800": "var(--color-eci-powder-blue-800)",
+    "--color-eci-powder-blue-900": "var(--color-eci-powder-blue-900)",
+    "--color-eci-powder-blue-1000": "var(--color-eci-powder-blue-1000)",
+    "--color-eci-powder-blue-1100": "var(--color-eci-powder-blue-1100)",
+    "--color-eci-powder-blue-1200": "var(--color-eci-powder-blue-1200)",
+    "--color-eci-burnt-orange-100": "var(--color-eci-burnt-orange-100)",
+    "--color-eci-burnt-orange-200": "var(--color-eci-burnt-orange-200)",
+    "--color-eci-burnt-orange-300": "var(--color-eci-burnt-orange-300)",
+    "--color-eci-burnt-orange-400": "var(--color-eci-burnt-orange-400)",
+    "--color-eci-burnt-orange-500": "var(--color-eci-burnt-orange-500)",
+    "--color-eci-burnt-orange-600": "var(--color-eci-burnt-orange-600)",
+    "--color-eci-burnt-orange-700": "var(--color-eci-burnt-orange-700)",
+    "--color-eci-burnt-orange-800": "var(--color-eci-burnt-orange-800)",
+    "--color-eci-burnt-orange-900": "var(--color-eci-burnt-orange-900)",
+    "--color-eci-burnt-orange-1000": "var(--color-eci-burnt-orange-1000)",
+    "--color-eci-burnt-orange-1100": "var(--color-eci-burnt-orange-1100)",
+    "--color-eci-burnt-orange-1200": "var(--color-eci-burnt-orange-1200)",
+    "--color-eci-pink-100": "var(--color-eci-pink-100)",
+    "--color-eci-pink-200": "var(--color-eci-pink-200)",
+    "--color-eci-pink-300": "var(--color-eci-pink-300)",
+    "--color-eci-pink-400": "var(--color-eci-pink-400)",
+    "--color-eci-pink-500": "var(--color-eci-pink-500)",
+    "--color-eci-pink-600": "var(--color-eci-pink-600)",
+    "--color-eci-pink-700": "var(--color-eci-pink-700)",
+    "--color-eci-pink-800": "var(--color-eci-pink-800)",
+    "--color-eci-pink-900": "var(--color-eci-pink-900)",
+    "--color-eci-pink-1000": "var(--color-eci-pink-1000)",
+    "--color-eci-pink-1100": "var(--color-eci-pink-1100)",
+    "--color-eci-pink-1200": "var(--color-eci-pink-1200)",
+    "--color-white-sand": "var(--color-white-sand)",
+    "--color-warm-stone": "var(--color-warm-stone)",
+    "--color-warm-stone-20": "var(--color-warm-stone-20)",
+    "--color-text-heading": "var(--color-text-heading)",
+    "--color-text-primary": "var(--color-text-primary)",
+    "--color-text-secondary": "var(--color-text-secondary)",
+    "--color-text-disabled": "var(--color-text-disabled)",
+    "--color-text-inverse-heading": "var(--color-text-inverse-heading)",
+    "--color-text-inverse-primary": "var(--color-text-inverse-primary)",
+    "--color-text-inverse-secondary": "var(--color-text-inverse-secondary)",
+    "--color-text-inverse-disabled": "var(--color-text-inverse-disabled)",
+    "--color-text-on-image-heading": "var(--color-text-on-image-heading)",
+    "--color-text-on-image-primary": "var(--color-text-on-image-primary)",
+    "--color-text-on-image-secondary": "var(--color-text-on-image-secondary)",
+    "--color-text-on-image-disabled": "var(--color-text-on-image-disabled)",
+    "--color-button-primary": "var(--color-button-primary)",
+    "--color-button-primary-hover": "var(--color-button-primary-hover)",
+    "--color-button-primary-pressed": "var(--color-button-primary-pressed)",
+    "--color-button-primary-inverse": "var(--color-button-primary-inverse)",
+    "--color-button-primary-inactive": "var(--color-button-primary-inactive)",
+    "--color-button-primary-inactive-hover": "var(--color-button-primary-inactive-hover)",
+    "--color-button-primary-inactive-pressed": "var(--color-button-primary-inactive-pressed)",
+    "--color-button-primary-inactive-inverse": "var(--color-button-primary-inactive-inverse)",
+    "--color-button-primary-disabled": "var(--color-button-primary-disabled)",
+    "--color-button-primary-disabled-inverse": "var(--color-button-primary-disabled-inverse)",
+    "--color-button-primary-ghost-hover": "var(--color-button-primary-ghost-hover)",
+    "--color-button-primary-ghost-pressed": "var(--color-button-primary-ghost-pressed)",
+    "--color-security": "var(--color-security)",
+    "--color-secondary": "var(--color-secondary)",
+    "--color-button-on-image-primary": "var(--color-button-on-image-primary)",
+    "--color-button-on-image-primary-hover": "var(--color-button-on-image-primary-hover)",
+    "--color-button-on-image-primary-pressed": "var(--color-button-on-image-primary-pressed)",
+    "--color-button-on-image-primary-inverse": "var(--color-button-on-image-primary-inverse)",
+    "--color-button-on-image-primary-disabled": "var(--color-button-on-image-primary-disabled)",
+    "--color-button-on-image-primary-inverse-disabled": "var(--color-button-on-image-primary-inverse-disabled)",
+    "--color-button-on-image-primary-ghost-hover": "var(--color-button-on-image-primary-ghost-hover)",
+    "--color-button-on-image-primary-ghost-pressed": "var(--color-button-on-image-primary-ghost-pressed)",
+    "--color-border-default": "var(--color-border-default)",
+    "--color-border-subtle": "var(--color-border-subtle)",
+    "--color-border-strong": "var(--color-border-strong)",
+    "--color-border-default-inverse": "var(--color-border-default-inverse)",
+    "--color-border-subtle-inverse": "var(--color-border-subtle-inverse)",
+    "--color-border-strong-inverse": "var(--color-border-strong-inverse)",
+    "--color-surface-recessed": "var(--color-surface-recessed)",
+    "--color-surface-default": "var(--color-surface-default)",
+    "--color-surface": "var(--color-surface)",
+    "--color-surface-inverse": "var(--color-surface-inverse)",
+    "--color-surface-raised": "var(--color-surface-raised)",
+    "--color-surface-raised-subtle": "var(--color-surface-raised-subtle)",
+    "--color-surface-overlay": "var(--color-surface-overlay)",
+    "--color-surface-overlay-raised": "var(--color-surface-overlay-raised)",
+    "--color-surface-sticky": "var(--color-surface-sticky)",
+    "--color-surface-translucent": "var(--color-surface-translucent)",
+    "--color-surface-form": "var(--color-surface-form)",
+    "--color-backdrop": "var(--color-backdrop)",
+    "--color-img-overlay-20": "var(--color-img-overlay-20)",
+    "--color-img-overlay-40": "var(--color-img-overlay-40)",
+    "--color-img-overlay-60": "var(--color-img-overlay-60)",
+    "--color-img-overlay-80": "var(--color-img-overlay-80)",
+    "--color-error-text": "var(--color-error-text)",
+    "--color-error-text-inverse": "var(--color-error-text-inverse)",
+    "--color-error-icon": "var(--color-error-icon)",
+    "--color-error-icon-inverse": "var(--color-error-icon-inverse)",
+    "--color-error-border": "var(--color-error-border)",
+    "--color-error-container": "var(--color-error-container)",
+    "--color-error-container-hover": "var(--color-error-container-hover)",
+    "--color-error-container-pressed": "var(--color-error-container-pressed)",
+    "--color-error-container-subtle": "var(--color-error-container-subtle)",
+    "--color-error-container-subtle-hover": "var(--color-error-container-subtle-hover)",
+    "--color-error-container-subtle-pressed": "var(--color-error-container-subtle-pressed)",
+    "--color-warning-text": "var(--color-warning-text)",
+    "--color-warning-text-inverse": "var(--color-warning-text-inverse)",
+    "--color-warning-icon": "var(--color-warning-icon)",
+    "--color-warning-icon-inverse": "var(--color-warning-icon-inverse)",
+    "--color-warning-border": "var(--color-warning-border)",
+    "--color-warning-container": "var(--color-warning-container)",
+    "--color-warning-container-hover": "var(--color-warning-container-hover)",
+    "--color-warning-container-pressed": "var(--color-warning-container-pressed)",
+    "--color-warning-container-subtle": "var(--color-warning-container-subtle)",
+    "--color-warning-container-subtle-hover": "var(--color-warning-container-subtle-hover)",
+    "--color-warning-container-subtle-pressed": "var(--color-warning-container-subtle-pressed)",
+    "--color-success-text": "var(--color-success-text)",
+    "--color-success-text-inverse": "var(--color-success-text-inverse)",
+    "--color-success-icon": "var(--color-success-icon)",
+    "--color-success-icon-inverse": "var(--color-success-icon-inverse)",
+    "--color-success-border": "var(--color-success-border)",
+    "--color-success-container": "var(--color-success-container)",
+    "--color-success-container-hover": "var(--color-success-container-hover)",
+    "--color-success-container-pressed": "var(--color-success-container-pressed)",
+    "--color-success-container-subtle": "var(--color-success-container-subtle)",
+    "--color-success-container-subtle-hover": "var(--color-success-container-subtle-hover)",
+    "--color-success-container-subtle-pressed": "var(--color-success-container-subtle-pressed)",
+    "--color-info-text": "var(--color-info-text)",
+    "--color-info-text-inverse": "var(--color-info-text-inverse)",
+    "--color-info-icon": "var(--color-info-icon)",
+    "--color-info-icon-inverse": "var(--color-info-icon-inverse)",
+    "--color-info-border": "var(--color-info-border)",
+    "--color-info-container": "var(--color-info-container)",
+    "--color-info-container-hover": "var(--color-info-container-hover)",
+    "--color-info-container-pressed": "var(--color-info-container-pressed)",
+    "--color-info-container-subtle": "var(--color-info-container-subtle)",
+    "--color-info-container-subtle-hover": "var(--color-info-container-subtle-hover)",
+    "--color-info-container-subtle-pressed": "var(--color-info-container-subtle-pressed)",
+    "--font-family-sans": "\"Neue Helvetica\"",
+    "--font-family-serif": "\"Monotype Garamond\"",
+    "--font-family-display": "\"Saol Display\"",
+    "--text-xs": ".75rem",
+    "--text-xs--line-height": "1.33333",
+    "--text-sm": ".875rem",
+    "--text-sm--line-height": "1.42857",
+    "--font-weight-normal": "400",
+    "--font-weight-medium": "500",
+    "--font-weight-bold": "700",
+    "--radius-sm": ".25rem",
+    "--radius-md": ".375rem",
+    "--ease-in-out": "cubic-bezier(.4,0,.2,1)",
+    "--animate-pulse": "pulse 2s cubic-bezier(.4,0,.6,1) infinite",
+    "--animate-spin": "spin 1s linear infinite",
+    "--aspect-video": "16/9",
+    "--animate-loading-indicator-spin": "loading-indicator-spin .8s cubic-bezier(.5,0,.5,1) infinite",
+    "--blur-default": "7.5px",
+    "--default-transition-duration": ".15s",
+    "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+    "--default-font-family": "\"Neue Helvetica\",sans-serif",
+    "--default-font-feature-settings": "normal",
+    "--default-font-variation-settings": "normal",
+    "--default-mono-font-family": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+    "--default-mono-font-feature-settings": "var(--font-mono--font-feature-settings)",
+    "--default-mono-font-variation-settings": "var(--font-mono--font-variation-settings)",
+    "--spacing": ".25rem",
+    "--spacing-020": "2px",
+    "--spacing-030": "3px",
+    "--spacing-040": "4px",
+    "--spacing-060": "6px",
+    "--spacing-080": "8px",
+    "--spacing-100": "10px",
+    "--spacing-120": "12px",
+    "--spacing-150": "15px",
+    "--spacing-180": "18px",
+    "--spacing-200": "20px",
+    "--spacing-250": "25px",
+    "--spacing-300": "30px",
+    "--spacing-360": "36px",
+    "--spacing-400": "40px",
+    "--spacing-440": "44px",
+    "--spacing-450": "45px",
+    "--spacing-500": "50px",
+    "--spacing-600": "60px",
+    "--spacing-750": "75px",
+    "--spacing-800": "80px",
+    "--spacing-900": "90px",
+    "--spacing-1000": "100px",
+    "--spacing-body": "40px",
+    "--spacing-grid-gutter": "15px",
+    "--spacing-fluid-grid-gutter": "15px",
+    "--spacing-section-margin": "40px",
+    "--spacing-inline-2xs": "4px",
+    "--spacing-inline-xs": "6px",
+    "--spacing-inline-s": "10px",
+    "--spacing-inline-m": "15px",
+    "--spacing-inline-l": "20px",
+    "--spacing-inline-xl": "30px",
+    "--spacing-inline-2xl": "50px",
+    "--spacing-stack-2xs": "4px",
+    "--spacing-stack-xs": "6px",
+    "--spacing-stack-s": "10px",
+    "--spacing-stack-m": "15px",
+    "--spacing-stack-l": "20px",
+    "--spacing-stack-xl": "30px",
+    "--spacing-stack-2xl": "40px",
+    "--spacing-stack-3xl": "60px",
+    "--spacing-card-padding-xs": "15px",
+    "--spacing-card-padding-s": "25px",
+    "--spacing-card-padding-m": "30px",
+    "--spacing-card-padding-l": "40px",
+    "--spacing-card-stack-xs": "15px",
+    "--spacing-card-stack-s": "25px",
+    "--spacing-card-stack-m": "30px",
+    "--spacing-card-stack-l": "40px",
+    "--spacing-tag-padding-y": "4px",
+    "--spacing-tag-padding-x": "8px",
+    "--spacing-button-padding-x": "20px",
+    "--spacing-button-stack": "15px",
+    "--spacing-button-inline": "15px",
+    "--spacing-button-inline-icon": "10px",
+    "--spacing-heading-xs": "10px",
+    "--spacing-heading-s": "15px",
+    "--spacing-heading-m": "20px",
+    "--spacing-heading-l": "25px",
+    "--spacing-heading-xl": "40px",
+    "--spacing-modal-padding-x": "20px",
+    "--spacing-modal-padding-y": "40px",
+    "--font-sans": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+    "--font-serif": "ui-serif,Georgia,Cambria,\"Times New Roman\",Times,serif",
+    "--font-mono": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+    "--color-gray-300": "oklch(87.2% .01 258.338)",
+    "--color-gray-600": "oklch(44.6% .03 256.802)",
+    "--color-gray-800": "oklch(27.8% .033 256.848)",
+    "--container-2xs": "18rem",
+    "--container-xs": "20rem",
+    "--container-2xl": "42rem",
+    "--text-xl": "1.25rem",
+    "--text-xl--line-height": "1.4",
+    "--font-weight-semibold": "600",
+    "--leading-relaxed": "1.625",
+    "--radius-2xl": "1rem",
+    "--ease-out": "cubic-bezier(0,0,.2,1)",
+    "--vh": "9px",
+    "--alertheight": "0px"
+  },
+  "_signals": {
+    "filteredInterstitials": 2,
+    "distinctHeadings": 10,
+    "mainTextLen": 247840,
+    "realImageCount": 91,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 4811
+    }
+  },
+  "screenshot": "assets/screenshots/index.png",
+  "renderedHtml": "pages/index.html"
+}

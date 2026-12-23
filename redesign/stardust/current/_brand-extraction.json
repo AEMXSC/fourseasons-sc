@@ -1,0 +1,726 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-23T02:48:08.296Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/index.json",
+      "stardust/current/pages/maui.json",
+      "stardust/current/pages/oahu.json",
+      "stardust/current/pages/maui-dining.json",
+      "stardust/current/pages/maui-spa.json",
+      "stardust/current/pages/maui-experiences.json",
+      "stardust/current/pages/paris.json",
+      "../public/fs/"
+    ],
+    "synthesizedInputs": [],
+    "notes": [
+      "Logo: census found no logo element (it is an icon-font glyph, fs-iconfont U+F18E, .Navigation-logo::before); the brand SVG was taken from the earlier capture in public/fs/images.",
+      "Fonts are Four Seasons licensed files: reference only, never committed or deployed to a public origin.",
+      "Monotype Garamond files are the uuid-named woff2 in public/fs/fonts (family names per design3.css @font-face)."
+    ],
+    "stardustVersion": "1.1.5"
+  },
+  "site": {
+    "name": "Four Seasons Hotels and Resorts",
+    "tagline": "Discover luxury hotels and resorts worldwide with Four Seasons Hotels and Resorts. Plan your dream vacation, wedding, or business trip in style.",
+    "originUrl": "https://www.fourseasons.com"
+  },
+  "origins": [
+    {
+      "origin": "https://www.fourseasons.com",
+      "role": "primary",
+      "pagesCaptured": 7,
+      "contributedSignals": []
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "sourceSelector": ".Navigation-logo::before (fs-iconfont U+F18E); SVG from public/fs/images/FS_Brand_Logo2.svg",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "intrinsicWidth": 220,
+    "intrinsicHeight": 102,
+    "synthesized": false,
+    "synthesizedBasis": null
+  },
+  "favicon": {
+    "localPath": "stardust/current/assets/favicon.png",
+    "source": "https://www.fourseasons.com/alt/fshr/design3/images/favicon/favicon-32x32.png"
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 1797,
+      "sourceSelectors": [
+        "https://www.fourseasons.com/ #TopNav-mainNav > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a > span (text)",
+        "https://www.fourseasons.com/ #TopNav-mainNav > div:nth-of-type(2) > a:nth-of-type(2) > div > span:nth-of-type(2) (text)",
+        "https://www.fourseasons.com/maui/spa/ #TopNav-mainNav > div:nth-of-type(2) (background)",
+        "https://www.fourseasons.com/oahu/ #TopNav-mainNav > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(1) (text)"
+      ],
+      "usedAs": [
+        "background",
+        "text-on-dark",
+        "button-background"
+      ]
+    },
+    {
+      "role": "text-primary",
+      "value": "#000000",
+      "occurrences": 1309,
+      "sourceSelectors": [
+        "https://www.fourseasons.com/oahu/ body > a (text)",
+        "https://www.fourseasons.com/maui/experiences/ #main > div:nth-of-type(1) > div:nth-of-type(1) > div > div > div > h1 (text)",
+        "https://www.fourseasons.com/maui/dining/ body > a (text)",
+        "https://www.fourseasons.com/maui/ body > a (text)"
+      ],
+      "usedAs": [
+        "text",
+        "heading",
+        "surface-dark",
+        "border",
+        "button-background"
+      ]
+    },
+    {
+      "role": "text-secondary",
+      "value": "#4d4d4d",
+      "occurrences": 372,
+      "sourceSelectors": [
+        "https://www.fourseasons.com/maui/spa/ div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > a > div:nth-of-type(2) > span:nth-of-type(2) (text)",
+        "https://www.fourseasons.com/maui/experiences/ div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > a > div:nth-of-type(2) > span:nth-of-type(2) (text)",
+        "https://www.fourseasons.com/maui/spa/ #expandablecardgrid-MNWufaFH2APZOoO2eWPxS > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > a (link)",
+        "https://www.fourseasons.com/maui/experiences/ #expandablecardgrid-OqnvZMUtM-CZqo6b32wnt > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > a (link)"
+      ],
+      "usedAs": [
+        "text",
+        "link"
+      ]
+    },
+    {
+      "role": "surface-dark",
+      "value": "#2d2d2d",
+      "occurrences": 40,
+      "sourceSelectors": [
+        "https://www.fourseasons.com/ body > a (border)",
+        "https://www.fourseasons.com/ body > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(8) > div:nth-of-type(2) (border)",
+        "https://www.fourseasons.com/maui/ li:nth-of-type(1) > div:nth-of-type(2) > div > div > a > div:nth-of-type(2) > div:nth-of-type(3) > span (text)",
+        "https://www.fourseasons.com/maui/ body > a (border)"
+      ],
+      "usedAs": [
+        "overlay",
+        "card-background"
+      ]
+    },
+    {
+      "role": "border",
+      "value": "#d8d8d8",
+      "occurrences": 86,
+      "sourceSelectors": [
+        "https://www.fourseasons.com/oahu/ #TopNav-mainNav > div:nth-of-type(2) (border)",
+        "https://www.fourseasons.com/maui/dining/ #TopNav-mainNav > div:nth-of-type(2) (border)",
+        "https://www.fourseasons.com/maui/ #TopNav-mainNav > div:nth-of-type(2) (border)",
+        "https://www.fourseasons.com/paris/ #TopNav-mainNav > div:nth-of-type(2) (border)"
+      ],
+      "usedAs": [
+        "border",
+        "divider"
+      ]
+    },
+    {
+      "role": "muted",
+      "value": "#6b6b6b",
+      "occurrences": 22,
+      "sourceSelectors": [
+        "https://www.fourseasons.com/maui/experiences/ #tab-tCap1DG5GQ7Fz_ToVuSZU (text)",
+        "https://www.fourseasons.com/maui/spa/ #tab-hJNSMEdvlRaENkeIU8naW (text)"
+      ],
+      "usedAs": [
+        "meta-text"
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Neue Helvetica",
+      "stack": "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "weights": [
+        200,
+        400,
+        700
+      ],
+      "sizes": [
+        "44px",
+        "36px",
+        "28px",
+        "16px"
+      ],
+      "lineHeights": [],
+      "letterSpacing": [
+        "wide-tracked uppercase"
+      ],
+      "sourceSelectors": [
+        "h1 (44px/200)",
+        "h2 (36px/400)",
+        "h3 (16px/700 uppercase)"
+      ]
+    },
+    "bodyFamily": {
+      "name": "Monotype Garamond",
+      "stack": "\"Monotype Garamond\", Garamond, \"Times New Roman\", serif",
+      "weights": [
+        400
+      ],
+      "sizes": [
+        "18px",
+        "16px"
+      ],
+      "lineHeights": [],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "h4 (18px/400)",
+        "p"
+      ]
+    },
+    "accentFamily": {
+      "name": "Saol Display",
+      "stack": "\"Saol Display\", Georgia, serif",
+      "weights": [
+        300
+      ],
+      "styles": [
+        "italic"
+      ],
+      "sourceSelectors": [
+        "section eyebrows: \"Featured Properties\", \"Four Seasons Resort\""
+      ]
+    },
+    "monoFamily": null,
+    "levels": {
+      "h1": {
+        "fontSize": 44,
+        "fontWeight": "200",
+        "count": 5,
+        "score": 49.19
+      },
+      "h2": {
+        "fontSize": 36,
+        "fontWeight": "400",
+        "count": 7,
+        "score": 95.25
+      },
+      "h3": {
+        "fontSize": 16,
+        "fontWeight": "700",
+        "count": 32,
+        "score": 158.39
+      },
+      "h4": {
+        "fontSize": 18,
+        "fontWeight": "400",
+        "count": 56,
+        "score": 134.7
+      }
+    },
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.2222222222222223,
+        1.2857142857142858
+      ],
+      "matchedScale": null
+    },
+    "loadStrategy": "swap",
+    "files": [
+      {
+        "url": "https://www.fourseasons.com/ (via public/fs/fonts/NeueHelvetica45Light_normal_normal.woff2, captured 2026-12-16)",
+        "family": "Neue Helvetica",
+        "weight": 300,
+        "style": "normal",
+        "localPath": "../public/fs/fonts/NeueHelvetica45Light_normal_normal.woff2",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.fourseasons.com/ (via public/fs/fonts/NeueHelvetica65Medium_normal_normal.woff2, captured 2026-12-16)",
+        "family": "Neue Helvetica",
+        "weight": 500,
+        "style": "normal",
+        "localPath": "../public/fs/fonts/NeueHelvetica65Medium_normal_normal.woff2",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.fourseasons.com/ (via public/fs/fonts/SaolDisplay-Light.woff2, captured 2026-12-16)",
+        "family": "Saol Display",
+        "weight": 300,
+        "style": "normal",
+        "localPath": "../public/fs/fonts/SaolDisplay-Light.woff2",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.fourseasons.com/ (via public/fs/fonts/SaolDisplay-LightItalic.woff2, captured 2026-12-16)",
+        "family": "Saol Display",
+        "weight": 300,
+        "style": "italic",
+        "localPath": "../public/fs/fonts/SaolDisplay-LightItalic.woff2",
+        "licensingFlag": "private"
+      }
+    ]
+  },
+  "spacing": {
+    "baseUnit": 5,
+    "scale": [
+      5,
+      10,
+      15,
+      20,
+      30,
+      40,
+      60,
+      70,
+      90
+    ],
+    "sectionPadding": "70px",
+    "containerMaxWidth": null,
+    "gridGap": "20px"
+  },
+  "motifs": {
+    "radius": "5px",
+    "radiusNote": "cards and buttons are square-cornered in practice; 4-5px appears on form controls",
+    "shadows": [
+      "rgba(0, 0, 0, 0.25) 0px 3px 20px 0px",
+      "rgba(3, 3, 3, 0.12) 0px 5px 15px 0px",
+      "rgba(0, 0, 0, 0.25) 0px 0px 20px 0px"
+    ],
+    "gradients": [
+      "linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0))",
+      "linear-gradient(0deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0))"
+    ],
+    "patterns": [
+      "full-bleed-photo-hero",
+      "wide-tracked-uppercase-nav",
+      "italic-serif-eyebrow",
+      "carousel-with-arrows",
+      "image-card-grid",
+      "black-on-white-ghost-buttons"
+    ]
+  },
+  "componentStyle": {
+    "button": {
+      "shape": "rectangle, square corners",
+      "text": "uppercase, wide tracking, 700",
+      "hover": [
+        {
+          "kind": "button",
+          "from": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)"
+          },
+          "to": {
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)"
+          },
+          "count": 12,
+          "sources": [
+            {
+              "url": "https://www.fourseasons.com/",
+              "selector": "#main > div:nth-of-type(4) > div > div > div:nth-of-type(2) > a"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/",
+              "selector": "#main > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/",
+              "selector": "#main > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/dining/",
+              "selector": "#TopNav-mainNav > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(3) > a"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/experiences/",
+              "selector": "#main > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(2) > div > a"
+            }
+          ]
+        },
+        {
+          "kind": "button",
+          "from": {
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)"
+          },
+          "to": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)"
+          },
+          "count": 10,
+          "sources": [
+            {
+              "url": "https://www.fourseasons.com/",
+              "selector": "#TopNav-mainNav > div:nth-of-type(2) > div:nth-of-type(1) > a"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/dining/",
+              "selector": "#FullscreenHero > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > button"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/dining/",
+              "selector": "div:nth-of-type(4) > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/dining/",
+              "selector": "ul > div > div > li:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3) > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/experiences/",
+              "selector": "#TopNav-mainNav > div:nth-of-type(2) > div:nth-of-type(1) > a"
+            }
+          ]
+        }
+      ]
+    },
+    "link": {
+      "hover": [
+        {
+          "kind": "link",
+          "from": {
+            "color": "rgb(255, 255, 255)"
+          },
+          "to": {
+            "color": "rgb(153, 153, 153)"
+          },
+          "count": 10,
+          "sources": [
+            {
+              "url": "https://www.fourseasons.com/",
+              "selector": "#TopNav-mainNav > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a"
+            },
+            {
+              "url": "https://www.fourseasons.com/",
+              "selector": "#TopNav-mainNav > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/",
+              "selector": "ul > div > div > li:nth-of-type(1) > div > div > div > a"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/",
+              "selector": "#TopNav-mainNav > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://www.fourseasons.com/maui/dining/",
+              "selector": "#FullscreenHero > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(1)"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "fingerprint": "Hotels & Resorts / Residence Rentals / Residences / Dining / Private Jet / Yachts / More... + CHECK RATES",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "name": "property-header",
+      "fingerprint": "Resort Overview / Accommodations / Offers / Dining / More... + booking bar (check in, guests)",
+      "pages": [
+        "maui",
+        "oahu",
+        "paris",
+        "maui-dining",
+        "maui-spa",
+        "maui-experiences"
+      ]
+    },
+    {
+      "name": "site-footer",
+      "fingerprint": "About / Reservations / News / More",
+      "pages": [
+        "index",
+        "maui",
+        "oahu",
+        "maui-dining",
+        "maui-spa",
+        "maui-experiences",
+        "paris"
+      ]
+    }
+  ],
+  "iconFont": {
+    "family": "fs-iconfont",
+    "localPath": "../public/fs/fonts/fs-iconfont.woff2",
+    "glyphs": [
+      {
+        "class": "Navigation-logo",
+        "codepoint": "U+F18E"
+      },
+      {
+        "class": "Navigation-menuButton",
+        "codepoint": "U+F141"
+      },
+      {
+        "class": "icon icon-person",
+        "codepoint": "U+F22A"
+      },
+      {
+        "class": "CTA CTA--arrow--dark labels-button-1 HoverCardGrid-GenericCard-cta HoverCardGri…",
+        "codepoint": "U+F105"
+      },
+      {
+        "class": "PageFooter-socialProperty PageFooter-socialProperty--facebook",
+        "codepoint": "U+F133"
+      },
+      {
+        "class": "AnimatedCardCarousel-pagination--button AnimatedCardCarousel-pagination--next B…",
+        "codepoint": "U+F118"
+      },
+      {
+        "class": "AnimatedCardCarousel-pagination--button AnimatedCardCarousel-pagination--prev B…",
+        "codepoint": "U+F117"
+      },
+      {
+        "class": "PageFooter-socialProperty PageFooter-socialProperty--instagram",
+        "codepoint": "U+F149"
+      },
+      {
+        "class": "icon icon-dining QuickLinks-link--icon",
+        "codepoint": "U+F128"
+      },
+      {
+        "class": "icon icon-spa QuickLinks-link--icon",
+        "codepoint": "U+F182"
+      },
+      {
+        "class": "PageFooter-socialProperty PageFooter-socialProperty--youtube",
+        "codepoint": "U+F19F"
+      },
+      {
+        "class": "QuickLinks-carousel-button QuickLinks-carousel-button--next Button--nextIcon--d…",
+        "codepoint": "U+F118"
+      },
+      {
+        "class": "QuickLinks-carousel-button QuickLinks-carousel-button--prev Button--prevIcon--d…",
+        "codepoint": "U+F117"
+      },
+      {
+        "class": "Video-playButton Button--pauseIcon--dark",
+        "codepoint": "U+F169"
+      },
+      {
+        "class": "icon icon-beds QuickLinks-link--icon",
+        "codepoint": "U+F109"
+      },
+      {
+        "class": "icon icon-location_pin QuickLinks-link--icon",
+        "codepoint": "U+F153"
+      },
+      {
+        "class": "icon icon-photo_and_video QuickLinks-link--icon",
+        "codepoint": "U+F1CB"
+      },
+      {
+        "class": "icon icon-time",
+        "codepoint": "U+F1BA"
+      },
+      {
+        "class": "icon icon-time TallImageCard-icon",
+        "codepoint": "U+F1BA"
+      },
+      {
+        "class": "icon icon-tray_removal QuickLinks-link--icon",
+        "codepoint": "U+F18D"
+      },
+      {
+        "class": "Button--close--light WarningModal-closeCTA",
+        "codepoint": "U+F11A"
+      },
+      {
+        "class": "ExperienceCards-nextButton ExperienceCards-navigationButton Button--nextIcon--l…",
+        "codepoint": "U+F118"
+      },
+      {
+        "class": "ExperienceCards-prevButton ExperienceCards-navigationButton Button--prevIcon--l…",
+        "codepoint": "U+F117"
+      },
+      {
+        "class": "icon icon-chevron_left WgTabContainer-tabs-arrow-left",
+        "codepoint": "U+F117"
+      },
+      {
+        "class": "icon icon-chevron_right WgTabContainer-tabs-arrow-right",
+        "codepoint": "U+F118"
+      },
+      {
+        "class": "icon icon-itinerary TallImageCard-icon",
+        "codepoint": "U+F14D"
+      },
+      {
+        "class": "Accordion-item-title ty-c1",
+        "codepoint": "U+F16D"
+      },
+      {
+        "class": "PageFooter-socialProperty PageFooter-socialProperty--pinterest",
+        "codepoint": "U+F16A"
+      },
+      {
+        "class": "PageFooter-socialProperty PageFooter-socialProperty--twitter",
+        "codepoint": "U+F192"
+      },
+      {
+        "class": "TabbedHero-logo Navigation-logo",
+        "codepoint": "U+F18E"
+      },
+      {
+        "class": "icon icon-adventure hotelSearchBar-group-icon",
+        "codepoint": "U+F1DC"
+      },
+      {
+        "class": "icon icon-arrow_right LandscapeCard-arrow",
+        "codepoint": "U+F105"
+      },
+      {
+        "class": "icon icon-arts_culture hotelSearchBar-group-icon",
+        "codepoint": "U+F1DD"
+      },
+      {
+        "class": "icon icon-beach hotelSearchBar-group-icon",
+        "codepoint": "U+F1A2"
+      },
+      {
+        "class": "icon icon-close",
+        "codepoint": "U+F11A"
+      },
+      {
+        "class": "icon icon-cocktail hotelSearchBar-group-icon",
+        "codepoint": "U+F1DF"
+      },
+      {
+        "class": "icon icon-culinary_experience hotelSearchBar-group-icon",
+        "codepoint": "U+F1E2"
+      },
+      {
+        "class": "icon icon-dining hotelSearchBar-group-icon",
+        "codepoint": "U+F128"
+      },
+      {
+        "class": "icon icon-diving_snorkeling hotelSearchBar-group-icon",
+        "codepoint": "U+F1D2"
+      },
+      {
+        "class": "icon icon-download",
+        "codepoint": "U+F227"
+      }
+    ]
+  },
+  "voice": {
+    "heroHeadline": "DiscoverFour Seasons",
+    "firstParagraph": "Whether staying for business or leisure, discover our most inspiring properties all around the world.",
+    "ctaSamples": [
+      "SKIP TO MAIN CONTENT",
+      "DOWNLOAD THE APP"
+    ],
+    "linkList": [
+      "Go to the Four Seasons home page",
+      "Hotels & Resorts",
+      "Residence Rentals",
+      "Residences",
+      "Dining",
+      "Private Jet",
+      "Yachts",
+      "More..."
+    ],
+    "heroImage": "https://www.fourseasons.com/alt/img-opt/~65.1701.0,0000-150,5459-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/FSH/FSH_4400_original.jpg",
+    "heroMedium": {
+      "kind": "video",
+      "note": "property heroes play muted background video (pause control bottom-right, see Oahu screenshot); homepage hero is a still",
+      "pages": [
+        "maui",
+        "oahu"
+      ]
+    },
+    "tone": "quiet, assured luxury; sensory place-led copy (\"An oceanfront idyll and a mountain wellness retreat\"); uppercase wide-tracked labels"
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "load more",
+        "count": 13
+      },
+      {
+        "label": "legal notice",
+        "count": 12
+      },
+      {
+        "label": "cookie preferences",
+        "count": 12
+      },
+      {
+        "label": "view offer",
+        "count": 12
+      },
+      {
+        "label": "dining",
+        "count": 11
+      },
+      {
+        "label": "contact us",
+        "count": 11
+      },
+      {
+        "label": "residences",
+        "count": 10
+      },
+      {
+        "label": "details",
+        "count": 10
+      }
+    ],
+    "headingFrequency": [
+      {
+        "text": "about",
+        "pages": 7
+      },
+      {
+        "text": "reservations",
+        "pages": 7
+      },
+      {
+        "text": "news",
+        "pages": 7
+      },
+      {
+        "text": "more",
+        "pages": 7
+      },
+      {
+        "text": "featured offers",
+        "pages": 3
+      },
+      {
+        "text": "you may also like",
+        "pages": 3
+      }
+    ],
+    "toneMetrics": {
+      "headingsUppercasePercent": 3,
+      "headingsUppercaseNote": "DOM text; most headings are uppercased by CSS text-transform, so the visual share is higher",
+      "distinctHeadings": 81,
+      "distinctCtaLabels": 114
+    }
+  },
+  "crossPromo": {
+    "blocks": [
+      "Featured Properties carousel (Residences / Hotels and Resorts / Villa & Residence Rentals tabs)",
+      "Explore More with Four Seasons"
+    ]
+  },
+  "register": "brand"
+}

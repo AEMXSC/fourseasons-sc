@@ -1,0 +1,151 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 9,
+    "selection": "pages",
+    "source": "pages",
+    "max": 25,
+    "concurrency": 2
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://www.fourseasons.com/alt/fshr/design3/images/favicon/favicon-32x32.png",
+    "file": "assets/favicon.png"
+  },
+  "crawl": {
+    "failures": [
+      {
+        "url": "c:/Program%20Files/Git/",
+        "slug": "program-20files-git",
+        "errorClass": "ContentTypeError",
+        "message": "content-type ",
+        "at": "2026-12-23T02:27:35.705Z"
+      }
+    ],
+    "degraded": [],
+    "redirects": [
+      {
+        "url": "https://www.fourseasons.com/offers/",
+        "kind": "http",
+        "status": 301,
+        "chain": [
+          {
+            "url": "https://www.fourseasons.com/offers/",
+            "status": 301
+          },
+          {
+            "url": "https://www.fourseasons.com/possibilities/properties.html",
+            "status": 301
+          },
+          {
+            "url": "https://www.fourseasons.com/",
+            "status": 200
+          }
+        ],
+        "target": "https://www.fourseasons.com/"
+      }
+    ],
+    "notFound": {
+      "url": "https://www.fourseasons.com/stardust-404-c4feb341",
+      "status": 404,
+      "fingerprint": null
+    },
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "runs": [
+    {
+      "at": "2026-12-23T02:28:09.238Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 9,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 2
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "c:/Program%20Files/Git/",
+            "slug": "program-20files-git",
+            "errorClass": "ContentTypeError",
+            "message": "content-type ",
+            "at": "2026-12-23T02:27:35.705Z"
+          }
+        ],
+        "degraded": [],
+        "redirects": [
+          {
+            "url": "https://www.fourseasons.com/offers/",
+            "kind": "http",
+            "status": 301,
+            "chain": [
+              {
+                "url": "https://www.fourseasons.com/offers/",
+                "status": 301
+              },
+              {
+                "url": "https://www.fourseasons.com/possibilities/properties.html",
+                "status": 301
+              },
+              {
+                "url": "https://www.fourseasons.com/",
+                "status": 200
+              }
+            ],
+            "target": "https://www.fourseasons.com/"
+          }
+        ],
+        "notFound": {
+          "url": "https://www.fourseasons.com/stardust-404-c4feb341",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "index",
+      "verdict": "ok",
+      "notes": "thumbnail read; layout matches record; consent banner not dismissed; visible across the top third of the fold in the screenshot, content intact"
+    },
+    {
+      "slug": "maui",
+      "verdict": "ok",
+      "notes": "thumbnail read; layout matches record; consent banner not dismissed; visible across the top third of the fold in the screenshot, content intact"
+    },
+    {
+      "slug": "maui-experiences",
+      "verdict": "ok",
+      "notes": "thumbnail read; layout matches record; consent banner not dismissed; visible across the top third of the fold in the screenshot, content intact"
+    },
+    {
+      "slug": "oahu",
+      "verdict": "ok",
+      "notes": "thumbnail written (floor size); same template family as maui; not read individually"
+    },
+    {
+      "slug": "maui-dining",
+      "verdict": "ok",
+      "notes": "thumbnail written (floor size); same template family as maui; not read individually"
+    },
+    {
+      "slug": "maui-spa",
+      "verdict": "ok",
+      "notes": "thumbnail written (floor size); same template family as maui; not read individually"
+    },
+    {
+      "slug": "paris",
+      "verdict": "ok",
+      "notes": "thumbnail written (floor size); same template family as maui; not read individually"
+    }
+  ]
+}

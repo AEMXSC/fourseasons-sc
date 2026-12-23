@@ -1,0 +1,16 @@
+{"ts":"2026-12-23T02:26:40Z","skill":"stardust:stardust","phase":"setup","event":"end","detail":"project init"}
+{"ts":"2026-12-23T02:26:57Z","skill":"stardust:extract","phase":"setup","event":"start"}
+{"ts":"2026-12-23T02:27:29Z","skill":"stardust:extract","phase":"discovery","event":"start"}
+{"ts":"2026-12-23T02:27:29Z","skill":"stardust:extract","phase":"per-page-extraction","event":"start"}
+{"ts":"2026-12-23T02:28:20Z","skill":"stardust:extract","phase":"per-page-extraction","event":"end","detail":"7/8 captured; /offers/ 301->/"}
+{"ts":"2026-12-23T02:28:20Z","skill":"stardust:extract","phase":"discovery","event":"end"}
+{"ts":"2026-12-23T02:28:31Z","skill":"stardust:extract","phase":"vision-verification","event":"start"}
+{"ts":"2026-12-23T02:29:06Z","skill":"stardust:extract","phase":"vision-verification","event":"end"}
+{"ts":"2026-12-23T02:29:06Z","skill":"stardust:extract","phase":"brand-surface-extraction","event":"start"}
+{"ts":"2026-12-23T02:34:14Z","skill":"stardust:extract","phase":"brand-surface-extraction","event":"end"}
+{"ts":"2026-12-23T02:34:14Z","skill":"stardust:extract","phase":"seed","event":"start"}
+{"ts":"2026-12-23T02:35:34Z","skill":"stardust:extract","phase":"seed","event":"end"}
+{"ts":"2026-12-23T02:35:34Z","skill":"stardust:extract","phase":"brand-review","event":"start"}
+{"ts":"2026-12-23T02:37:39Z","skill":"stardust:extract","phase":"brand-review","event":"end","detail":"11 tensions"}
+{"ts":"2026-12-23T02:37:40Z","skill":"stardust:extract","phase":"state-and-report","event":"start"}
+{"ts":"2026-12-23T02:37:59Z","skill":"stardust:extract","phase":"state-and-report","event":"end","detail":"7 extracted, 1 redirect"}

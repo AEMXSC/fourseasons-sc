@@ -1,0 +1,146 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-23T02:37:59.560Z",
+    "stardustVersion": "1.1.5"
+  },
+  "site": {
+    "originUrl": "https://www.fourseasons.com",
+    "deployUrl": null,
+    "extractedAt": "2026-12-23T02:37:59.560Z",
+    "pageCap": 8,
+    "totalDiscovered": 8,
+    "crawled": 7
+  },
+  "flow": "redesign",
+  "flowChosenAt": "2026-12-23T02:37:59.560Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://www.fourseasons.com/",
+      "title": "Four Seasons Hotels and Resorts | Luxury Hotels | Four Seasons",
+      "type": "landing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-23T02:37:59.560Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "maui",
+      "url": "https://www.fourseasons.com/maui/",
+      "title": "Maui Luxury 5 Star Beach Resort | Four Seasons Maui at Wailea",
+      "type": "property",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-23T02:37:59.560Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/maui.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "oahu",
+      "url": "https://www.fourseasons.com/oahu/",
+      "title": "Oahu Resort | Luxury Resort on the Beach",
+      "type": "property",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-23T02:37:59.560Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/oahu.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "paris",
+      "url": "https://www.fourseasons.com/paris/",
+      "title": "Luxury Hotel Paris | Five-Star | Four Seasons Hotel George V, Paris",
+      "type": "property",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-23T02:37:59.560Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/paris.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "maui-dining",
+      "url": "https://www.fourseasons.com/maui/dining/",
+      "title": "Wailea Restaurants & Fine Dining in Maui | Four Seasons Resort Maui",
+      "type": "property-section",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-23T02:37:59.560Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/maui-dining.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "maui-spa",
+      "url": "https://www.fourseasons.com/maui/spa/",
+      "title": "Maui Luxury Spa in Wailea | Kai Holo Spa at Four Seasons Maui",
+      "type": "property-section",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-23T02:37:59.560Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/maui-spa.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "maui-experiences",
+      "url": "https://www.fourseasons.com/maui/experiences/",
+      "title": "Hawaiian Experiences & Activities in Maui | Four Seasons",
+      "type": "property-section",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-23T02:37:59.560Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/maui-experiences.json",
+      "prototypePath": null,
+      "migratedPath": null
+    }
+  ]
+}

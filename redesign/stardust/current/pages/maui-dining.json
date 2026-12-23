@@ -1,0 +1,1027 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-23T02:27:53.632Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "maui-dining",
+  "url": "https://www.fourseasons.com/maui/dining/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-23T02:27:53.632Z",
+  "finalUrl": "https://www.fourseasons.com/maui/dining/",
+  "title": "Wailea Restaurants & Fine Dining in Maui | Four Seasons Resort Maui",
+  "description": "Resort Casual meets fine dining in Wailea, Maui at Four Seasons, where Spago, Ferraro's, DUO and KOMO showcase classic Hawaiian ingredients by the oceanfront.",
+  "og": {
+    "title": "Wailea Restaurants & Fine Dining in Maui | Four Seasons Resort Maui",
+    "description": "Resort Casual meets fine dining in Wailea, Maui at Four Seasons, where Spago, Ferraro's, DUO and KOMO showcase classic Hawaiian ingredients by the oceanfront.",
+    "image": "https://www.fourseasons.com/etc/designs/fourseasons/img/logos/global/FS_Header_Logo.png",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Oceanfront Fine Dining in Maui"
+    },
+    {
+      "tag": "h2",
+      "text": "Resort Casual Fine Dining with Hawaiian Hospitality"
+    },
+    {
+      "tag": "h2",
+      "text": "All Food and Drink"
+    },
+    {
+      "tag": "h3",
+      "text": "KOMO"
+    },
+    {
+      "tag": "h3",
+      "text": "Exceptional Dining"
+    },
+    {
+      "tag": "h3",
+      "text": "Culinary Activities"
+    },
+    {
+      "tag": "h2",
+      "text": "The Team"
+    },
+    {
+      "tag": "h3",
+      "text": "Ryan Schelling"
+    },
+    {
+      "tag": "h3",
+      "text": "Ashish \"Ash\" Thalakkat"
+    },
+    {
+      "tag": "h2",
+      "text": "You May Also Like"
+    },
+    {
+      "tag": "h4",
+      "text": "About"
+    },
+    {
+      "tag": "h4",
+      "text": "Reservations"
+    },
+    {
+      "tag": "h4",
+      "text": "News"
+    },
+    {
+      "tag": "h4",
+      "text": "More"
+    }
+  ],
+  "body": [
+    "Resort Overview",
+    "Accommodations",
+    "Premium Rooms & Suites",
+    "Offers",
+    "Dining",
+    "More...ExperiencesSpa & WellnessServices & AmenitiesLocationGolfPickleballCouplesWeddingsSustainabilityContact UsWinter is Whale SeasonPhotos & VideosWhat to do in MauiPools & BeachFitnessFamilyMeetings & EventsResort TransformationSeasonal",
+    "SushiKOMODiscover KOMO, a sushi restaurant in Maui offering refined Japanese cuisine above the shores of Wailea. Guided by Tokyo-born Chef Kiyo Ikeda, the menu is shaped by twice-weekly shipments from Japan, resulting in sushi that celebrates rarity, seasonality and the precision of Japanese technique.reserve a table Learn More",
+    "Sushi",
+    "“My goal is finding balance in the dining experience, crafting dishes that play with flavour, aromas, temperatures, colours and textures that involve all the senses and complement the setting and atmosphere.”",
+    "“My goal is finding balance in the dining experience, crafting dishes that play with flavour, aromas, temperatures, colours and textures that involve all the senses and complement the setting and atmosphere.”",
+    "“It’s incredible how many choose to end their dining experiences at Four Seasons Resort Maui on a sweet note. If there was ever any doubt, I can assure you: people still love dessert.”",
+    "“It’s incredible how many choose to end their dining experiences at Four Seasons Resort Maui on a sweet note. If there was ever any doubt, I can assure you: people still love dessert.”",
+    "Things To Do",
+    "Experiences",
+    "Spa and Wellness",
+    "About Us",
+    "Four Seasons for Good",
+    "Health and Safety",
+    "Careers",
+    "Contact Us",
+    "Request an Invoice",
+    "Find a Reservation",
+    "Email Preferences",
+    "Press Room",
+    "New Openings",
+    "Magazine",
+    "Newsletter",
+    "Shop",
+    "Private Jet",
+    "Yachts",
+    "Residences",
+    "Villa & Residence Rentals",
+    "Gift Cards",
+    "facebook",
+    "instagram",
+    "youtube",
+    "Legal Notice",
+    "Cookie Preferences",
+    "Do Not Sell My Personal Information",
+    "Accessibility Policy",
+    "Modern Slavery Statement",
+    "©Four Seasons Hotels Limited 1997-2026. All Rights Reserved."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "SKIP TO MAIN CONTENT",
+      "href": "#main"
+    },
+    {
+      "label": "All Hotels and Resorts",
+      "href": "/find_a_hotel_or_resort/"
+    },
+    {
+      "label": "Sign In",
+      "href": null
+    },
+    {
+      "label": "Go to the Four Seasons home page",
+      "href": "/"
+    },
+    {
+      "label": "Four Seasons Resort Maui at Wailea",
+      "href": "/maui/"
+    },
+    {
+      "label": "Resort Overview",
+      "href": "/maui/"
+    },
+    {
+      "label": "Accommodations",
+      "href": "/maui/accommodations/"
+    },
+    {
+      "label": "Premium Rooms & Suites",
+      "href": "/maui/accommodations/premium-rooms-and-suites-overview/"
+    },
+    {
+      "label": "Offers",
+      "href": "/maui/offers/"
+    },
+    {
+      "label": "Dining",
+      "href": "/maui/dining/"
+    },
+    {
+      "label": "More...",
+      "href": null
+    },
+    {
+      "label": "Cart",
+      "href": null
+    },
+    {
+      "label": "Check Rates",
+      "href": "https://reservations.fourseasons.com/en?cawConfig.customBooker=true&generalReservationForm.locationId=OGG516"
+    },
+    {
+      "label": "+1 (808) 874-8000",
+      "href": "tel:+18088748000"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/maui/contact-us/"
+    },
+    {
+      "label": "All Food and Drink",
+      "href": "#all_food_and_drink"
+    },
+    {
+      "label": "reserve a table",
+      "href": null
+    },
+    {
+      "label": "Learn More",
+      "href": "/maui/dining/restaurants/komo/"
+    },
+    {
+      "label": "Previous slide",
+      "href": null
+    },
+    {
+      "label": "Next slide",
+      "href": null
+    },
+    {
+      "label": "FeaturedUltimate DinnerFrom CAD 2,729",
+      "href": "/maui/dining/culinary-experiences/exceptional-dining/ultimate-dinner?_s_icmp=shpcart_dining_product/"
+    },
+    {
+      "label": "Wailea Point Ultimate DinnerFrom CAD 5,315",
+      "href": "/maui/dining/culinary-experiences/exceptional-dining/wailea-point-private-dining?_s_icmp=shpcart_dining_product/"
+    },
+    {
+      "label": "Adult Pool Ultimate DinnerFrom CAD 9,912",
+      "href": "/maui/dining/culinary-experiences/exceptional-dining/adult-pool-ultimate-dinner?_s_icmp=shpcart_dining_product/"
+    },
+    {
+      "label": "Load More",
+      "href": null
+    },
+    {
+      "label": "Private Mai Tai Demonstration Class1 hourFrom CAD 359",
+      "href": "/maui/dining/culinary-experiences/culinary-activities/private-mai-tai-demonstration-class?_s_icmp=shpcart_dining_product/"
+    },
+    {
+      "label": "Details",
+      "href": "/maui/experiences/what-to-do-in-maui/"
+    },
+    {
+      "label": "About Us",
+      "href": "https://www.fourseasons.com/about_four_seasons/"
+    },
+    {
+      "label": "Four Seasons for Good",
+      "href": "/landing-pages/corporate/esg/"
+    },
+    {
+      "label": "Health and Safety",
+      "href": "/leadwithcare/"
+    },
+    {
+      "label": "Careers",
+      "href": "https://careers.fourseasons.com"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact-us/"
+    },
+    {
+      "label": "Request an Invoice",
+      "href": "https://www.fourseasons.com/folio-request/"
+    },
+    {
+      "label": "Find a Reservation",
+      "href": "https://reservations.fourseasons.com/find-reservations"
+    },
+    {
+      "label": "Email Preferences",
+      "href": "https://www.fourseasons.com/email-sign-up/"
+    },
+    {
+      "label": "Press Room",
+      "href": "https://press.fourseasons.com/"
+    },
+    {
+      "label": "New Openings",
+      "href": "https://www.fourseasons.com/newopenings/"
+    },
+    {
+      "label": "Magazine",
+      "href": "https://www.fourseasons.com/magazine/"
+    },
+    {
+      "label": "Newsletter",
+      "href": "/email-sign-up/"
+    },
+    {
+      "label": "Shop",
+      "href": "https://shop.fourseasons.com/"
+    },
+    {
+      "label": "Private Jet",
+      "href": "https://www.fourseasons.com/privatejet/"
+    },
+    {
+      "label": "Yachts",
+      "href": "https://www.fourseasonsyachts.com/?utm_source=fshr&utm_medium=web&utm_campaign=yachtsfooter"
+    },
+    {
+      "label": "Residences",
+      "href": "/residences/private_residences/"
+    },
+    {
+      "label": "Villa & Residence Rentals",
+      "href": "/villa-residence-rentals/"
+    },
+    {
+      "label": "Gift Cards",
+      "href": "https://fourseasons.buyatab.com/custom/fourseasons/giftcard/"
+    },
+    {
+      "label": "facebook",
+      "href": "https://www.facebook.com/FourSeasons"
+    },
+    {
+      "label": "instagram",
+      "href": "https://www.instagram.com/fourseasons/"
+    },
+    {
+      "label": "youtube",
+      "href": "https://www.youtube.com/fourseasons"
+    },
+    {
+      "label": "Legal Notice",
+      "href": "/legal/"
+    },
+    {
+      "label": "Cookie Preferences",
+      "href": null
+    },
+    {
+      "label": "Do Not Sell My Personal Information",
+      "href": "/content/fshr/pages/en/do-not-sell-my-personal-information"
+    },
+    {
+      "label": "Accessibility Policy",
+      "href": "/legal/accessibility-policy/"
+    },
+    {
+      "label": "Modern Slavery Statement",
+      "href": "/content/dam/fourseasons/images/web/FSH/PDFs/Four-Seasons-2026-Modern-Slavery-Statement.pdf"
+    },
+    {
+      "label": "Legal Notice",
+      "href": "https://www.fourseasons.com/legal/"
+    },
+    {
+      "label": "Cookie Preferences",
+      "href": null
+    },
+    {
+      "label": "Agree",
+      "href": null
+    }
+  ],
+  "links": [
+    "https://www.fourseasons.com/maui/dining/#main",
+    "https://www.fourseasons.com/find_a_hotel_or_resort/",
+    "https://reservations.fourseasons.com/profile",
+    "https://www.fourseasons.com/maui/dining/",
+    "https://www.fourseasons.com/jp/maui/dining/",
+    "https://www.fourseasons.com/",
+    "https://www.fourseasons.com/maui/",
+    "https://www.fourseasons.com/maui/accommodations/",
+    "https://www.fourseasons.com/maui/accommodations/premium-rooms-and-suites-overview/",
+    "https://www.fourseasons.com/maui/offers/",
+    "https://www.fourseasons.com/maui/experiences/",
+    "https://www.fourseasons.com/maui/spa/",
+    "https://www.fourseasons.com/maui/services-and-amenities/",
+    "https://www.fourseasons.com/maui/getting-here/",
+    "https://www.fourseasons.com/maui/golf/",
+    "https://www.fourseasons.com/maui/services-and-amenities/tennis-and-pickleball/",
+    "https://www.fourseasons.com/maui/services-and-amenities/couples/",
+    "https://www.fourseasons.com/maui/weddings/",
+    "https://www.fourseasons.com/maui/services-and-amenities/sustainability/",
+    "https://www.fourseasons.com/maui/contact-us/",
+    "https://www.fourseasons.com/maui/landing-pages/property/whale-watching/",
+    "https://www.fourseasons.com/maui/photos-and-videos/",
+    "https://www.fourseasons.com/maui/experiences/what-to-do-in-maui/",
+    "https://www.fourseasons.com/maui/services-and-amenities/pools/",
+    "https://www.fourseasons.com/maui/services-and-amenities/fitness/",
+    "https://www.fourseasons.com/maui/services-and-amenities/family/",
+    "https://www.fourseasons.com/maui/meetings-and-events/",
+    "https://www.fourseasons.com/maui/evolution/",
+    "https://www.fourseasons.com/maui/seasonal/",
+    "https://reservations.fourseasons.com/en?cawConfig.customBooker=true&generalReservationForm.locationId=OGG516",
+    "https://www.fourseasons.com/maui/meetings-and-events/meetings/",
+    "https://www.fourseasons.com/maui/meetings-and-events/events/",
+    "https://www.fourseasons.com/maui/meetings-and-events/incentive-travel/",
+    "https://www.fourseasons.com/maui/meetings-and-events/food-and-beverage/",
+    "https://www.fourseasons.com/maui/meetings-and-events/request-proposal/",
+    "https://www.fourseasons.com/maui/weddings/venues/",
+    "https://www.fourseasons.com/maui/weddings/packages/",
+    "https://www.fourseasons.com/maui/weddings/planning/",
+    "https://www.fourseasons.com/maui/weddings/honeymoon/",
+    "https://www.fourseasons.com/maui/weddings/contact-us/",
+    "tel:+18088748000",
+    "https://www.fourseasons.com/maui/dining/#all_food_and_drink",
+    "https://www.fourseasons.com/maui/dining/restaurants/komo/",
+    "https://www.sevenrooms.com/reservations/spagomaui",
+    "https://www.fourseasons.com/maui/dining/restaurants/spago/",
+    "https://www.fourseasons.com/maui/dining/restaurants/ferraros/",
+    "https://www.fourseasons.com/maui/dining/restaurants/duo-steak-and-seafood/",
+    "https://www.fourseasons.com/maui/dining/in_room_dining/in_room_dining/",
+    "https://www.fourseasons.com/maui/dining/restaurants/beachwalk_cafe/",
+    "https://www.fourseasons.com/maui/dining/restaurants/poolside-dining/",
+    "https://www.fourseasons.com/maui/dining/restaurants/pantry/",
+    "https://www.fourseasons.com/maui/dining/lounges/lobby_lounge/",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/exceptional-dining/ultimate-dinner/?_s_icmp=shpcart_dining_product",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/exceptional-dining/ultimate-dinner?_s_icmp=shpcart_dining_product/",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/exceptional-dining/wailea-point-private-dining/?_s_icmp=shpcart_dining_product",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/exceptional-dining/wailea-point-private-dining?_s_icmp=shpcart_dining_product/",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/exceptional-dining/adult-pool-ultimate-dinner/?_s_icmp=shpcart_dining_product",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/exceptional-dining/adult-pool-ultimate-dinner?_s_icmp=shpcart_dining_product/",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/exceptional-dining/proposal-dinner/?_s_icmp=shpcart_dining_product",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/exceptional-dining/proposal-dinner?_s_icmp=shpcart_dining_product/",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/exceptional-dining/house-of-the-sun-breakfast-picnic/?_s_icmp=shpcart_dining_product",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/exceptional-dining/house-of-the-sun-breakfast-picnic?_s_icmp=shpcart_dining_product/",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/culinary-activities/private-mai-tai-demonstration-class/?_s_icmp=shpcart_dining_product",
+    "https://www.fourseasons.com/maui/dining/culinary-experiences/culinary-activities/private-mai-tai-demonstration-class?_s_icmp=shpcart_dining_product/",
+    "tel:",
+    "https://www.fourseasons.com/maui/discover/",
+    "https://www.fourseasons.com/about_four_seasons/",
+    "https://www.fourseasons.com/landing-pages/corporate/esg/",
+    "https://www.fourseasons.com/leadwithcare/",
+    "https://careers.fourseasons.com/",
+    "https://www.fourseasons.com/contact-us/",
+    "https://www.fourseasons.com/folio-request/",
+    "https://reservations.fourseasons.com/find-reservations",
+    "https://www.fourseasons.com/email-sign-up/",
+    "https://press.fourseasons.com/",
+    "https://www.fourseasons.com/newopenings/",
+    "https://www.fourseasons.com/magazine/",
+    "https://shop.fourseasons.com/",
+    "https://www.fourseasons.com/privatejet/",
+    "https://www.fourseasonsyachts.com/?utm_source=fshr&utm_medium=web&utm_campaign=yachtsfooter",
+    "https://www.fourseasons.com/residences/private_residences/",
+    "https://www.fourseasons.com/villa-residence-rentals/",
+    "https://fourseasons.buyatab.com/custom/fourseasons/giftcard/",
+    "https://www.facebook.com/FourSeasons",
+    "https://www.instagram.com/fourseasons/",
+    "https://www.youtube.com/fourseasons",
+    "https://www.fourseasons.com/legal/",
+    "https://www.fourseasons.com/privacy/",
+    "https://www.fourseasons.com/content/fshr/pages/en/do-not-sell-my-personal-information",
+    "https://www.fourseasons.com/legal/accessibility-policy/",
+    "https://www.fourseasons.com/content/dam/fourseasons/images/web/FSH/PDFs/Four-Seasons-2026-Modern-Slavery-Statement.pdf",
+    "https://www.fourseasons.com/maui/dining/#",
+    "https://www.fourseasons.com/do-not-sell-my-personal-information/",
+    "https://www.fourseasons.com/cookiepolicy/",
+    "https://www.onetrust.com/solutions/consent-and-preferences/"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1920.237,0083-466,2242-2522,2090-1418,7426/publish/content/dam/fourseasons/images/web/MAU/MAU_2780_original.jpg",
+        "alt": "",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~65.1920.237,0083-466,2242-2522,2090-1418,7426/publish/content/dam/fourseasons/images/web/MAU/MAU_2780_original.jpg",
+        "alt": "",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-163,5096-2048,0000-1152,0000/publish/content/dam/fourseasons/images/web/MAU/MAU_3015_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-229,4017-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MAU/MAU_2390_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-414,1304-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MAU/MAU_2806_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-169,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MAU/MAU_1007_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-1040,7574-1501,0000-844,3125/publish/content/dam/fourseasons/images/web/MAU/MAU_3152_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 956
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MAU/MAU_3296_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-214,0000-2048,0000-1152,0000/publish/content/dam/fourseasons/images/web/MAU/MAU_3037_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-163,5096-2048,0000-1152,0000/publish/content/dam/fourseasons/images/web/MAU/MAU_3015_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-229,4017-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MAU/MAU_2390_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-414,1304-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MAU/MAU_2806_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-169,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MAU/MAU_1007_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-1040,7574-1501,0000-844,3125/publish/content/dam/fourseasons/images/web/MAU/MAU_3152_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 956
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-312,5000-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MAU/MAU_3296_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-214,0000-2048,0000-1152,0000/publish/content/dam/fourseasons/images/web/MAU/MAU_3037_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 957
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~60..0,0000-311,2930-2000,0000-2500,0000/author/content/dam/fourseasons/images/web/MAU/MAU_2870_original.jpg",
+        "alt": "Ultimate Dinner",
+        "w": 2000,
+        "h": 2500
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~60..0,0000-1,2500-2398,0000-2997,5000/author/content/dam/fourseasons/images/web/MAU/MAU_2025_original.jpg",
+        "alt": "Wailea Point Ultimate Dinner",
+        "w": 2398,
+        "h": 2998
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~60..1230,0129-0,0000-1600,0000-2000,0000/author/content/dam/fourseasons/images/web/MAU/MAU_1400_original.jpg",
+        "alt": "Adult Pool Ultimate Dinner",
+        "w": 1600,
+        "h": 2000
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~60..0,0000-184,1381-2000,0000-2500,0000/author/content/dam/fourseasons/images/web/MAU/MAU_2868_original.jpg",
+        "alt": "Proposal Ultimate Dinner",
+        "w": 2000,
+        "h": 2500
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~60..0,0000-500,0000-2000,0000-2500,0000/author/content/dam/fourseasons/images/web/MAU/MAU_3235_original.jpg",
+        "alt": "House of the Sun Breakfast Picnic",
+        "w": 2000,
+        "h": 2500
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~60..700,0000-0,0000-1600,0000-2000,0000/author/content/dam/fourseasons/images/web/MAU/MAU_1953_original.jpg",
+        "alt": "Private Mai Tai  Demonstration Class",
+        "w": 1600,
+        "h": 2000
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.370.0,0000-166,6667-2000,0000-2666,6667/publish/content/dam/fourseasons/images/web/MAU/MAU_2763_original.jpg",
+        "alt": "Smiling chef in white uniform standing with arms crossed near a fountain",
+        "w": 370,
+        "h": 493
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~80.370.0,0000-169,3333-1996,0000-2661,3333/publish/content/dam/fourseasons/images/web/MAU/MAU_2941_original.jpg",
+        "alt": "Chef in white coat standing in front of tropical plants with hands clasped",
+        "w": 370,
+        "h": 493
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.37,2100-1013,7625-1489,6781-1986,2375/publish/content/dam/fourseasons/images/web/MAU/MAU_1301_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 2267
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.592,8555-0,0000-1686,0000-2248,0000/publish/content/dam/fourseasons/images/web/MAU/MAU_2746_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 2268
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-212,0135-2000,0000-2666,6667/publish/content/dam/fourseasons/images/web/MAU/MAU_2863_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 2268
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.37,2100-1013,7625-1489,6781-1986,2375/publish/content/dam/fourseasons/images/web/MAU/MAU_1301_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 2267
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.592,8555-0,0000-1686,0000-2248,0000/publish/content/dam/fourseasons/images/web/MAU/MAU_2746_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 2268
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/img-opt/~75.1701.0,0000-212,0135-2000,0000-2666,6667/publish/content/dam/fourseasons/images/web/MAU/MAU_2863_original.jpg",
+        "alt": "",
+        "w": 1701,
+        "h": 2268
+      },
+      {
+        "src": "https://www.fourseasons.com/alt/fshr/design3/images/FS_Brand_Logo2.svg",
+        "alt": "Four Seasons Hotels and resorts",
+        "w": 220,
+        "h": 102
+      },
+      {
+        "src": "https://cdn.cookielaw.org/logos/4213aba3-d916-4bc5-872c-d9f437f5b46a/99f3285c-28ee-4e5b-ac47-cae4af8f0e82/c32d83a3-eb66-4784-8afa-0308296dbff5/tree_large.png",
+        "alt": "Company Logo",
+        "w": 490,
+        "h": 256
+      },
+      {
+        "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+        "alt": "Powered by Onetrust",
+        "w": 568,
+        "h": 53
+      }
+    ],
+    "allImgCount": 50,
+    "cssBackgrounds": [],
+    "modals": [
+      "Check in — Check outSelected Dates December 22 2026 to December 23 202612/22/2026 - 12/23/2026Guests1 Room - 2 AdultsAdd Promo CodeCheck RatesHide",
+      "We and our third-party partners use cookies, pixels and other technology to collect information you provide to us and information about your interaction with our site to enhance site navigation, analyze site usage, and assist in our marketing efforts and customer service. By clicking Agree or Cookie Settings, you acknowledge our privacy practices described in our Privacy Notice, and you accept our Legal Notice (which contains important waivers). Privacy NoticeLegal NoticeCookie Preferences Agree",
+      "Privacy Preferences CenterWhen you visit our website, we or our third-party partners may store or retrieve information on your browser, mostly in the form of cookies. We use this information to make the site work as you expect it to, to conduct analytics, to provide you with online advertisements that are based on your interests, for advertising measurement purposes, to provide personalized content, and for other purposes as described in our Cookie Notice. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to find out more and change our default settings. Please Note: These choices are specific to your browser or device. You must reset your preferences if you clear cookies or use a different browser or device. Do Not Sell My Personal Information. Under certain privacy laws, you have the right to direct a business not to “sell” or “share” your information for targeted advertising purposes. You can exercise your right to opt-out at any time by taking both of the following steps: (1) opt out of Targeting cookies by sliding the toggles below to the LEFT, and (2) submitting a request using our Do Not Sell or Share My Personal Information form to be added to our suppression list. To learn more about your privacy rights, see our Privacy Notice or Cookie Notice. Cookie NoticePrivacy Notice Manage Consent PreferencesStrictly Necessary CookiesAlways ActiveThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work.Cookies DetailsFunctional Cookies Functional Cookies These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.Cookies DetailsPerformance Cookies Performance Cookies These cookies facilitate measurement and analytics for improved browsing and customer experience. They may be set by us or by third party providers whose services we have added to our pages. We use this information to measure website activity, count visits and traffic sources, know which pages are the most and least popular and see how visitors move around the site.Cookies DetailsTargeting Cookies Targeting Cookies These cookies may be set through our site by third-party social media and advertising partners. They may be used by those companies to uniquely identify your browser or device across sites over time to show you ads relevant to your interests, and for attribution, reporting and research purposes.Cookies DetailsBack ButtonCookie List Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox label label Confirm My Choices"
+    ],
+    "videos": [],
+    "iframes": [
+      {
+        "src": null,
+        "title": "Chat box"
+      }
+    ]
+  },
+  "customProps": {
+    "--font-neue-helvetica": "\"Neue Helvetica\"",
+    "--font-saol-display": "\"Saol Display\"",
+    "--font-eb-Garamond": "\"EB Garamond\"",
+    "--font-monotype-garamond": "\"Monotype Garamond\"",
+    "--font-cairo": "\"Cairo\"",
+    "--font-fs-iconfont": "\"fs-iconfont\"",
+    "--font-open-sans": "\"Open Sans\"",
+    "--breakpoint-md": "701px",
+    "--breakpoint-header": "1101px",
+    "--wide-grid-container-width-sm": "670px",
+    "--wide-grid-container-width-md": "714px",
+    "--wide-grid-container-width-lg": "1260px",
+    "--wide-grid-container-width-xl": "1680px",
+    "--color-black": "var(--color-black)",
+    "--color-white": "var(--color-white)",
+    "--color-neutral-0": "var(--color-neutral-0)",
+    "--color-neutral-100": "var(--color-neutral-100)",
+    "--color-neutral-200": "var(--color-neutral-200)",
+    "--color-neutral-300": "var(--color-neutral-300)",
+    "--color-neutral-400": "var(--color-neutral-400)",
+    "--color-neutral-500": "var(--color-neutral-500)",
+    "--color-neutral-600": "var(--color-neutral-600)",
+    "--color-neutral-700": "var(--color-neutral-700)",
+    "--color-neutral-800": "var(--color-neutral-800)",
+    "--color-neutral-900": "var(--color-neutral-900)",
+    "--color-neutral-1000": "var(--color-neutral-1000)",
+    "--color-neutral-1100": "var(--color-neutral-1100)",
+    "--color-neutral-1200": "var(--color-neutral-1200)",
+    "--color-neutral-1300": "var(--color-neutral-1300)",
+    "--color-neutral-1400": "var(--color-neutral-1400)",
+    "--color-neutral-1500": "var(--color-neutral-1500)",
+    "--color-neutral-1600": "var(--color-neutral-1600)",
+    "--color-neutral-1700": "var(--color-neutral-1700)",
+    "--color-red-100": "var(--color-red-100)",
+    "--color-red-200": "var(--color-red-200)",
+    "--color-red-300": "var(--color-red-300)",
+    "--color-red-400": "var(--color-red-400)",
+    "--color-red-500": "var(--color-red-500)",
+    "--color-red-600": "var(--color-red-600)",
+    "--color-red-700": "var(--color-red-700)",
+    "--color-red-800": "var(--color-red-800)",
+    "--color-red-900": "var(--color-red-900)",
+    "--color-red-1000": "var(--color-red-1000)",
+    "--color-red-1100": "var(--color-red-1100)",
+    "--color-red-1200": "var(--color-red-1200)",
+    "--color-yellow-100": "var(--color-yellow-100)",
+    "--color-yellow-200": "var(--color-yellow-200)",
+    "--color-yellow-300": "var(--color-yellow-300)",
+    "--color-yellow-400": "var(--color-yellow-400)",
+    "--color-yellow-500": "var(--color-yellow-500)",
+    "--color-yellow-600": "var(--color-yellow-600)",
+    "--color-yellow-700": "var(--color-yellow-700)",
+    "--color-yellow-800": "var(--color-yellow-800)",
+    "--color-yellow-900": "var(--color-yellow-900)",
+    "--color-yellow-1000": "var(--color-yellow-1000)",
+    "--color-yellow-1100": "var(--color-yellow-1100)",
+    "--color-yellow-1200": "var(--color-yellow-1200)",
+    "--color-green-100": "var(--color-green-100)",
+    "--color-green-200": "var(--color-green-200)",
+    "--color-green-300": "var(--color-green-300)",
+    "--color-green-400": "var(--color-green-400)",
+    "--color-green-500": "var(--color-green-500)",
+    "--color-green-600": "var(--color-green-600)",
+    "--color-green-700": "var(--color-green-700)",
+    "--color-green-800": "var(--color-green-800)",
+    "--color-green-900": "var(--color-green-900)",
+    "--color-green-1000": "var(--color-green-1000)",
+    "--color-green-1100": "var(--color-green-1100)",
+    "--color-green-1200": "var(--color-green-1200)",
+    "--color-blue-100": "var(--color-blue-100)",
+    "--color-blue-200": "var(--color-blue-200)",
+    "--color-blue-300": "var(--color-blue-300)",
+    "--color-blue-400": "var(--color-blue-400)",
+    "--color-blue-500": "var(--color-blue-500)",
+    "--color-blue-600": "var(--color-blue-600)",
+    "--color-blue-700": "var(--color-blue-700)",
+    "--color-blue-800": "var(--color-blue-800)",
+    "--color-blue-900": "var(--color-blue-900)",
+    "--color-blue-1000": "var(--color-blue-1000)",
+    "--color-blue-1100": "var(--color-blue-1100)",
+    "--color-blue-1200": "var(--color-blue-1200)",
+    "--color-eci-green-100": "var(--color-eci-green-100)",
+    "--color-eci-green-200": "var(--color-eci-green-200)",
+    "--color-eci-green-300": "var(--color-eci-green-300)",
+    "--color-eci-green-400": "var(--color-eci-green-400)",
+    "--color-eci-green-500": "var(--color-eci-green-500)",
+    "--color-eci-green-600": "var(--color-eci-green-600)",
+    "--color-eci-green-700": "var(--color-eci-green-700)",
+    "--color-eci-green-800": "var(--color-eci-green-800)",
+    "--color-eci-green-900": "var(--color-eci-green-900)",
+    "--color-eci-green-1000": "var(--color-eci-green-1000)",
+    "--color-eci-green-1100": "var(--color-eci-green-1100)",
+    "--color-eci-green-1200": "var(--color-eci-green-1200)",
+    "--color-eci-lime-green-100": "var(--color-eci-lime-green-100)",
+    "--color-eci-lime-green-200": "var(--color-eci-lime-green-200)",
+    "--color-eci-lime-green-300": "var(--color-eci-lime-green-300)",
+    "--color-eci-lime-green-400": "var(--color-eci-lime-green-400)",
+    "--color-eci-lime-green-500": "var(--color-eci-lime-green-500)",
+    "--color-eci-lime-green-600": "var(--color-eci-lime-green-600)",
+    "--color-eci-lime-green-700": "var(--color-eci-lime-green-700)",
+    "--color-eci-lime-green-800": "var(--color-eci-lime-green-800)",
+    "--color-eci-lime-green-900": "var(--color-eci-lime-green-900)",
+    "--color-eci-lime-green-1000": "var(--color-eci-lime-green-1000)",
+    "--color-eci-lime-green-1100": "var(--color-eci-lime-green-1100)",
+    "--color-eci-lime-green-1200": "var(--color-eci-lime-green-1200)",
+    "--color-eci-powder-blue-100": "var(--color-eci-powder-blue-100)",
+    "--color-eci-powder-blue-200": "var(--color-eci-powder-blue-200)",
+    "--color-eci-powder-blue-300": "var(--color-eci-powder-blue-300)",
+    "--color-eci-powder-blue-400": "var(--color-eci-powder-blue-400)",
+    "--color-eci-powder-blue-500": "var(--color-eci-powder-blue-500)",
+    "--color-eci-powder-blue-600": "var(--color-eci-powder-blue-600)",
+    "--color-eci-powder-blue-700": "var(--color-eci-powder-blue-700)",
+    "--color-eci-powder-blue-800": "var(--color-eci-powder-blue-800)",
+    "--color-eci-powder-blue-900": "var(--color-eci-powder-blue-900)",
+    "--color-eci-powder-blue-1000": "var(--color-eci-powder-blue-1000)",
+    "--color-eci-powder-blue-1100": "var(--color-eci-powder-blue-1100)",
+    "--color-eci-powder-blue-1200": "var(--color-eci-powder-blue-1200)",
+    "--color-eci-burnt-orange-100": "var(--color-eci-burnt-orange-100)",
+    "--color-eci-burnt-orange-200": "var(--color-eci-burnt-orange-200)",
+    "--color-eci-burnt-orange-300": "var(--color-eci-burnt-orange-300)",
+    "--color-eci-burnt-orange-400": "var(--color-eci-burnt-orange-400)",
+    "--color-eci-burnt-orange-500": "var(--color-eci-burnt-orange-500)",
+    "--color-eci-burnt-orange-600": "var(--color-eci-burnt-orange-600)",
+    "--color-eci-burnt-orange-700": "var(--color-eci-burnt-orange-700)",
+    "--color-eci-burnt-orange-800": "var(--color-eci-burnt-orange-800)",
+    "--color-eci-burnt-orange-900": "var(--color-eci-burnt-orange-900)",
+    "--color-eci-burnt-orange-1000": "var(--color-eci-burnt-orange-1000)",
+    "--color-eci-burnt-orange-1100": "var(--color-eci-burnt-orange-1100)",
+    "--color-eci-burnt-orange-1200": "var(--color-eci-burnt-orange-1200)",
+    "--color-eci-pink-100": "var(--color-eci-pink-100)",
+    "--color-eci-pink-200": "var(--color-eci-pink-200)",
+    "--color-eci-pink-300": "var(--color-eci-pink-300)",
+    "--color-eci-pink-400": "var(--color-eci-pink-400)",
+    "--color-eci-pink-500": "var(--color-eci-pink-500)",
+    "--color-eci-pink-600": "var(--color-eci-pink-600)",
+    "--color-eci-pink-700": "var(--color-eci-pink-700)",
+    "--color-eci-pink-800": "var(--color-eci-pink-800)",
+    "--color-eci-pink-900": "var(--color-eci-pink-900)",
+    "--color-eci-pink-1000": "var(--color-eci-pink-1000)",
+    "--color-eci-pink-1100": "var(--color-eci-pink-1100)",
+    "--color-eci-pink-1200": "var(--color-eci-pink-1200)",
+    "--color-white-sand": "var(--color-white-sand)",
+    "--color-warm-stone": "var(--color-warm-stone)",
+    "--color-warm-stone-20": "var(--color-warm-stone-20)",
+    "--color-text-heading": "var(--color-text-heading)",
+    "--color-text-primary": "var(--color-text-primary)",
+    "--color-text-secondary": "var(--color-text-secondary)",
+    "--color-text-disabled": "var(--color-text-disabled)",
+    "--color-text-inverse-heading": "var(--color-text-inverse-heading)",
+    "--color-text-inverse-primary": "var(--color-text-inverse-primary)",
+    "--color-text-inverse-secondary": "var(--color-text-inverse-secondary)",
+    "--color-text-inverse-disabled": "var(--color-text-inverse-disabled)",
+    "--color-text-on-image-heading": "var(--color-text-on-image-heading)",
+    "--color-text-on-image-primary": "var(--color-text-on-image-primary)",
+    "--color-text-on-image-secondary": "var(--color-text-on-image-secondary)",
+    "--color-text-on-image-disabled": "var(--color-text-on-image-disabled)",
+    "--color-button-primary": "var(--color-button-primary)",
+    "--color-button-primary-hover": "var(--color-button-primary-hover)",
+    "--color-button-primary-pressed": "var(--color-button-primary-pressed)",
+    "--color-button-primary-inverse": "var(--color-button-primary-inverse)",
+    "--color-button-primary-inactive": "var(--color-button-primary-inactive)",
+    "--color-button-primary-inactive-hover": "var(--color-button-primary-inactive-hover)",
+    "--color-button-primary-inactive-pressed": "var(--color-button-primary-inactive-pressed)",
+    "--color-button-primary-inactive-inverse": "var(--color-button-primary-inactive-inverse)",
+    "--color-button-primary-disabled": "var(--color-button-primary-disabled)",
+    "--color-button-primary-disabled-inverse": "var(--color-button-primary-disabled-inverse)",
+    "--color-button-primary-ghost-hover": "var(--color-button-primary-ghost-hover)",
+    "--color-button-primary-ghost-pressed": "var(--color-button-primary-ghost-pressed)",
+    "--color-security": "var(--color-security)",
+    "--color-secondary": "var(--color-secondary)",
+    "--color-button-on-image-primary": "var(--color-button-on-image-primary)",
+    "--color-button-on-image-primary-hover": "var(--color-button-on-image-primary-hover)",
+    "--color-button-on-image-primary-pressed": "var(--color-button-on-image-primary-pressed)",
+    "--color-button-on-image-primary-inverse": "var(--color-button-on-image-primary-inverse)",
+    "--color-button-on-image-primary-disabled": "var(--color-button-on-image-primary-disabled)",
+    "--color-button-on-image-primary-inverse-disabled": "var(--color-button-on-image-primary-inverse-disabled)",
+    "--color-button-on-image-primary-ghost-hover": "var(--color-button-on-image-primary-ghost-hover)",
+    "--color-button-on-image-primary-ghost-pressed": "var(--color-button-on-image-primary-ghost-pressed)",
+    "--color-border-default": "var(--color-border-default)",
+    "--color-border-subtle": "var(--color-border-subtle)",
+    "--color-border-strong": "var(--color-border-strong)",
+    "--color-border-default-inverse": "var(--color-border-default-inverse)",
+    "--color-border-subtle-inverse": "var(--color-border-subtle-inverse)",
+    "--color-border-strong-inverse": "var(--color-border-strong-inverse)",
+    "--color-surface-recessed": "var(--color-surface-recessed)",
+    "--color-surface-default": "var(--color-surface-default)",
+    "--color-surface": "var(--color-surface)",
+    "--color-surface-inverse": "var(--color-surface-inverse)",
+    "--color-surface-raised": "var(--color-surface-raised)",
+    "--color-surface-raised-subtle": "var(--color-surface-raised-subtle)",
+    "--color-surface-overlay": "var(--color-surface-overlay)",
+    "--color-surface-overlay-raised": "var(--color-surface-overlay-raised)",
+    "--color-surface-sticky": "var(--color-surface-sticky)",
+    "--color-surface-translucent": "var(--color-surface-translucent)",
+    "--color-surface-form": "var(--color-surface-form)",
+    "--color-backdrop": "var(--color-backdrop)",
+    "--color-img-overlay-20": "var(--color-img-overlay-20)",
+    "--color-img-overlay-40": "var(--color-img-overlay-40)",
+    "--color-img-overlay-60": "var(--color-img-overlay-60)",
+    "--color-img-overlay-80": "var(--color-img-overlay-80)",
+    "--color-error-text": "var(--color-error-text)",
+    "--color-error-text-inverse": "var(--color-error-text-inverse)",
+    "--color-error-icon": "var(--color-error-icon)",
+    "--color-error-icon-inverse": "var(--color-error-icon-inverse)",
+    "--color-error-border": "var(--color-error-border)",
+    "--color-error-container": "var(--color-error-container)",
+    "--color-error-container-hover": "var(--color-error-container-hover)",
+    "--color-error-container-pressed": "var(--color-error-container-pressed)",
+    "--color-error-container-subtle": "var(--color-error-container-subtle)",
+    "--color-error-container-subtle-hover": "var(--color-error-container-subtle-hover)",
+    "--color-error-container-subtle-pressed": "var(--color-error-container-subtle-pressed)",
+    "--color-warning-text": "var(--color-warning-text)",
+    "--color-warning-text-inverse": "var(--color-warning-text-inverse)",
+    "--color-warning-icon": "var(--color-warning-icon)",
+    "--color-warning-icon-inverse": "var(--color-warning-icon-inverse)",
+    "--color-warning-border": "var(--color-warning-border)",
+    "--color-warning-container": "var(--color-warning-container)",
+    "--color-warning-container-hover": "var(--color-warning-container-hover)",
+    "--color-warning-container-pressed": "var(--color-warning-container-pressed)",
+    "--color-warning-container-subtle": "var(--color-warning-container-subtle)",
+    "--color-warning-container-subtle-hover": "var(--color-warning-container-subtle-hover)",
+    "--color-warning-container-subtle-pressed": "var(--color-warning-container-subtle-pressed)",
+    "--color-success-text": "var(--color-success-text)",
+    "--color-success-text-inverse": "var(--color-success-text-inverse)",
+    "--color-success-icon": "var(--color-success-icon)",
+    "--color-success-icon-inverse": "var(--color-success-icon-inverse)",
+    "--color-success-border": "var(--color-success-border)",
+    "--color-success-container": "var(--color-success-container)",
+    "--color-success-container-hover": "var(--color-success-container-hover)",
+    "--color-success-container-pressed": "var(--color-success-container-pressed)",
+    "--color-success-container-subtle": "var(--color-success-container-subtle)",
+    "--color-success-container-subtle-hover": "var(--color-success-container-subtle-hover)",
+    "--color-success-container-subtle-pressed": "var(--color-success-container-subtle-pressed)",
+    "--color-info-text": "var(--color-info-text)",
+    "--color-info-text-inverse": "var(--color-info-text-inverse)",
+    "--color-info-icon": "var(--color-info-icon)",
+    "--color-info-icon-inverse": "var(--color-info-icon-inverse)",
+    "--color-info-border": "var(--color-info-border)",
+    "--color-info-container": "var(--color-info-container)",
+    "--color-info-container-hover": "var(--color-info-container-hover)",
+    "--color-info-container-pressed": "var(--color-info-container-pressed)",
+    "--color-info-container-subtle": "var(--color-info-container-subtle)",
+    "--color-info-container-subtle-hover": "var(--color-info-container-subtle-hover)",
+    "--color-info-container-subtle-pressed": "var(--color-info-container-subtle-pressed)",
+    "--font-family-sans": "\"Neue Helvetica\"",
+    "--font-family-serif": "\"Monotype Garamond\"",
+    "--font-family-display": "\"Saol Display\"",
+    "--text-xs": ".75rem",
+    "--text-xs--line-height": "1.33333",
+    "--text-sm": ".875rem",
+    "--text-sm--line-height": "1.42857",
+    "--font-weight-normal": "400",
+    "--font-weight-medium": "500",
+    "--font-weight-bold": "700",
+    "--radius-sm": ".25rem",
+    "--radius-md": ".375rem",
+    "--ease-in-out": "cubic-bezier(.4,0,.2,1)",
+    "--animate-pulse": "pulse 2s cubic-bezier(.4,0,.6,1) infinite",
+    "--animate-spin": "spin 1s linear infinite",
+    "--aspect-video": "16/9",
+    "--animate-loading-indicator-spin": "loading-indicator-spin .8s cubic-bezier(.5,0,.5,1) infinite",
+    "--blur-default": "7.5px",
+    "--default-transition-duration": ".15s",
+    "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+    "--default-font-family": "\"Neue Helvetica\",sans-serif",
+    "--default-font-feature-settings": "normal",
+    "--default-font-variation-settings": "normal",
+    "--default-mono-font-family": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+    "--default-mono-font-feature-settings": "var(--font-mono--font-feature-settings)",
+    "--default-mono-font-variation-settings": "var(--font-mono--font-variation-settings)",
+    "--spacing": ".25rem",
+    "--spacing-020": "2px",
+    "--spacing-030": "3px",
+    "--spacing-040": "4px",
+    "--spacing-060": "6px",
+    "--spacing-080": "8px",
+    "--spacing-100": "10px",
+    "--spacing-120": "12px",
+    "--spacing-150": "15px",
+    "--spacing-180": "18px",
+    "--spacing-200": "20px",
+    "--spacing-250": "25px",
+    "--spacing-300": "30px",
+    "--spacing-360": "36px",
+    "--spacing-400": "40px",
+    "--spacing-440": "44px",
+    "--spacing-450": "45px",
+    "--spacing-500": "50px",
+    "--spacing-600": "60px",
+    "--spacing-750": "75px",
+    "--spacing-800": "80px",
+    "--spacing-900": "90px",
+    "--spacing-1000": "100px",
+    "--spacing-body": "40px",
+    "--spacing-grid-gutter": "15px",
+    "--spacing-fluid-grid-gutter": "15px",
+    "--spacing-section-margin": "40px",
+    "--spacing-inline-2xs": "4px",
+    "--spacing-inline-xs": "6px",
+    "--spacing-inline-s": "10px",
+    "--spacing-inline-m": "15px",
+    "--spacing-inline-l": "20px",
+    "--spacing-inline-xl": "30px",
+    "--spacing-inline-2xl": "50px",
+    "--spacing-stack-2xs": "4px",
+    "--spacing-stack-xs": "6px",
+    "--spacing-stack-s": "10px",
+    "--spacing-stack-m": "15px",
+    "--spacing-stack-l": "20px",
+    "--spacing-stack-xl": "30px",
+    "--spacing-stack-2xl": "40px",
+    "--spacing-stack-3xl": "60px",
+    "--spacing-card-padding-xs": "15px",
+    "--spacing-card-padding-s": "25px",
+    "--spacing-card-padding-m": "30px",
+    "--spacing-card-padding-l": "40px",
+    "--spacing-card-stack-xs": "15px",
+    "--spacing-card-stack-s": "25px",
+    "--spacing-card-stack-m": "30px",
+    "--spacing-card-stack-l": "40px",
+    "--spacing-tag-padding-y": "4px",
+    "--spacing-tag-padding-x": "8px",
+    "--spacing-button-padding-x": "20px",
+    "--spacing-button-stack": "15px",
+    "--spacing-button-inline": "15px",
+    "--spacing-button-inline-icon": "10px",
+    "--spacing-heading-xs": "10px",
+    "--spacing-heading-s": "15px",
+    "--spacing-heading-m": "20px",
+    "--spacing-heading-l": "25px",
+    "--spacing-heading-xl": "40px",
+    "--spacing-modal-padding-x": "20px",
+    "--spacing-modal-padding-y": "40px",
+    "--font-sans": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+    "--font-serif": "ui-serif,Georgia,Cambria,\"Times New Roman\",Times,serif",
+    "--font-mono": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+    "--color-gray-300": "oklch(87.2% .01 258.338)",
+    "--color-gray-600": "oklch(44.6% .03 256.802)",
+    "--color-gray-800": "oklch(27.8% .033 256.848)",
+    "--container-2xs": "18rem",
+    "--container-xs": "20rem",
+    "--container-2xl": "42rem",
+    "--text-xl": "1.25rem",
+    "--text-xl--line-height": "1.4",
+    "--font-weight-semibold": "600",
+    "--leading-relaxed": "1.625",
+    "--radius-2xl": "1rem",
+    "--ease-out": "cubic-bezier(0,0,.2,1)",
+    "--vh": "9px",
+    "--alertheight": "0px"
+  },
+  "_signals": {
+    "filteredInterstitials": 2,
+    "distinctHeadings": 14,
+    "mainTextLen": 22725,
+    "realImageCount": 33,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 6289
+    }
+  },
+  "screenshot": "assets/screenshots/maui-dining.png",
+  "renderedHtml": "pages/maui-dining.html"
+}
