@@ -1,7 +1,7 @@
 {
   "_provenance": {
-    "writtenBy": "stardust:extract",
-    "writtenAt": "2026-12-23T02:37:59.560Z",
+    "writtenBy": "stardust:direct",
+    "writtenAt": "2026-12-23T03:56:43Z",
     "stardustVersion": "1.1.5"
   },
   "site": {
@@ -12,6 +12,30 @@
     "totalDiscovered": 8,
     "crawled": 8
   },
+  "direction": {
+    "resolvedAt": "2026-12-23T03:56:42.858Z",
+    "phrase": "Three concepts on one content model for the Four Seasons RFP demo: A Concierge, B Journeys, C Arrival (Mode A, ia-fidelity reimagined)",
+    "directionFile": "stardust/direction.md",
+    "variantMode": "role-differentiated (named deviation)",
+    "variants": [
+      {
+        "id": "A",
+        "name": "Concierge",
+        "path": "stardust/candidates/A/design/"
+      },
+      {
+        "id": "B",
+        "name": "Journeys",
+        "path": "stardust/candidates/B/design/"
+      },
+      {
+        "id": "C",
+        "name": "Arrival",
+        "path": "stardust/candidates/C/design/",
+        "motion": "arrival"
+      }
+    ]
+  },
   "flow": "redesign",
   "flowChosenAt": "2026-12-23T02:37:59.560Z",
   "flowSource": "user-phrase",
@@ -21,11 +45,15 @@
       "url": "https://www.fourseasons.com/",
       "title": "Four Seasons Hotels and Resorts | Luxury Hotels | Four Seasons",
       "type": "landing",
-      "status": "extracted",
+      "status": "directed",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-23T02:37:59.560Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T03:56:43Z"
         }
       ],
       "stale": false,
@@ -39,11 +67,15 @@
       "url": "https://www.fourseasons.com/maui/",
       "title": "Maui Luxury 5 Star Beach Resort | Four Seasons Maui at Wailea",
       "type": "property",
-      "status": "extracted",
+      "status": "directed",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-23T02:37:59.560Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T03:56:43Z"
         }
       ],
       "stale": false,
@@ -129,11 +161,15 @@
       "url": "https://www.fourseasons.com/maui/experiences/",
       "title": "Hawaiian Experiences & Activities in Maui | Four Seasons",
       "type": "property-section",
-      "status": "extracted",
+      "status": "directed",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-23T02:37:59.560Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T03:56:43Z"
         }
       ],
       "stale": false,
@@ -147,11 +183,15 @@
       "url": "https://www.fourseasons.com/mobileapp/",
       "title": "Four Seasons Hotels and Resorts | Luxury Hotels | Four Seasons | Mobile App",
       "type": "app-marketing",
-      "status": "extracted",
+      "status": "directed",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-23T02:50:22.770Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T03:56:43Z"
         }
       ],
       "stale": false,

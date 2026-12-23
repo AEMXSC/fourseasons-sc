@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four Seasons redesign · Three concepts, one content model</title><link rel="icon" href="../assets/favicon.png">
+<style>@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/18fbcb9a-96e4-4820-8f60-312aadce6d35.woff2) format("woff2");font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/08b57253-2e0d-4c12-9c57-107f6c67bc49.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/f350f87a-2ea2-408b-98bb-580827d1a634.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/2facc835-78c9-4456-b5dc-807374ccbaa4.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/b25db2e7-6a38-4599-9f7a-9672078d6278.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-Light.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-LightItalic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+:root{--ink:#000;--linen:#fff;--pewter:#4d4d4d;--stone:#d8d8d8;--shale:#6b6b6b;--alt:#f5f5f5;
+--sans:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Monotype Garamond",Garamond,"Times New Roman",serif;--saol:"Saol Display",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;font:18px/1.55 var(--serif);letter-spacing:.3px;color:var(--ink);background:var(--linen)}
+nav.top{position:sticky;top:0;z-index:9;background:var(--ink);display:flex;flex-wrap:wrap;gap:4px 6px;padding:12px 24px;font:700 11px/1.6 var(--sans);text-transform:uppercase;letter-spacing:2px}
+nav.top b{color:#fff;margin-right:14px;font-weight:200;letter-spacing:3px}nav.top a{color:#fff;text-decoration:none;padding:3px 10px;border:1px solid transparent}
+nav.top a:hover,nav.top a[aria-current]{border-color:#fff}
+main{max-width:1040px;margin:0 auto;padding:0 24px 96px}
+.mast{padding:64px 0 32px;border-bottom:1px solid var(--stone);margin-bottom:24px}
+.eyebrow{font:italic 300 22px var(--saol);color:var(--pewter);margin:0}
+h1,h2,h3,h4{font-family:var(--sans);text-transform:uppercase;font-weight:200;line-height:1.2}
+h1{font-size:40px;letter-spacing:6px;margin:.25em 0}h2{font-size:24px;letter-spacing:4px;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--stone)}
+h3{font-size:15px;font-weight:700;letter-spacing:3px;margin:1.8em 0 .5em}h4{font-size:12px;font-weight:700;letter-spacing:3px}
+a{color:var(--ink)}p,li{max-width:75ch}li{margin:.25em 0}
+code{font:14px ui-monospace,Consolas,monospace;background:var(--alt);padding:1px 5px}pre{background:var(--alt);padding:16px;overflow:auto}pre code{padding:0}
+blockquote{margin:1em 0;padding:4px 20px;border-left:2px solid var(--ink);color:var(--pewter);font-style:italic}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--stone)}
+th{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:24px 0}
+.card{position:relative;border:1px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:20px;font-weight:200;letter-spacing:4px}.card p{margin:0;font-size:16px}
+.card a.go{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:3px;text-decoration:none;margin-top:auto;padding-top:12px}
+.card a.go::after{content:"";position:absolute;inset:0}.card:hover{background:var(--ink);color:#fff}.card:hover a{color:#fff}
+.meta{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:2px;color:var(--shale)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.links a{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;text-decoration:none;border:1px solid var(--ink);padding:10px 16px}
+.links a:hover{background:var(--ink);color:#fff}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;margin:16px 0}.sw div{font-size:14px}.sw i{display:block;height:72px;border:1px solid var(--stone);margin-bottom:6px}
+.spec{padding:14px 0;border-bottom:1px solid var(--stone)}.spec code{background:none;padding:0;color:var(--shale);font-size:12px}
+.note{font-size:15px !important;color:var(--pewter)}.card:hover .note{color:#fff}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--stone);font-size:14px;color:var(--pewter)}
+@media print{nav.top{position:static}}</style></head><body>
+<nav class="top" aria-label="Direction pages"><b>Four Seasons · Redesign direction</b><a href="index.html" aria-current="page">Overview</a><a href="direction.html">Direction</a><a href="improvements.html">Improvements</a><a href="concept-a.html">A · Concierge</a><a href="concept-b.html">B · Journeys</a><a href="concept-c.html">C · Arrival</a><a href="product.html">Product</a><a href="baseline.html">Baseline</a><a href="../index.html">Brand review</a></nav>
+<main><header class="mast"><p class="eyebrow">Redesign direction · RFP demo, January 4–8, 2027</p><h1>Three concepts, one content model</h1></header>
+
+<p>Brand-faithful: the fourseasons.com palette, fonts and photography are kept exactly; only the page structure changes. Each concept puts a different guest intent first, and all three read the same structured records. That is the RFP argument: the CMS stores content, and the design is free.</p>
+<div class="cards"><article class="card"><span class="meta">Concept A · motion: none</span><h3>Concierge</h3><p>The homepage opens on one question, “Where would you like to wake up?” Answers come back as record cards, with a hand-off to the property team on Four Seasons Chat.</p><p class="note">Builds on: Four Seasons Chat people-first service, buried in a footer link today.</p><a class="go" href="concept-a.html">Open spec</a></article><article class="card"><span class="meta">Concept B · motion: none</span><h3>Journeys</h3><p>Browse by passion (Wellness, Culinary, Adventure, Family) across properties. Property pages lead with what you can do there.</p><p class="note">Builds on: the experience catalogue (durations, prices) kept three levels deep today.</p><a class="go" href="concept-b.html">Open spec</a></article><article class="card"><span class="meta">Concept C · motion: arrival</span><h3>Arrival</h3><p>Cinematic and place-first: the Maui film, a plate of content rising over it, and chapters entering as you scroll.</p><p class="note">Builds on: the property background-video hero and full-bleed place photography.</p><a class="go" href="concept-c.html">Open spec</a></article></div>
+<h2>Shared floor</h2>
+<p>Every concept applies all five <a href="improvements.html">improvements</a>: whole-card links, no arrow carousels, clean headings and alt text, structured data and llms.txt for AI agents, and 95+ on mobile Lighthouse (the <a href="baseline.html">baseline</a> is 42 on the homepage and 36 on Maui).</p>
+<div class="links"><a href="direction.html">Full direction</a><a href="improvements.html">Improvements</a><a href="product.html">Product</a><a href="baseline.html">Baseline</a><a href="data/direction.json">direction.json</a><a href="../index.html">Brand review</a></div>
+<footer>Generated from <code>redesign/stardust/</code> on branch <code>redesign-stardust</code> of AEMXSC/fourseasons-sc · Stardust 1.1.5 · 2026-12-23. Demo material for the Four Seasons CMS RFP; not a live Four Seasons property.</footer>
+</main></body></html>

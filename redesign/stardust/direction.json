@@ -1,0 +1,184 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:direct",
+    "writtenAt": "2026-12-23T03:54:54.565Z",
+    "readArtifacts": [
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/design/",
+      "stardust/uplift-improvements.md",
+      "stardust/prototypes/index-improvements.md"
+    ],
+    "stardustVersion": "1.1.5"
+  },
+  "variantMode": "role-differentiated (named deviation)",
+  "variants": [
+    "A",
+    "B",
+    "C"
+  ],
+  "iaPriorities": [
+    {
+      "signal": "commercial-conversion",
+      "evidence": "pages/index.json + maui.json: CHECK RATES in the site header (4 and 2 instances) and the property booking bar (dates, guests, promo code)",
+      "preserveAs": "persistent-header + property first viewport",
+      "scope": "site-wide",
+      "mutability": "movable"
+    },
+    {
+      "signal": "audience-routing",
+      "evidence": "pages/*.json: Four Seasons Chat entry on every captured page; mobileapp.json: chat with a person is a core app job",
+      "preserveAs": "one-tap hand-off from every discovery path",
+      "scope": "site-wide",
+      "mutability": "movable"
+    },
+    {
+      "signal": "search-led-ia",
+      "evidence": "pages/index.json: \"Find a Hotel or Resort\" property finder and the hotels list; Maui sub-nav (Overview, Accommodations, Offers, Dining, Experiences, Spa)",
+      "preserveAs": "destination access within the first two viewports of home; property sub-nav on property pages",
+      "scope": "site-wide",
+      "mutability": "movable"
+    }
+  ],
+  "extensions": {
+    "divergence": {
+      "toolkit_version": "v1.0 (stardust v2)",
+      "mode": "A (brand-faithful) + multi-variant, ia-fidelity reimagined",
+      "signal": "signal-strong (6 captured colours; Neue Helvetica / Monotype Garamond / Saol Display named)",
+      "seed": {
+        "input": "Four Seasons Hotels and Resorts|2026-12-22",
+        "md5": "5130ca119449adbf82880006a9a56941",
+        "decade": "2025-now",
+        "craft": "Wood-veneer marquetry",
+        "register": "per variant (see candidates)",
+        "ground_family": "stark-white",
+        "picked_by": "mixed",
+        "overrides": [
+          {
+            "dimension": "decade",
+            "rolled": "1930s",
+            "resolved": "2025-now",
+            "picked_by": "reasoned: anchors (2026 conversational and experience-led hotel discovery) imply current era"
+          },
+          {
+            "dimension": "craft",
+            "rolled": "Wood-veneer marquetry",
+            "resolved": "Wood-veneer marquetry",
+            "picked_by": "deterministic",
+            "applied": "variant C only: read as the captured Linen keyline frame (inlaid hairline), keyline-frame component"
+          },
+          {
+            "dimension": "register",
+            "rolled": "Sports scorecard",
+            "resolved": "inert",
+            "picked_by": "reasoned: anchors imply per-variant registers; scorecard conflicts with PRODUCT.md brand register"
+          },
+          {
+            "dimension": "ground_family",
+            "rolled": "monochrome-tint",
+            "resolved": "stark-white",
+            "picked_by": "override",
+            "override": "brand-faithful",
+            "note": "Mode C: Linen #ffffff is the captured ground. The roll would have informed the alt-section surface, but a tinted neutral is outside the captured palette (Mode A pin), so it is inert; alt surfaces use Evening/Lacquer."
+          }
+        ]
+      },
+      "font_deck": "brand-inherited",
+      "font_deck_picked_by": "user-constraint",
+      "palette_source": {
+        "source": "inherited from _brand-extraction.json",
+        "picked_by": "user-constraint",
+        "role_renaming": {
+          "#ffffff": "Linen",
+          "#000000": "Lacquer",
+          "#4d4d4d": "Pewter",
+          "#2d2d2d": "Evening",
+          "#d8d8d8": "Stone",
+          "#6b6b6b": "Shale"
+        }
+      },
+      "brand_faithful_inversions": [
+        "`#ffffff` retained as page ground (Linen; existing Four Seasons decision). The \"no pure black/white\" rule is inverted per brand-faithful direction.",
+        "`#000000` retained as primary text and solid fill (Lacquer). The \"no pure black/white\" rule is inverted per brand-faithful direction.",
+        "Colour tokens retained in hex (matches the captured surface). OKLCH applies to new authoring; this is inheritance.",
+        "Sharp 0px corners retained on photography, cards, buttons and chips (captured practice); 4px only on form controls. The rounded-corner reflex is inverted.",
+        "All-caps wide-tracked Neue Helvetica retained on h1/h2/h3 and labels (the brand's visual signature on every captured page). The sentence-case reflex is inverted."
+      ],
+      "brand_adjacent_refinements": [
+        {
+          "what": "type scale regularised 44/36/28/18/16 → 60/44/32/24/18 (ratio ~1.36)",
+          "evidence": "_brand-extraction.json type.scaleAudit.kind = ad-hoc",
+          "bound": "same families, weights and tracking"
+        },
+        {
+          "what": "control borders move from Stone #d8d8d8 (1.4:1) to Shale #6b6b6b (5.3:1)",
+          "evidence": "WCAG 1.4.11; improvements item 3",
+          "bound": "captured colour, reassigned role"
+        }
+      ],
+      "references_used": [
+        {
+          "anchor": "Four Seasons Chat (people, not chatbots)",
+          "source": "captured: stardust/current/pages/mobileapp.json",
+          "implies": "variant A register: service-led conversational",
+          "picked_by": "reasoned: captured"
+        },
+        {
+          "anchor": "Marriott natural-language search on Marriott.com and Bonvoy; Adobe Summit 2026 Marriott demo",
+          "source": "plan research (earlier session), not re-verified today",
+          "implies": "decade 2025-now; conversational discovery is now table stakes",
+          "picked_by": "reasoned: anchor"
+        },
+        {
+          "anchor": "Experience-led travel discovery (browse by passion across places)",
+          "source": "captured Maui experiences catalogue + RFP campaign (Global Wellness Journey)",
+          "implies": "variant B register: catalogue by passion",
+          "picked_by": "reasoned: captured"
+        },
+        {
+          "anchor": "Property background video heroes",
+          "source": "captured: _brand-extraction.json voice.heroMedium (maui, oahu)",
+          "implies": "variant C register: arrival (motion)",
+          "picked_by": "reasoned: captured"
+        }
+      ],
+      "anti_toolbox_count": 3,
+      "anti_toolbox_hits": [
+        {
+          "move": "Sticky top navigation",
+          "justification": "Captured: the property booking bar and header stay reachable because CHECK RATES is the conversion path (iaPriorities commercial-conversion). Softened to show-on-scroll-up, not fixed."
+        },
+        {
+          "move": "UPPERCASE condensed sans as the primary display register",
+          "justification": "Near-hit: Four Seasons uses wide-tracked (not condensed) uppercase Neue Helvetica on every captured page; this is inheritance, not a reach."
+        },
+        {
+          "move": "Italic expressive serif used for single-word accents",
+          "justification": "Captured: Saol Display Light Italic eyebrows (\"Featured Properties\", \"Four Seasons Resort\"); kept at the captured frequency, not spread."
+        }
+      ],
+      "guardrails": [
+        "Generic-2026-SaaS silhouette: no two-button CTA pair in heroes; one primary action per hero.",
+        "Hero text on photographic background without contrast scrim: every photo headline carries the captured black-to-transparent scrim at 4.5:1.",
+        "Stat-callout bar: not used.",
+        "Fabricated content: names, durations and prices only from records or captured pages; otherwise data-placeholder=\"true\".",
+        "Chatbot clichés (bubble avatars, sparkles, \"AI assistant\") in variant A: refused."
+      ],
+      "off_toolbox_moves": [
+        {
+          "move": "keyline-frame (variant C)",
+          "basis": "captured thin Linen keyline on editorial hero panels × rolled craft wood-veneer marquetry (inlay hairline)"
+        }
+      ],
+      "audit_adjustments": [],
+      "named_deviations": [
+        {
+          "what": "Variant role contract",
+          "standard": "A = faithful + improvements with the same IA; B/C each amplify one captured trait",
+          "deviation": "All three are UX theses on reimagined IA. Each still amplifies one captured trait (A: Four Seasons Chat people-first service; B: the experience catalogue; C: the property film hero), and all three apply the full improvements list as their floor. There is no same-IA \"faithful\" variant.",
+          "reason": "RFP demo thesis (approved plan): prove that one content model carries three different experiences (RFP Q10). A same-IA refresh would not prove it.",
+          "approvedBy": "user (plan approval, earlier session)"
+        }
+      ]
+    }
+  }
+}

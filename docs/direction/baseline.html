@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four Seasons redesign · Baseline: fourseasons.com today</title><link rel="icon" href="../assets/favicon.png">
+<style>@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/18fbcb9a-96e4-4820-8f60-312aadce6d35.woff2) format("woff2");font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/08b57253-2e0d-4c12-9c57-107f6c67bc49.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/f350f87a-2ea2-408b-98bb-580827d1a634.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/2facc835-78c9-4456-b5dc-807374ccbaa4.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/b25db2e7-6a38-4599-9f7a-9672078d6278.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-Light.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-LightItalic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+:root{--ink:#000;--linen:#fff;--pewter:#4d4d4d;--stone:#d8d8d8;--shale:#6b6b6b;--alt:#f5f5f5;
+--sans:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Monotype Garamond",Garamond,"Times New Roman",serif;--saol:"Saol Display",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;font:18px/1.55 var(--serif);letter-spacing:.3px;color:var(--ink);background:var(--linen)}
+nav.top{position:sticky;top:0;z-index:9;background:var(--ink);display:flex;flex-wrap:wrap;gap:4px 6px;padding:12px 24px;font:700 11px/1.6 var(--sans);text-transform:uppercase;letter-spacing:2px}
+nav.top b{color:#fff;margin-right:14px;font-weight:200;letter-spacing:3px}nav.top a{color:#fff;text-decoration:none;padding:3px 10px;border:1px solid transparent}
+nav.top a:hover,nav.top a[aria-current]{border-color:#fff}
+main{max-width:1040px;margin:0 auto;padding:0 24px 96px}
+.mast{padding:64px 0 32px;border-bottom:1px solid var(--stone);margin-bottom:24px}
+.eyebrow{font:italic 300 22px var(--saol);color:var(--pewter);margin:0}
+h1,h2,h3,h4{font-family:var(--sans);text-transform:uppercase;font-weight:200;line-height:1.2}
+h1{font-size:40px;letter-spacing:6px;margin:.25em 0}h2{font-size:24px;letter-spacing:4px;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--stone)}
+h3{font-size:15px;font-weight:700;letter-spacing:3px;margin:1.8em 0 .5em}h4{font-size:12px;font-weight:700;letter-spacing:3px}
+a{color:var(--ink)}p,li{max-width:75ch}li{margin:.25em 0}
+code{font:14px ui-monospace,Consolas,monospace;background:var(--alt);padding:1px 5px}pre{background:var(--alt);padding:16px;overflow:auto}pre code{padding:0}
+blockquote{margin:1em 0;padding:4px 20px;border-left:2px solid var(--ink);color:var(--pewter);font-style:italic}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--stone)}
+th{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:24px 0}
+.card{position:relative;border:1px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:20px;font-weight:200;letter-spacing:4px}.card p{margin:0;font-size:16px}
+.card a.go{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:3px;text-decoration:none;margin-top:auto;padding-top:12px}
+.card a.go::after{content:"";position:absolute;inset:0}.card:hover{background:var(--ink);color:#fff}.card:hover a{color:#fff}
+.meta{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:2px;color:var(--shale)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.links a{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;text-decoration:none;border:1px solid var(--ink);padding:10px 16px}
+.links a:hover{background:var(--ink);color:#fff}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;margin:16px 0}.sw div{font-size:14px}.sw i{display:block;height:72px;border:1px solid var(--stone);margin-bottom:6px}
+.spec{padding:14px 0;border-bottom:1px solid var(--stone)}.spec code{background:none;padding:0;color:var(--shale);font-size:12px}
+.note{font-size:15px !important;color:var(--pewter)}.card:hover .note{color:#fff}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--stone);font-size:14px;color:var(--pewter)}
+@media print{nav.top{position:static}}</style></head><body>
+<nav class="top" aria-label="Direction pages"><b>Four Seasons · Redesign direction</b><a href="index.html">Overview</a><a href="direction.html">Direction</a><a href="improvements.html">Improvements</a><a href="concept-a.html">A · Concierge</a><a href="concept-b.html">B · Journeys</a><a href="concept-c.html">C · Arrival</a><a href="product.html">Product</a><a href="baseline.html" aria-current="page">Baseline</a><a href="../index.html">Brand review</a></nav>
+<main><header class="mast"><p class="eyebrow">fourseasons.com today</p><h1>Baseline: fourseasons.com today</h1></header>
+<h2>Lighthouse (single runs, 2026-12-22)</h2>
+<table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Device</th>
+<th>Perf</th>
+<th>A11y</th>
+<th>Best Practices</th>
+<th>SEO</th>
+<th>LCP</th>
+<th>TBT</th>
+<th>CLS</th>
+<th>Page weight</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/</code></td>
+<td>Mobile</td>
+<td><strong>42</strong></td>
+<td>82</td>
+<td>54</td>
+<td>92</td>
+<td>4.5 s</td>
+<td>1,480 ms</td>
+<td>0.063</td>
+<td>9.7 MB</td>
+</tr>
+<tr>
+<td><code>/maui/</code></td>
+<td>Mobile</td>
+<td><strong>36</strong></td>
+<td>88</td>
+<td>54</td>
+<td>92</td>
+<td>5.0 s</td>
+<td>1,960 ms</td>
+<td>0.084</td>
+<td>10.1 MB</td>
+</tr>
+<tr>
+<td><code>/</code></td>
+<td>Desktop</td>
+<td>77</td>
+<td>80</td>
+<td>54</td>
+<td>92</td>
+<td>1.2 s</td>
+<td>130 ms</td>
+<td>0.178</td>
+<td>14.5 MB</td>
+</tr>
+<tr>
+<td><code>/maui/</code></td>
+<td>Desktop</td>
+<td>65</td>
+<td>81</td>
+<td>54</td>
+<td>92</td>
+<td>1.4 s</td>
+<td>110 ms</td>
+<td>0.438</td>
+<td>20.6 MB</td>
+</tr>
+</tbody></table>
+<p>Comparison: an Edge Delivery build of the same brand (Jian&#39;s <code>sc-clone-test</code>, <code>/en/</code>, mobile) scores <strong>100 / 100 / 100 / 69</strong>: LCP 1.4 s, TBT 0 ms, CLS 0, 2.4 MB. The 69 SEO score is due only to <code>is-crawlable</code>: <code>*.aem.page</code> and <code>*.aem.live</code> send <code>X-Robots-Tag: noindex</code> by design. On a production domain that audit passes.</p>
+<h2>Why the scores are low</h2>
+<ul>
+<li><strong>JavaScript:</strong> 424 requests on the homepage and 472 on Maui. 4.6–5.3 MB of script blocks the main thread for 1.5–2 s on mobile.</li>
+<li><strong>Images and caching:</strong> about 1.6 MB of possible image savings and about 3 MB of short cache lifetimes per page.</li>
+<li><strong>Layout shift on desktop:</strong> Maui has CLS 0.438, which fails Core Web Vitals.</li>
+<li><strong>Best practices (54 everywhere):</strong> 32–34 third-party cookies, deprecated APIs and console errors.</li>
+<li><strong>Accessibility:</strong> prohibited ARIA, headings out of order, links without names, malformed lists, and touch targets too small.</li>
+<li><strong>SEO:</strong> link text that doesn&#39;t describe the destination (&quot;Learn more&quot;-style), 5 links on the homepage and 2 on Maui.</li>
+</ul>
+<h2>BlindGEO (2026-12-22)</h2>
+<table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Grade</th>
+<th>Score</th>
+<th>AI can read</th>
+<th>Schema</th>
+<th>llms.txt</th>
+<th>Answers questions</th>
+<th>Credibility</th>
+<th>Descriptions</th>
+<th>Search rules</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/</code></td>
+<td><strong>F</strong></td>
+<td>38</td>
+<td>0</td>
+<td>5</td>
+<td>0</td>
+<td>5</td>
+<td>0</td>
+<td>9</td>
+<td>8</td>
+</tr>
+<tr>
+<td><code>/maui/</code></td>
+<td><strong>D</strong></td>
+<td>53</td>
+<td>0</td>
+<td>10</td>
+<td>0</td>
+<td>5</td>
+<td>10</td>
+<td>9</td>
+<td>8</td>
+</tr>
+</tbody></table>
+<p>(Each signal is out of 10.)</p>
+<p><strong>Caveat on &quot;AI can read&quot; = 0:</strong> the firewall blocks unverified bot traffic. It returns 403 to requests claiming to be GPTBot, ClaudeBot, PerplexityBot or Googlebot from our IP, and 200 to a plain curl. BlindGEO&#39;s scanner probably hit the same 403. Real crawlers coming from their published IP ranges may get through, so don&#39;t claim in the room that AI is blocked. The plain HTML of <code>/maui/</code> (no JS) has the h1, about 2,300 words and 4 JSON-LD blocks. The measured gap is Cedric&#39;s readability score, not a total block.</p>
+<p><strong>Findings that hold up:</strong></p>
+<ul>
+<li><code>/llms.txt</code> returns 404.</li>
+<li>The homepage has weak schema and no credibility signals (organization, awards, reviews).</li>
+<li><strong>robots.txt is malformed:</strong> each record is on one line (<code>User-agent: * Disallow: /*print.html$ Crawl-delay: 10</code>). A parser that follows RFC 9309 reads the whole line as the user-agent name, so none of the Disallow or Crawl-delay rules apply.</li>
+<li>robots.txt has no <code>Sitemap:</code> line, and its header comment still says it blocks all robots.</li>
+</ul>
+<h2>Still to record</h2>
+<ul>
+<li>Cedric&#39;s AI Content Visibility numbers (homepage 16%, Oahu 47%) and the rage-click finding on cards.</li>
+</ul>
+
+<footer>Generated from <code>redesign/stardust/</code> on branch <code>redesign-stardust</code> of AEMXSC/fourseasons-sc · Stardust 1.1.5 · 2026-12-23. Demo material for the Four Seasons CMS RFP; not a live Four Seasons property.</footer>
+</main></body></html>

@@ -11,3 +11,20 @@
 ## 2026-12-22 · extract · mobile app page
 - Added `/mobileapp/`. The current app: dark UI, Four Seasons Chat with a person, a stay itinerary (arrival transfer, dinner), and "Things to do" experience cards with prices. Copy error live: "digital tools that are that are mobile".
 - Decision (user): the app is likely in scope for redesign. Each concept gets an app companion screen fed by the same records.
+
+## 2026-12-22 · baseline · Lighthouse
+- Lighthouse 13.9.1 CLI, one run at a time. fourseasons.com mobile: / 42/82/54/92, /maui/ 36/88/54/92. Desktop: / 77, /maui/ 65 (Maui CLS 0.438).
+- Jian EDS /en/ mobile 100/100/100/69 (69 only from preview noindex). Written to uplift-improvements.md; reports in .work/lighthouse/.
+- Next: BlindGEO, then `direct`.
+
+## 2026-12-22 · baseline · BlindGEO
+- / F 38, /maui/ D 53. "AI can't read" is likely the firewall 403ing unverified bot UAs (curl gets 200); plain HTML of Maui has h1, ~2.3k words, 4 JSON-LD.
+- Solid findings: no llms.txt, homepage schema/credibility weak, robots.txt malformed (one-line records, no Sitemap).
+- Next: `direct`.
+
+## 2026-12-22 · direct · three concepts
+- Mode A (signal-strong); ia-fidelity reimagined; density balanced (default). Candidates A Concierge, B Journeys, C Arrival in candidates/<id>/design/, each validator 0 errors.
+- Palette roles renamed Linen/Lacquer/Pewter/Evening/Stone/Shale; type scale regularised 60/44/32/24/18; control borders Stone to Shale (contrast).
+- Named deviation: all three are UX theses on reimagined IA (no same-IA variant A); each still amplifies one captured trait and applies all 5 items in prototypes/index-improvements.md.
+- C carries the arrival register; A and B static. Seed craft (marquetry) became the keyline-frame in C.
+- Next: `prototype index` for A.

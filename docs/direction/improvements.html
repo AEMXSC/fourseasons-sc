@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four Seasons redesign · Improvements — fourseasons.com (all pages in scope)</title><link rel="icon" href="../assets/favicon.png">
+<style>@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/18fbcb9a-96e4-4820-8f60-312aadce6d35.woff2) format("woff2");font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/08b57253-2e0d-4c12-9c57-107f6c67bc49.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/f350f87a-2ea2-408b-98bb-580827d1a634.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/2facc835-78c9-4456-b5dc-807374ccbaa4.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/b25db2e7-6a38-4599-9f7a-9672078d6278.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-Light.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-LightItalic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+:root{--ink:#000;--linen:#fff;--pewter:#4d4d4d;--stone:#d8d8d8;--shale:#6b6b6b;--alt:#f5f5f5;
+--sans:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Monotype Garamond",Garamond,"Times New Roman",serif;--saol:"Saol Display",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;font:18px/1.55 var(--serif);letter-spacing:.3px;color:var(--ink);background:var(--linen)}
+nav.top{position:sticky;top:0;z-index:9;background:var(--ink);display:flex;flex-wrap:wrap;gap:4px 6px;padding:12px 24px;font:700 11px/1.6 var(--sans);text-transform:uppercase;letter-spacing:2px}
+nav.top b{color:#fff;margin-right:14px;font-weight:200;letter-spacing:3px}nav.top a{color:#fff;text-decoration:none;padding:3px 10px;border:1px solid transparent}
+nav.top a:hover,nav.top a[aria-current]{border-color:#fff}
+main{max-width:1040px;margin:0 auto;padding:0 24px 96px}
+.mast{padding:64px 0 32px;border-bottom:1px solid var(--stone);margin-bottom:24px}
+.eyebrow{font:italic 300 22px var(--saol);color:var(--pewter);margin:0}
+h1,h2,h3,h4{font-family:var(--sans);text-transform:uppercase;font-weight:200;line-height:1.2}
+h1{font-size:40px;letter-spacing:6px;margin:.25em 0}h2{font-size:24px;letter-spacing:4px;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--stone)}
+h3{font-size:15px;font-weight:700;letter-spacing:3px;margin:1.8em 0 .5em}h4{font-size:12px;font-weight:700;letter-spacing:3px}
+a{color:var(--ink)}p,li{max-width:75ch}li{margin:.25em 0}
+code{font:14px ui-monospace,Consolas,monospace;background:var(--alt);padding:1px 5px}pre{background:var(--alt);padding:16px;overflow:auto}pre code{padding:0}
+blockquote{margin:1em 0;padding:4px 20px;border-left:2px solid var(--ink);color:var(--pewter);font-style:italic}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--stone)}
+th{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:24px 0}
+.card{position:relative;border:1px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:20px;font-weight:200;letter-spacing:4px}.card p{margin:0;font-size:16px}
+.card a.go{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:3px;text-decoration:none;margin-top:auto;padding-top:12px}
+.card a.go::after{content:"";position:absolute;inset:0}.card:hover{background:var(--ink);color:#fff}.card:hover a{color:#fff}
+.meta{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:2px;color:var(--shale)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.links a{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;text-decoration:none;border:1px solid var(--ink);padding:10px 16px}
+.links a:hover{background:var(--ink);color:#fff}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;margin:16px 0}.sw div{font-size:14px}.sw i{display:block;height:72px;border:1px solid var(--stone);margin-bottom:6px}
+.spec{padding:14px 0;border-bottom:1px solid var(--stone)}.spec code{background:none;padding:0;color:var(--shale);font-size:12px}
+.note{font-size:15px !important;color:var(--pewter)}.card:hover .note{color:#fff}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--stone);font-size:14px;color:var(--pewter)}
+@media print{nav.top{position:static}}</style></head><body>
+<nav class="top" aria-label="Direction pages"><b>Four Seasons · Redesign direction</b><a href="index.html">Overview</a><a href="direction.html">Direction</a><a href="improvements.html" aria-current="page">Improvements</a><a href="concept-a.html">A · Concierge</a><a href="concept-b.html">B · Journeys</a><a href="concept-c.html">C · Arrival</a><a href="product.html">Product</a><a href="baseline.html">Baseline</a><a href="../index.html">Brand review</a></nav>
+<main><header class="mast"><p class="eyebrow">The floor every concept applies</p><h1>Improvements — fourseasons.com (all pages in scope)</h1></header>
+<ol>
+<li><p><strong>[missed-opportunity]</strong> Cards respond to clicks only on their arrow or inner link. On the rooms, offers and featured-property carousels, the image and title surfaces are dead. Cedric&#39;s session data shows guests rage-clicking them.
+<em>Fix:</em> Every card is one link. The primary link&#39;s <code>::after</code> stretches over the whole card, and secondary actions sit above it with <code>position: relative</code>. Verify with a click test: 0 dead clicks.</p>
+</li>
+<li><p><strong>[dated-pattern]</strong> Content is hidden behind arrow-paged carousels: rooms, featured properties, offers, and the translucent hero tile rail (Location / Accommodations / Photos &amp; Videos / Dining / Spa). On a 1440px viewport, 3–4 items show, and the rest need several small arrow clicks. The pattern dates from around 2015.
+<em>Fix:</em> Show items in visible grids, or in rows that scroll natively with scroll-snap and a visible next card. No arrow-only paging. The hero tile rail becomes a plain text sub-nav below the hero.</p>
+</li>
+<li><p><strong>[contrast]</strong> The markup fails the people and the machines reading it:</p>
+<ul>
+<li>239 of 435 images have empty <code>alt</code>.</li>
+<li>Property pages carry two <code>h1</code>s.</li>
+<li>The homepage <code>h1</code> reads &quot;DiscoverFour Seasons&quot; (a missing space).</li>
+<li>The default link blue <code>#0000ee</code> leaks through 80 times.</li>
+<li>Lighthouse accessibility scores 80–88: prohibited ARIA, links without names, malformed lists, small touch targets.</li>
+</ul>
+<p><em>Fix:</em> One <code>h1</code> per page and headings in order. <code>alt</code> text comes from the record&#39;s image caption. Every link is styled Lacquer and has a name. Touch targets are at least 44px. Target: Lighthouse accessibility 100.</p>
+</li>
+<li><p><strong>[ia-clutter]</strong> Agents can&#39;t use the structured content:</p>
+<ul>
+<li><code>/offers/</code> redirects to the homepage, so there is no offers hub.</li>
+<li>Experiences list a duration and price (&quot;Haleakala Classic Sunrise Tour · 10 hours · From CAD 339 /person&quot;) but carry no Offer, Product or Event schema.</li>
+<li><code>/llms.txt</code> returns 404.</li>
+<li>robots.txt is malformed (one-line records, no <code>Sitemap:</code>).</li>
+<li>AI citation readability is 16% on the homepage and 47% on Oahu.</li>
+</ul>
+<p><em>Fix:</em> Every page renders from records with its content in the HTML, not behind JS. JSON-LD on each page type: Resort/Hotel, TouristTrip/Event + Offer, FAQ. Add an <code>llms.txt</code>, plus a <code>.md</code> and <code>.json</code> for each record. Target: 90%+ readability.</p>
+</li>
+<li><p><strong>[performance]</strong> Lighthouse mobile performance is 42 on the homepage and 36 on Maui:</p>
+<ul>
+<li>424–472 requests and 4.6–5.3 MB of script.</li>
+<li>Total blocking time 1.5–2.0 s and LCP 4.5–5.0 s.</li>
+<li>The Maui desktop page shifts its layout by 0.438 CLS.</li>
+</ul>
+<p><em>Fix:</em> A performance budget for every concept:</p>
+<ul>
+<li>No client framework for content.</li>
+<li>Media reserves its aspect ratio (CLS 0).</li>
+<li>The hero image is the only eager request (LCP under 2.5 s on mobile).</li>
+<li>Video posters stay static until the page is idle.</li>
+</ul>
+<p>Target: Lighthouse at least 95 on mobile.</p>
+</li>
+</ol>
+
+<footer>Generated from <code>redesign/stardust/</code> on branch <code>redesign-stardust</code> of AEMXSC/fourseasons-sc · Stardust 1.1.5 · 2026-12-23. Demo material for the Four Seasons CMS RFP; not a live Four Seasons property.</footer>
+</main></body></html>

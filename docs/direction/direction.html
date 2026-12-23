@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four Seasons redesign · Three concepts on one content model: Concierge, Journeys, Arrival</title><link rel="icon" href="../assets/favicon.png">
+<style>@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/18fbcb9a-96e4-4820-8f60-312aadce6d35.woff2) format("woff2");font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/08b57253-2e0d-4c12-9c57-107f6c67bc49.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/f350f87a-2ea2-408b-98bb-580827d1a634.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/2facc835-78c9-4456-b5dc-807374ccbaa4.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/b25db2e7-6a38-4599-9f7a-9672078d6278.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-Light.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-LightItalic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+:root{--ink:#000;--linen:#fff;--pewter:#4d4d4d;--stone:#d8d8d8;--shale:#6b6b6b;--alt:#f5f5f5;
+--sans:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Monotype Garamond",Garamond,"Times New Roman",serif;--saol:"Saol Display",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;font:18px/1.55 var(--serif);letter-spacing:.3px;color:var(--ink);background:var(--linen)}
+nav.top{position:sticky;top:0;z-index:9;background:var(--ink);display:flex;flex-wrap:wrap;gap:4px 6px;padding:12px 24px;font:700 11px/1.6 var(--sans);text-transform:uppercase;letter-spacing:2px}
+nav.top b{color:#fff;margin-right:14px;font-weight:200;letter-spacing:3px}nav.top a{color:#fff;text-decoration:none;padding:3px 10px;border:1px solid transparent}
+nav.top a:hover,nav.top a[aria-current]{border-color:#fff}
+main{max-width:1040px;margin:0 auto;padding:0 24px 96px}
+.mast{padding:64px 0 32px;border-bottom:1px solid var(--stone);margin-bottom:24px}
+.eyebrow{font:italic 300 22px var(--saol);color:var(--pewter);margin:0}
+h1,h2,h3,h4{font-family:var(--sans);text-transform:uppercase;font-weight:200;line-height:1.2}
+h1{font-size:40px;letter-spacing:6px;margin:.25em 0}h2{font-size:24px;letter-spacing:4px;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--stone)}
+h3{font-size:15px;font-weight:700;letter-spacing:3px;margin:1.8em 0 .5em}h4{font-size:12px;font-weight:700;letter-spacing:3px}
+a{color:var(--ink)}p,li{max-width:75ch}li{margin:.25em 0}
+code{font:14px ui-monospace,Consolas,monospace;background:var(--alt);padding:1px 5px}pre{background:var(--alt);padding:16px;overflow:auto}pre code{padding:0}
+blockquote{margin:1em 0;padding:4px 20px;border-left:2px solid var(--ink);color:var(--pewter);font-style:italic}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--stone)}
+th{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:24px 0}
+.card{position:relative;border:1px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:20px;font-weight:200;letter-spacing:4px}.card p{margin:0;font-size:16px}
+.card a.go{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:3px;text-decoration:none;margin-top:auto;padding-top:12px}
+.card a.go::after{content:"";position:absolute;inset:0}.card:hover{background:var(--ink);color:#fff}.card:hover a{color:#fff}
+.meta{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:2px;color:var(--shale)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.links a{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;text-decoration:none;border:1px solid var(--ink);padding:10px 16px}
+.links a:hover{background:var(--ink);color:#fff}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;margin:16px 0}.sw div{font-size:14px}.sw i{display:block;height:72px;border:1px solid var(--stone);margin-bottom:6px}
+.spec{padding:14px 0;border-bottom:1px solid var(--stone)}.spec code{background:none;padding:0;color:var(--shale);font-size:12px}
+.note{font-size:15px !important;color:var(--pewter)}.card:hover .note{color:#fff}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--stone);font-size:14px;color:var(--pewter)}
+@media print{nav.top{position:static}}</style></head><body>
+<nav class="top" aria-label="Direction pages"><b>Four Seasons · Redesign direction</b><a href="index.html">Overview</a><a href="direction.html" aria-current="page">Direction</a><a href="improvements.html">Improvements</a><a href="concept-a.html">A · Concierge</a><a href="concept-b.html">B · Journeys</a><a href="concept-c.html">C · Arrival</a><a href="product.html">Product</a><a href="baseline.html">Baseline</a><a href="../index.html">Brand review</a></nav>
+<main><header class="mast"><p class="eyebrow">Active direction · December 22, 2026</p><h1>Three concepts on one content model: Concierge, Journeys, Arrival</h1></header>
+<div class="links"><a href="data/direction.json">direction.json</a><a href="improvements.html">Improvements floor</a></div><h2>Phrase</h2>
+<blockquote>
+<p>Three concepts on one content model for the Four Seasons RFP demo (Jan 4–8, 2027). Brand pinned (Mode A: Four Seasons type, palette, photography, voice); concepts differ by UX thesis, a named deviation from uplift&#39;s A/B/C trait contract. A Concierge: the front door is a question (&quot;Where would you like to wake up?&quot;), answers come back as record cards, with a hand-off to Four Seasons Chat (a human). B Journeys: browse by passion (wellness, culinary, adventure, family) across properties; property pages are made from experience records. C Arrival: cinematic, place-first, arrival motion register, Lighthouse ~100. Pages for each: home, Maui property, experience detail (Oceanfront Sunrise Yoga), plus one app companion screen. Whole-card click targets, JSON-LD, llms.txt, semantic headings.</p>
+</blockquote>
+<h2>Restatement</h2>
+<p>The brand stays exactly as captured: monochrome interface, Neue Helvetica in wide-tracked capitals, Garamond for reading, Saol for the hero and eyebrows, and colour only from photography.</p>
+<p>What moves is the information architecture. Each concept puts a different guest intent first:</p>
+<ul>
+<li><strong>A:</strong> a question.</li>
+<li><strong>B:</strong> a passion.</li>
+<li><strong>C:</strong> a place, told cinematically.</li>
+</ul>
+<p>All three read the same structured records and meet the same floor: whole-card links, no arrow carousels, clean semantics, JSON-LD, and a Lighthouse score of at least 95 on mobile. That floor is the RFP argument: the CMS stores content, and the design is free.</p>
+<h2>Movements</h2>
+<ul>
+<li><strong>register:</strong> <code>brand</code> (inherited from <code>current/design/PRODUCT.md</code>).</li>
+<li><strong>expressive axis:</strong> <code>restrained</code>, unchanged (Mode A).</li>
+<li><strong>tone:</strong> quiet and assured, unchanged; adds <em>people-first</em> (A) and <em>sensory and specific</em> (B).</li>
+<li><strong>distinctiveness:</strong> <code>familiar</code> → <code>distinctive</code> at the IA level only.</li>
+<li><strong>density:</strong> <code>balanced (default)</code>: 64 / 48 / 32px. The multi-audience hard floor fires (more than 5 sections on captured pages) and is respected.</li>
+<li><strong>audience:</strong> luxury leisure and business travellers who arrive with intent, often from AI assistants and search.</li>
+<li><strong>ia-fidelity:</strong> <code>reimagined</code>, auto-pinned by &quot;concepts differ by UX thesis&quot;.</li>
+<li><strong>constraints:</strong><ul>
+<li>Lighthouse at least 95 on mobile.</li>
+<li>Agent-readable (content in HTML, JSON-LD, llms.txt).</li>
+<li>One content model (sc-studio-h6 records).</li>
+<li>WCAG 2.2 AA.</li>
+<li>Licensed fonts are approved for the demo.</li>
+</ul>
+</li>
+</ul>
+<h2>Gaps and questions</h2>
+<p>None asked. The phrase pinned the concepts, pages and constraints, and the plan was approved earlier. Density took its documented default.</p>
+<h2>Anchor references</h2>
+<ul>
+<li><strong>Four Seasons Chat</strong>, &quot;people, not chatbots&quot; (captured, <code>pages/mobileapp.json</code>) → A.</li>
+<li><strong>Marriott natural-language search</strong> and the Adobe Summit 2026 Marriott demo (from earlier plan research, not re-verified) → era and conversational expectation.</li>
+<li><strong>The captured Maui experiences catalogue</strong> plus the Global Wellness Journey campaign record → B.</li>
+<li><strong>Captured property film heroes</strong> (<code>voice.heroMedium</code>: Maui, Oahu) → C.</li>
+</ul>
+<h2>Anti-references</h2>
+<ul>
+<li>Discount-led travel UI: urgency badges, colourful buttons, star ratings.</li>
+<li>Rounded &quot;app&quot; styling.</li>
+<li>The Generic-2026-SaaS silhouette (toolkit § 1). Guardrail: one primary action per hero, never a CTA pair.</li>
+<li>Chatbot clichés in Concept A: bubble avatars, sparkles, &quot;AI assistant&quot;.</li>
+<li>Stat-callout trust bars.</li>
+<li>Hero text on photos without a scrim.</li>
+</ul>
+<h2>Divergence inputs</h2>
+<ul>
+<li><strong>mode:</strong> A (brand-faithful) with a multi-variant fork. Signal: <code>signal-strong</code>.</li>
+<li><strong>seed:</strong> <code>Four Seasons Hotels and Resorts|2026-12-22</code>, MD5 <code>5130ca11…</code>, rolled <code>1930s × Wood-veneer marquetry × Sports scorecard × monochrome-tint</code>. How each dimension resolved:<ul>
+<li><strong>Decade:</strong> the anchors imply 2025-now.</li>
+<li><strong>Craft:</strong> marquetry is applied in C only, as the captured Linen keyline (<code>keyline-frame</code>).</li>
+<li><strong>Register:</strong> inert. The variant registers come from the anchors; &quot;scorecard&quot; conflicts with the brand register.</li>
+<li><strong>Ground:</strong> the brand-faithful override applies (Linen <code>#ffffff</code>). The tint would fall outside the captured palette, so it is inert.</li>
+</ul>
+</li>
+<li><strong>font deck:</strong> <code>brand-inherited</code> (Neue Helvetica, Monotype Garamond, Saol Display).</li>
+<li><strong>palette:</strong> inherited, with roles renamed brand-native: Linen <code>#ffffff</code>, Lacquer <code>#000000</code>, Pewter <code>#4d4d4d</code>, Evening <code>#2d2d2d</code>, Stone <code>#d8d8d8</code>, Shale <code>#6b6b6b</code>.</li>
+<li><strong>brand-adjacent refinements (Mode A+):</strong><ul>
+<li>The type scale is regularised to 60 / 44 / 32 / 24 / 18 (ratio about 1.36; it was ad hoc).</li>
+<li>Control borders change from Stone (1.4:1) to Shale (5.3:1).</li>
+</ul>
+</li>
+<li><strong>anti-toolbox audit:</strong> 3 hits, all justified by captured evidence:<ul>
+<li>Show-on-scroll-up header, because the booking path must stay reachable.</li>
+<li>Wide-tracked uppercase sans, which is the brand&#39;s signature.</li>
+<li>Saol italic eyebrows, kept at the captured frequency.</li>
+</ul>
+</li>
+<li><strong>brand-faithful inversions:</strong> pure white ground, pure black text, hex retention, 0px corners, all-caps headings.</li>
+<li><strong>off-toolbox move:</strong> <code>keyline-frame</code> (C).</li>
+</ul>
+<h2>Named deviation</h2>
+<p><strong>What it changes:</strong> the variant role contract (<code>direct/reference/multi-variant.md</code>).</p>
+<ul>
+<li><strong>Standard:</strong> A is a same-IA &quot;faithful + improvements&quot; variant; B and C each amplify one captured trait.</li>
+<li><strong>Here:</strong> all three are UX theses on a reimagined IA. Each still declares one captured trait it amplifies, and each applies every improvements item as its floor:<ul>
+<li>A amplifies Four Seasons Chat.</li>
+<li>B amplifies the experience catalogue.</li>
+<li>C amplifies the property film hero.</li>
+</ul>
+</li>
+<li><strong>Why:</strong> the demo thesis needs three different experiences on one content model (RFP Q10). A same-IA refresh would not prove it.</li>
+<li><strong>Approved:</strong> by the user, in the plan.</li>
+<li><strong>Also recorded in:</strong> <code>direction.json#extensions.divergence.named_deviations</code>.</li>
+</ul>
+<h2>Variants</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Concept</th>
+<th>Amplifies (captured)</th>
+<th>In service of</th>
+<th>Leads with (IA priority)</th>
+<th>Motion</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A</strong></td>
+<td>Concierge</td>
+<td>Four Seasons Chat&#39;s people-first service (today a footer link)</td>
+<td><em>people-first</em></td>
+<td>The question &quot;Where would you like to wake up?&quot; with record-card answers and a hand-off to the property team</td>
+<td>none (concierge is a search surface)</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td>Journeys</td>
+<td>The experience catalogue with durations and prices, three levels deep today (&quot;Haleakala Classic Sunrise Tour · 10 hours · From CAD 339 /person&quot;)</td>
+<td><em>place-led, sensory</em></td>
+<td>A passion index (Wellness, Culinary, Adventure, Family); property pages lead with experiences</td>
+<td>none</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td>Arrival</td>
+<td>The property film hero and full-bleed photography (<code>voice.heroMedium</code>)</td>
+<td><em>place-led, slow-paced</em></td>
+<td>A place film with a rising plate and keyline chapters</td>
+<td><code>arrival</code></td>
+</tr>
+</tbody></table>
+<p><strong>Differentiation:</strong> each pair differs by at least 2 of section sequence, section presence, hero layout strategy and IA priority:</p>
+<ul>
+<li><strong>A vs B:</strong> IA priority (query vs passion) and section presence (prompt vs passion panels).</li>
+<li><strong>A vs C:</strong> hero layout (still with prompt vs full-bleed film) and section presence (rising plate, chapters).</li>
+<li><strong>B vs C:</strong> property section sequence (experiences first vs chapters) and home IA priority.</li>
+</ul>
+<p><strong>Shared IA priorities</strong> (<code>direction.json#iaPriorities</code>, all <code>movable</code>):</p>
+<ul>
+<li><strong>Commercial conversion:</strong> CHECK RATES and booking access stay reachable.</li>
+<li><strong>Audience routing:</strong> a one-tap Chat hand-off from every discovery path.</li>
+<li><strong>Search-led IA:</strong> destination access within two viewports of home, and the property sub-nav.</li>
+</ul>
+<h2>Improvements floor</h2>
+<p><code>stardust/prototypes/index-improvements.md</code>, all 5 items, for every concept:</p>
+<ol>
+<li>Whole-card links.</li>
+<li>No arrow carousels.</li>
+<li>Clean semantics and alt text.</li>
+<li>Records with JSON-LD and llms.txt.</li>
+<li>A performance budget: Lighthouse at least 95 on mobile.</li>
+</ol>
+<h2>Command sequence (proposed)</h2>
+<ol>
+<li><code>$stardust direct</code> (this run).</li>
+<li><code>$stardust prototype index</code> for A first; it sets the canon. Then B, then C (<code>--cinematic</code>).</li>
+<li>Repeat for <code>maui</code>, the experience detail page and the app screen, fed by record JSON from <code>main--sc-studio-h6--aemxsc.aem.page</code>.</li>
+<li><code>$impeccable critique</code>, then <code>$impeccable polish</code> per concept. Review gate with the user.</li>
+<li>Deliver on Edge Delivery: code branches <code>concierge--</code>, <code>journeys--</code> and <code>arrival--sc-studio-h6--aemxsc</code>.</li>
+</ol>
+<h2>User confirmation</h2>
+<blockquote>
+<p>Plan approved (&quot;approved&quot;), earlier session; &quot;run stardust direct&quot;, 2026-12-22.</p>
+</blockquote>
+<h2>Pages in scope</h2>
+<ul>
+<li><code>index</code> (home)</li>
+<li><code>maui</code> (property)</li>
+<li><code>maui-experiences</code> (the evidence page for the experience detail; the rendered detail page is Oceanfront Sunrise Yoga, from its record)</li>
+<li><code>mobileapp</code> (the app companion screen)</li>
+</ul>
+<p>Evidence only, not prototyped: <code>oahu</code>, <code>paris</code>, <code>maui-dining</code>, <code>maui-spa</code>.</p>
+
+<footer>Generated from <code>redesign/stardust/</code> on branch <code>redesign-stardust</code> of AEMXSC/fourseasons-sc · Stardust 1.1.5 · 2026-12-23. Demo material for the Four Seasons CMS RFP; not a live Four Seasons property.</footer>
+</main></body></html>

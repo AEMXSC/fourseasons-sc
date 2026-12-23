@@ -1,0 +1,52 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:direct",
+    "writtenAt": "2026-12-23T03:54:54.565Z",
+    "readArtifacts": [
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/design/",
+      "stardust/uplift-improvements.md",
+      "stardust/prototypes/index-improvements.md"
+    ],
+    "stardustVersion": "1.1.5"
+  },
+  "id": "B",
+  "name": "Journeys",
+  "role": "UX thesis: browse by passion across properties",
+  "amplifies": "the experience catalogue (durations, prices) kept three levels deep today",
+  "personalityMove": "place-led, sensory",
+  "motion": {
+    "register": null,
+    "registerRationale": "Static on purpose: the passion index is a catalogue; photography carries the feeling, so hover inversion and native scroll-snap are enough."
+  },
+  "differsFrom": [
+    "A: IA priority",
+    "A: section presence",
+    "C: property section sequence (experiences-first vs chapter sequence)"
+  ],
+  "improvementsFloor": "stardust/prototypes/index-improvements.md (all 5 items)",
+  "iaPriorities": [
+    {
+      "signal": "commercial-conversion",
+      "evidence": "pages/index.json + maui.json: CHECK RATES in the site header (4 and 2 instances) and the property booking bar (dates, guests, promo code)",
+      "preserveAs": "persistent-header + property first viewport",
+      "scope": "site-wide",
+      "mutability": "movable"
+    },
+    {
+      "signal": "audience-routing",
+      "evidence": "pages/*.json: Four Seasons Chat entry on every captured page; mobileapp.json: chat with a person is a core app job",
+      "preserveAs": "one-tap hand-off from every discovery path",
+      "scope": "site-wide",
+      "mutability": "movable"
+    },
+    {
+      "signal": "search-led-ia",
+      "evidence": "pages/index.json: \"Find a Hotel or Resort\" property finder and the hotels list; Maui sub-nav (Overview, Accommodations, Offers, Dining, Experiences, Spa)",
+      "preserveAs": "destination access within the first two viewports of home; property sub-nav on property pages",
+      "scope": "site-wide",
+      "mutability": "movable"
+    }
+  ],
+  "capOverrides": []
+}

@@ -1,0 +1,52 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:direct",
+    "writtenAt": "2026-12-23T03:54:54.565Z",
+    "readArtifacts": [
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/design/",
+      "stardust/uplift-improvements.md",
+      "stardust/prototypes/index-improvements.md"
+    ],
+    "stardustVersion": "1.1.5"
+  },
+  "id": "A",
+  "name": "Concierge",
+  "role": "UX thesis: intent-first conversational entry",
+  "amplifies": "Four Seasons Chat people-first service, buried in a footer link today",
+  "personalityMove": "people-first",
+  "motion": {
+    "register": null,
+    "registerRationale": "Static on purpose: the concierge is a search/configurator surface, and motion-registers.md refuses decorative motion on search surfaces. People-first calm beats spectacle."
+  },
+  "differsFrom": [
+    "B: IA priority (intent query vs passion index)",
+    "B: section presence (concierge prompt vs passion panels)",
+    "C: hero layout strategy (still + prompt vs full-bleed film)"
+  ],
+  "improvementsFloor": "stardust/prototypes/index-improvements.md (all 5 items)",
+  "iaPriorities": [
+    {
+      "signal": "commercial-conversion",
+      "evidence": "pages/index.json + maui.json: CHECK RATES in the site header (4 and 2 instances) and the property booking bar (dates, guests, promo code)",
+      "preserveAs": "persistent-header + property first viewport",
+      "scope": "site-wide",
+      "mutability": "movable"
+    },
+    {
+      "signal": "audience-routing",
+      "evidence": "pages/*.json: Four Seasons Chat entry on every captured page; mobileapp.json: chat with a person is a core app job",
+      "preserveAs": "one-tap hand-off from every discovery path",
+      "scope": "site-wide",
+      "mutability": "movable"
+    },
+    {
+      "signal": "search-led-ia",
+      "evidence": "pages/index.json: \"Find a Hotel or Resort\" property finder and the hotels list; Maui sub-nav (Overview, Accommodations, Offers, Dining, Experiences, Spa)",
+      "preserveAs": "destination access within the first two viewports of home; property sub-nav on property pages",
+      "scope": "site-wide",
+      "mutability": "movable"
+    }
+  ],
+  "capOverrides": []
+}
