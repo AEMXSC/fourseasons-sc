@@ -1,11 +1,11 @@
 {
   "discovery": {
     "fetchTechnique": "chrome",
-    "count": 9,
+    "count": 2,
     "selection": "pages",
     "source": "pages",
     "max": 25,
-    "concurrency": 2
+    "concurrency": 1
   },
   "consent": {
     "method": "auto"
@@ -15,40 +15,11 @@
     "file": "assets/favicon.png"
   },
   "crawl": {
-    "failures": [
-      {
-        "url": "c:/Program%20Files/Git/",
-        "slug": "program-20files-git",
-        "errorClass": "ContentTypeError",
-        "message": "content-type ",
-        "at": "2026-12-23T02:27:35.705Z"
-      }
-    ],
+    "failures": [],
     "degraded": [],
-    "redirects": [
-      {
-        "url": "https://www.fourseasons.com/offers/",
-        "kind": "http",
-        "status": 301,
-        "chain": [
-          {
-            "url": "https://www.fourseasons.com/offers/",
-            "status": 301
-          },
-          {
-            "url": "https://www.fourseasons.com/possibilities/properties.html",
-            "status": 301
-          },
-          {
-            "url": "https://www.fourseasons.com/",
-            "status": 200
-          }
-        ],
-        "target": "https://www.fourseasons.com/"
-      }
-    ],
+    "redirects": [],
     "notFound": {
-      "url": "https://www.fourseasons.com/stardust-404-c4feb341",
+      "url": "https://www.fourseasons.com/stardust-404-af806272",
       "status": 404,
       "fingerprint": null
     },
@@ -104,6 +75,28 @@
         ],
         "notFound": {
           "url": "https://www.fourseasons.com/stardust-404-c4feb341",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-23T02:49:42.068Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 2,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 1
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.fourseasons.com/stardust-404-af806272",
           "status": 404,
           "fingerprint": null
         },

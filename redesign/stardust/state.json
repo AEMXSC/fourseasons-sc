@@ -10,7 +10,7 @@
     "extractedAt": "2026-12-23T02:37:59.560Z",
     "pageCap": 8,
     "totalDiscovered": 8,
-    "crawled": 7
+    "crawled": 8
   },
   "flow": "redesign",
   "flowChosenAt": "2026-12-23T02:37:59.560Z",
@@ -139,6 +139,24 @@
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/maui-experiences.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "mobileapp",
+      "url": "https://www.fourseasons.com/mobileapp/",
+      "title": "Four Seasons Hotels and Resorts | Luxury Hotels | Four Seasons | Mobile App",
+      "type": "app-marketing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-23T02:50:22.770Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/mobileapp.json",
       "prototypePath": null,
       "migratedPath": null
     }
