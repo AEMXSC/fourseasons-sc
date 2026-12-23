@@ -1,77 +1,72 @@
 ---
 name: "Four Seasons — Concept A"
 colors:
-  linen: "#ffffff"
-  lacquer: "#000000"
-  pewter: "#4d4d4d"
-  evening: "#2d2d2d"
-  stone: "#d8d8d8"
-  shale: "#6b6b6b"
-  bg: "#ffffff"
-  fg: "#000000"
-  accent: "#000000"
-  text: "#000000"
-  primary: "#000000"
-  on-primary: "#ffffff"
-  link: "#000000"
+  sea-mist: "#E9EEF0"
+  foam: "#F7F9FA"
+  deep-water: "#13222B"
+  tide: "#4A5D68"
+  ocean: "#0B4F6C"
+  shoal: "#8A9BA5"
+  white: "#FFFFFF"
+  bg: "#E9EEF0"
+  fg: "#13222B"
+  accent: "#0B4F6C"
+  text: "#13222B"
+  primary: "#0B4F6C"
+  on-primary: "#FFFFFF"
+  link: "#0B4F6C"
 typography:
   hero:
-    fontFamily: "\"Saol Display\", Georgia, serif"
-    fontSize: "60px"
+    fontFamily: "Spectral, Georgia, serif"
+    fontSize: "64px"
     fontWeight: 300
-    letterSpacing: "2px"
-    lineHeight: 1.1
+    letterSpacing: "-0.5px"
+    lineHeight: 1.08
   display:
-    fontFamily: "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+    fontFamily: "Spectral, Georgia, serif"
     fontSize: "44px"
-    fontWeight: 200
-    letterSpacing: "6px"
-    lineHeight: 1.15
+    fontWeight: 300
+    letterSpacing: "-0.3px"
+    lineHeight: 1.12
   headline:
-    fontFamily: "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+    fontFamily: "Spectral, Georgia, serif"
     fontSize: "32px"
-    fontWeight: 200
-    letterSpacing: "5px"
+    fontWeight: 400
+    letterSpacing: "0px"
     lineHeight: 1.2
   title:
-    fontFamily: "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+    fontFamily: "\"Hanken Grotesk\", \"Helvetica Neue\", Arial, sans-serif"
     fontSize: "24px"
-    fontWeight: 200
-    letterSpacing: "4px"
+    fontWeight: 500
+    letterSpacing: "0px"
     lineHeight: 1.25
-  subtitle:
-    fontFamily: "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
-    fontSize: "16px"
-    fontWeight: 700
-    letterSpacing: "4px"
-    lineHeight: 1.3
   label:
-    fontFamily: "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+    fontFamily: "\"Hanken Grotesk\", \"Helvetica Neue\", Arial, sans-serif"
     fontSize: "12px"
-    fontWeight: 700
-    letterSpacing: "3px"
+    fontWeight: 600
+    letterSpacing: "0.6px"
     lineHeight: 1.3
-  eyebrow:
-    fontFamily: "\"Saol Display\", Georgia, serif"
-    fontSize: "20px"
+  answer:
+    fontFamily: "Spectral, Georgia, serif"
+    fontSize: "22px"
     fontWeight: 300
     letterSpacing: "0px"
-    lineHeight: 1.3
+    lineHeight: 1.45
   body:
-    fontFamily: "\"Monotype Garamond\", Garamond, \"Times New Roman\", serif"
-    fontSize: "18px"
+    fontFamily: "Spectral, Georgia, serif"
+    fontSize: "19px"
     fontWeight: 400
-    letterSpacing: "0.5px"
-    lineHeight: 1.55
+    letterSpacing: "0px"
+    lineHeight: 1.6
   caption:
-    fontFamily: "\"Monotype Garamond\", Garamond, \"Times New Roman\", serif"
-    fontSize: "15px"
+    fontFamily: "\"Hanken Grotesk\", \"Helvetica Neue\", Arial, sans-serif"
+    fontSize: "16px"
     fontWeight: 400
-    letterSpacing: "0.3px"
+    letterSpacing: "0px"
     lineHeight: 1.5
 rounded:
-  primary: "0px"
-  control: "4px"
+  primary: "12px"
+  control: "12px"
 spacing:
   xs: "4px"
   sm: "8px"
@@ -81,129 +76,117 @@ spacing:
   "2xl": "80px"
 components:
   button-primary:
-    backgroundColor: "{colors.lacquer}"
-    textColor: "{colors.linen}"
+    backgroundColor: "{colors.ocean}"
+    textColor: "{colors.white}"
     typography: "{typography.label}"
-    rounded: "{rounded.primary}"
-    padding: "16px 32px"
-  button-secondary:
-    backgroundColor: "transparent"
-    textColor: "{colors.lacquer}"
-    typography: "{typography.label}"
-    rounded: "{rounded.primary}"
-    padding: "15px 31px"
-  card:
-    backgroundColor: "{colors.linen}"
-    textColor: "{colors.lacquer}"
-    rounded: "{rounded.primary}"
-    padding: "0 0 24px"
-  input:
-    backgroundColor: "{colors.linen}"
-    textColor: "{colors.lacquer}"
-    typography: "{typography.body}"
     rounded: "{rounded.control}"
-    padding: "14px 16px"
-  badge:
-    backgroundColor: "transparent"
-    textColor: "{colors.lacquer}"
+    padding: "14px 24px"
+  button-secondary:
+    backgroundColor: "{colors.foam}"
+    textColor: "{colors.ocean}"
     typography: "{typography.label}"
+    rounded: "{rounded.control}"
+    padding: "13px 23px"
+  card:
+    backgroundColor: "{colors.foam}"
+    textColor: "{colors.deep-water}"
     rounded: "{rounded.primary}"
+    padding: "0 0 20px"
+  input:
+    backgroundColor: "{colors.foam}"
+    textColor: "{colors.deep-water}"
+    typography: "{typography.answer}"
+    rounded: "{rounded.control}"
+    padding: "20px 24px"
+  badge:
+    backgroundColor: "{colors.foam}"
+    textColor: "{colors.deep-water}"
+    typography: "{typography.label}"
+    rounded: "{rounded.control}"
     padding: "8px 14px"
   link:
-    textColor: "{colors.lacquer}"
+    textColor: "{colors.ocean}"
     typography: "{typography.body}"
   concierge-prompt:
-    backgroundColor: "{colors.linen}"
-    textColor: "{colors.lacquer}"
-    typography: "{typography.eyebrow}"
+    backgroundColor: "{colors.foam}"
+    textColor: "{colors.deep-water}"
+    typography: "{typography.hero}"
     rounded: "{rounded.primary}"
-    padding: "20px 24px"
+    padding: "28px 32px"
+  team-handoff:
+    backgroundColor: "{colors.deep-water}"
+    textColor: "{colors.foam}"
+    typography: "{typography.answer}"
+    rounded: "{rounded.primary}"
+    padding: "24px"
 ---
 
 # Four Seasons — Concept A
 
 # Concept A — Concierge
 
-<!-- stardust:provenance writtenBy=stardust:direct writtenAt=2026-12-22 readArtifacts=stardust/current/_brand-extraction.json,stardust/current/design/DESIGN.md,stardust/prototypes/index-improvements.md,stardust/direction.json synthesized=prose -->
+<!-- stardust:provenance writtenBy=stardust:direct (re-direct, rebrand mode) writtenAt=2026-12-22 readArtifacts=stardust/research/market-scan.md,stardust/research/market/capture.json,stardust/current/_brand-extraction.json,stardust/prototypes/index-improvements.md,stardust/direction.json synthesized=prose -->
 
 ## Overview
-**North star: the front door is a question.** The homepage opens on one line in Saol italic, "Where would you like to wake up?", and an open field. Answers come back as record cards (properties, experiences, offers) drawn from the same structured content. Each answer ends one tap from the property team on Four Seasons Chat: AI for discovery, people for service.
+**North star: ask Four Seasons, and a person answers.** The homepage is a conversation, not a brochure.
+- It opens on one large sentence, "Where would you like to wake up?", set in Spectral Light on a cool Sea mist ground.
+- Answers come back as calm answer cards built from property, experience and offer records.
+- Every answer ends with the property team, named, on Four Seasons Chat.
 
-**Captured trait amplified:** Four Seasons Chat's "real people, not chatbots" service promise (captured on the mobile app page and in the site-wide Chat entry). The current site buries it in a footer link. This concept serves the *people-first* trait in PRODUCT.md.
+**Market gap (market scan, 1 and 5):** no luxury brand site opens on a question. Marriott's Ask Bonvoy is AI-only, Marriott-wide and in beta. Four Seasons answers from its own records and hands the guest to people.
 
-Key characteristics:
-- A conversational entry with no chatbot clichés.
-- Results as whole-card links.
-- A visible hand-off to a named property team.
-- The monochrome, place-led brand is unchanged.
+**Captured trait amplified:** Four Seasons Chat, "real people, not chatbots" (`pages/mobileapp.json`), which today is a footer link.
 
-Voice: assured and brief; the concierge asks, never chirps.
+**Category break:** sentence case, a literary serif and a cool blue-grey palette. There is no gold, no dark hero and no centred wordmark. The first screen is mostly type and air, with photography arriving inside the answers.
+
+Voice: brief, warm and specific. The concierge asks one thing at a time and never chirps.
 
 ## Colors
-Colour comes from photography and video, never from the interface. The palette is the captured one, renamed in the brand's own terms.
-
-### Neutral
-- **Linen** `#ffffff`: page ground, and text on photography and dark bands.
-- **Lacquer** `#000000`: headings, body copy, the solid button and the focus ring on light grounds.
-- **Pewter** `#4d4d4d`: secondary text such as card meta, durations and prices (8.4:1 on Linen).
-- **Evening** `#2d2d2d`: dark bands and overlays on media.
-- **Shale** `#6b6b6b`: small meta text and form-control borders (5.3:1 on Linen; it passes the 3:1 non-text rule).
-- **Stone** `#d8d8d8`: decorative dividers only, never a control boundary.
+- **Sea mist** `#E9EEF0`: page ground.
+- **Foam** `#F7F9FA`: answer cards and the prompt.
+- **Deep water** `#13222B`: text (13.9:1).
+- **Tide** `#4A5D68`: secondary text and control borders (5.9:1).
+- **Ocean** `#0B4F6C`: the one action colour (7.6:1, white text 8.9:1).
+- **Shoal** `#8A9BA5`: decorative rules only.
 
 ### Named Rules
-- **No brand hue.** No variant introduces a colour outside these six. Badges, states and selection use weight, rule lines or inversion, never colour.
-- **Pure black and white are deliberate.** `#000` and `#fff` are the brand's own values (a brand-faithful inversion of the "no pure black/white" rule).
-- **No unstyled links.** Every link is Lacquer on light grounds or Linen on dark ones. The browser-blue leak (80 instances in the census) ends here.
-- **Every headline on a photo gets a scrim.** Use a black-to-transparent gradient (the captured treatment) strong enough to bring text to 4.5:1.
+- **One action colour.** Ocean marks what you can do: submit, Chat with the team, Check rates. Nothing decorative is Ocean.
+- **Photography lives in answers.** No full-bleed hero photo. Images appear inside answer cards and property headers, so the question owns the first screen.
 
 ## Typography
-### Hierarchy
-- **Hero** (homepage-level display): Saol Display 300, 60px, uppercase, 2px tracking. At most one per page.
-- **Display (h1)**: Neue Helvetica 200, 44px, uppercase, 6px tracking.
-- **Headline (h2)**: Neue Helvetica 200, 32px, uppercase, 5px tracking.
-- **Title (h2 in bands, h3 in panels)**: Neue Helvetica 200, 24px, uppercase, 4px tracking.
-- **Subtitle (card titles)**: Neue Helvetica 700, 16px, uppercase, 4px tracking.
-- **Label (buttons, nav, chips)**: Neue Helvetica 700, 12px, uppercase, 3px tracking.
-- **Eyebrow**: Saol Display Light Italic, 20px, mixed case. Used sparingly above section titles.
-- **Body**: Monotype Garamond 18px / 1.55, 0.5px tracking. **Caption**: Garamond 15px.
-
-The ad hoc captured scale (44 / 36 / 28 / 18 / 16) is regularised to a ratio of about 1.36 (60 / 44 / 32 / 24 / 18). The families, weights and tracking are unchanged.
-
-### Named Rules
-- Uppercase belongs to the sans; the serif is never set in capitals except the Saol hero. (This keeps the brand's all-caps signature, a brand-faithful inversion of the "sentence case" reflex.)
-- Reading copy is Garamond, at 65–75ch.
+- **Spectral** (OFL): Light 300 for the question and the displays, Regular for reading, and Italic for the concierge's own voice (`answer`, 22px).
+- **Hanken Grotesk** (OFL): UI, labels and captions, always sentence case.
+- **Scale:** 64 / 44 / 32 / 24, body 19px, a 1.38 ratio. Everything is sentence case; this concept drops the all-caps signature entirely.
 
 ## Layout
-- **Home:** a quiet hero (a still photograph under a scrim) holds the concierge prompt. Suggested intents follow as chips, then a results area that is server-rendered with a default answer so agents and no-JS readers see real content, then a short "by Four Seasons" editorial band.
-- **Property:** the concierge sits in the property header, scoped to Maui ("Ask about Maui"), above the overview and experience cards.
-- **Experience:** a detail page whose last section is the hand-off.
-- **Grid:** a 12-column container capped at 1280px, with balanced section padding (64 / 48 / 32px).
+- **Home:**
+  - The question and its prompt sit at the top.
+  - Intent chips follow. Each chip is a real link to a server-rendered answer page.
+  - A default answer is rendered on the server (three record cards) so agents and no-JS readers get content.
+  - "How it works": the guest asks, records answer, and a person follows up.
+- **Property:** a scoped prompt ("Ask about Maui") above the overview and experiences.
+- **Experience detail:** the facts first, then "Ask the Maui team".
+- **Grid:** a 1200px container. Answers run as a single reading column (65ch) with cards beside them on wide screens.
 
 ## Elevation & Depth
-Flat by default. One soft shadow (`--shadow-m`) is reserved for a surface that floats over media: a booking panel, a sheet or a dialog. Depth over photography comes from the scrim gradient, not from shadows.
+Soft and flat. Foam cards sit on Sea mist with no shadow. The only shadow (`--shadow-m`) belongs to the open prompt while the guest is typing.
 
 ## Shapes
-Square corners on photography, cards, buttons and chips (`--radius: 0`). A 4px radius (`--radius-control`) appears only on form controls: date, guest and text inputs. Rule lines are 1px Stone dividers on light grounds and 1px Linen keylines on dark.
+Soft corners, 12px, on cards, the prompt, buttons and chips. The softness is what turns it from a form into a conversation. Photography inside cards takes the same 12px radius.
 
 ## Components
-- **Site header**: tree mark, uppercase label nav and CHECK RATES. The header shows again when the guest scrolls up; it is not a fixed sticky bar.
-- **Booking access**: dates, guests and promo code in one panel, reachable from every page (IA priority: commercial conversion).
-- **Record card**: image (fixed aspect ratio), uppercase subtitle, Garamond meta (duration, location) and a price line only when the record has one. **The whole card is one link.**
-- **Chat hand-off**: "Chat with the Maui team" opens Four Seasons Chat for that property. It is labelled as people, never as a bot.
-- **Buttons**: solid Lacquer with Linen text, or a 1px Lacquer outline. The hover inverts (fill ↔ outline). On dark grounds the colours flip.
-- **Footer**: link columns (About, Reservations, News, More), language and currency.
-- **Concierge prompt** (`concierge-prompt`): a Saol italic question as the label, a full-width Garamond input with a Shale border, and a submit button in Label type. Its results region is an ARIA live region. Above the fold on home, scoped per property.
-- **Intent chips**: Label type, 1px Lacquer outline, filled when selected. Each one is a real link to a server-rendered answer page.
+- **Concierge prompt:** the question as the label (Spectral 64px), a large field in Spectral Italic, and a submit button in Ocean. The results region is an ARIA live region.
+- **Answer card:** an image, a Spectral title, Hanken meta and a price line only from the record. The whole card is one link.
+- **Team hand-off:** a Deep water panel that names the team ("The Maui team is online. Chat now") and links to Four Seasons Chat.
+- **Header:** the tree mark on the left, a few sentence-case links, and Check rates in Ocean.
 
 ## Motion
-Static. Transitions are limited to hover inversion and a 150ms opacity fade on results; no register is engaged.
+Static, with no register. Answers fade in over 150ms and nothing else moves; calm is the point.
 
 ## Do's and Don'ts
-- Do let photography and video carry the colour.
-- Do apply every item in `stardust/prototypes/index-improvements.md`: whole-card links, no arrow carousels, clean semantics, records with JSON-LD, and the performance budget.
-- Do render the default answer on the server so the page is complete without JS.
-- Do name the team in the hand-off ("the Maui team"), never "our AI".
-- Don't add a brand hue, rounded photography, urgency badges or star ratings (none are captured, so they would be fabricated).
-- Don't page content with arrows. Grids and native scroll rows only.
-- Don't put a headline on a photograph without a scrim.
-- Don't invent prices, durations, staff names or reviews; they come from records or stay as placeholders.
+- Do render the default answer on the server.
+- Do name the team, never "our AI".
+- Do apply every item in `stardust/prototypes/index-improvements.md`: whole-card links, no arrow carousels, clean semantics and alt text, records with JSON-LD and llms.txt, and the performance budget (Lighthouse 95+ on mobile).
+- Do keep booking one tap away on every page (IA priority: commercial conversion), and keep the Four Seasons Chat hand-off reachable from every discovery path.
+- Don't use the category template from the market scan (a dark photo, a centred wordmark, a booking bar and a gold accent) as the page's first impression.
+- Don't invent prices, durations, staff names, ratings or reviews; they come from records or stay as marked placeholders.

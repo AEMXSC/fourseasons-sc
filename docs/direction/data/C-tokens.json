@@ -1,191 +1,165 @@
 {
   "color": {
     "$type": "color",
-    "linen": {
+    "basalt": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          1,
-          1,
-          1
+          0.0706,
+          0.0667,
+          0.0627
         ],
-        "hex": "#ffffff"
+        "hex": "#121110"
       },
-      "$description": "page ground; text on photography and dark bands",
+      "$description": "page ground: volcanic stone, the island at night",
       "$extensions": {
         "com.stardust": {
-          "role": "Linen"
+          "role": "Basalt"
         }
       }
     },
-    "lacquer": {
+    "lava-rock": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0,
-          0,
-          0
+          0.1176,
+          0.1098,
+          0.102
         ],
-        "hex": "#000000"
+        "hex": "#1E1C1A"
       },
-      "$description": "headings, body copy, solid buttons, focus ring on light",
+      "$description": "raised plates and the booking panel",
       "$extensions": {
         "com.stardust": {
-          "role": "Lacquer"
+          "role": "Lava rock"
         }
       }
     },
-    "pewter": {
+    "bone": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.302,
-          0.302,
-          0.302
+          0.9294,
+          0.9059,
+          0.8667
         ],
-        "hex": "#4d4d4d"
+        "hex": "#EDE7DD"
       },
-      "$description": "secondary text: card meta, durations, prices",
+      "$description": "headlines and body text (15.3:1 on Basalt)",
       "$extensions": {
         "com.stardust": {
-          "role": "Pewter"
+          "role": "Bone"
         }
       }
     },
-    "evening": {
+    "ash": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.1765,
-          0.1765,
-          0.1765
+          0.6039,
+          0.5686,
+          0.5294
         ],
-        "hex": "#2d2d2d"
+        "hex": "#9A9187"
       },
-      "$description": "dark bands and overlays on media",
+      "$description": "captions and meta (6.1:1 on Basalt)",
       "$extensions": {
         "com.stardust": {
-          "role": "Evening"
+          "role": "Ash"
         }
       }
     },
-    "stone": {
+    "sunrise": {
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.8471,
-          0.8471,
-          0.8471
+          0.9569,
+          0.6627,
+          0.5412
         ],
-        "hex": "#d8d8d8"
+        "hex": "#F4A98A"
       },
-      "$description": "decorative dividers only (1.4:1, never a control boundary)",
+      "$description": "Haleakalā first light: keylines, the action colour (9.8:1 on Basalt)",
       "$extensions": {
         "com.stardust": {
-          "role": "Stone"
-        }
-      }
-    },
-    "shale": {
-      "$value": {
-        "colorSpace": "srgb",
-        "components": [
-          0.4196,
-          0.4196,
-          0.4196
-        ],
-        "hex": "#6b6b6b"
-      },
-      "$description": "small meta text and control borders (5.3:1 on Linen)",
-      "$extensions": {
-        "com.stardust": {
-          "role": "Shale"
+          "role": "Sunrise"
         }
       }
     },
     "bg": {
-      "$value": "{color.linen}"
+      "$value": "{color.basalt}"
     },
     "fg": {
-      "$value": "{color.lacquer}"
+      "$value": "{color.bone}"
     },
     "accent": {
-      "$value": "{color.lacquer}",
-      "$description": "monochrome brand: the accent is the solid black fill"
+      "$value": "{color.sunrise}"
     },
     "text": {
-      "$value": "{color.lacquer}"
+      "$value": "{color.bone}"
     },
     "primary": {
-      "$value": "{color.lacquer}"
+      "$value": "{color.sunrise}"
     },
     "on-primary": {
-      "$value": "{color.linen}"
+      "$value": "{color.basalt}"
     },
     "link": {
-      "$value": "{color.lacquer}"
-    },
-    "ground": {
-      "$value": "{color.lacquer}",
-      "$description": "immersive chapters run on Lacquer; page ground outside them stays Linen"
+      "$value": "{color.sunrise}"
     }
   },
   "font": {
     "$type": "fontFamily",
-    "heading": {
-      "$value": [
-        "Neue Helvetica",
-        "Helvetica Neue",
-        "Helvetica",
-        "Arial",
-        "sans-serif"
-      ]
-    },
-    "body": {
-      "$value": [
-        "Monotype Garamond",
-        "Garamond",
-        "Times New Roman",
-        "serif"
-      ]
-    },
-    "accent": {
+    "display": {
       "$value": [
         "Saol Display",
         "Georgia",
         "serif"
-      ],
-      "$description": "hero display and italic eyebrows"
+      ]
+    },
+    "text": {
+      "$value": [
+        "Monotype Garamond",
+        "Garamond",
+        "serif"
+      ]
+    },
+    "ui": {
+      "$value": [
+        "Neue Helvetica",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ]
     }
   },
   "heading": {
     "font-family": {
       "$type": "fontFamily",
-      "$value": "{font.heading}"
+      "$value": "{font.display}"
     },
     "$type": "dimension",
     "xxl": {
       "$value": {
-        "value": 60,
+        "value": 104,
         "unit": "px"
-      },
-      "$description": "hero display (Saol Display 300, uppercase)"
+      }
     },
     "xl": {
       "$value": {
-        "value": 44,
+        "value": 64,
         "unit": "px"
       }
     },
     "lg": {
       "$value": {
-        "value": 32,
+        "value": 40,
         "unit": "px"
       }
     },
     "md": {
       "$value": {
-        "value": 24,
+        "value": 28,
         "unit": "px"
       }
     }
@@ -193,14 +167,14 @@
   "body": {
     "font-family": {
       "$type": "fontFamily",
-      "$value": "{font.body}"
+      "$value": "{font.text}"
     }
   },
   "font-size": {
     "$type": "dimension",
     "body": {
       "$value": {
-        "value": 18,
+        "value": 19,
         "unit": "px"
       },
       "$extensions": {
@@ -211,7 +185,7 @@
     },
     "body-sm": {
       "$value": {
-        "value": 15,
+        "value": 16,
         "unit": "px"
       },
       "$extensions": {
@@ -235,7 +209,7 @@
   "line-height": {
     "$type": "number",
     "heading": {
-      "$value": 1.15
+      "$value": 0.98
     },
     "body": {
       "$value": 1.55
@@ -245,76 +219,61 @@
     "$type": "typography",
     "hero": {
       "$value": {
-        "fontFamily": "{font.accent}",
+        "fontFamily": "{font.display}",
         "fontSize": "{heading.xxl}",
         "fontWeight": 300,
         "letterSpacing": {
-          "value": 2,
+          "value": -2,
           "unit": "px"
         },
-        "lineHeight": 1.1
+        "lineHeight": 0.95
       },
-      "$description": "uppercase"
+      "$description": "sentence case, upright; scale-displacement against tiny captions"
     },
     "display": {
       "$value": {
-        "fontFamily": "{font.heading}",
+        "fontFamily": "{font.display}",
         "fontSize": "{heading.xl}",
-        "fontWeight": 200,
+        "fontWeight": 300,
         "letterSpacing": {
-          "value": 6,
+          "value": -1,
           "unit": "px"
         },
-        "lineHeight": 1.15
+        "lineHeight": 1
       },
-      "$description": "uppercase"
+      "$description": "chapter titles; italic allowed for one word"
     },
     "headline": {
       "$value": {
-        "fontFamily": "{font.heading}",
+        "fontFamily": "{font.display}",
         "fontSize": "{heading.lg}",
-        "fontWeight": 200,
+        "fontWeight": 300,
         "letterSpacing": {
-          "value": 5,
+          "value": -0.4,
           "unit": "px"
         },
-        "lineHeight": 1.2
-      },
-      "$description": "uppercase"
+        "lineHeight": 1.1
+      }
     },
     "title": {
       "$value": {
-        "fontFamily": "{font.heading}",
+        "fontFamily": "{font.ui}",
         "fontSize": "{heading.md}",
         "fontWeight": 200,
         "letterSpacing": {
-          "value": 4,
+          "value": 1,
           "unit": "px"
         },
-        "lineHeight": 1.25
-      },
-      "$description": "uppercase"
-    },
-    "subtitle": {
-      "$value": {
-        "fontFamily": "{font.heading}",
-        "fontSize": {
-          "value": 16,
-          "unit": "px"
-        },
-        "fontWeight": 700,
-        "letterSpacing": {
-          "value": 4,
-          "unit": "px"
-        },
-        "lineHeight": 1.3
-      },
-      "$description": "uppercase; card titles"
+        "lineHeight": 1.2
+      }
     },
     "label": {
       "$value": {
-        "fontFamily": "{font.heading}",
-        "fontSize": "{font-size.label}",
+        "fontFamily": "{font.ui}",
+        "fontSize": {
+          "value": 11,
+          "unit": "px"
+        },
         "fontWeight": 700,
         "letterSpacing": {
           "value": 3,
@@ -322,39 +281,23 @@
         },
         "lineHeight": 1.3
       },
-      "$description": "uppercase; buttons, nav, chips"
-    },
-    "eyebrow": {
-      "$value": {
-        "fontFamily": "{font.accent}",
-        "fontSize": {
-          "value": 20,
-          "unit": "px"
-        },
-        "fontWeight": 300,
-        "letterSpacing": {
-          "value": 0,
-          "unit": "px"
-        },
-        "lineHeight": 1.3
-      },
-      "$description": "italic"
+      "$description": "uppercase, the only capitals on the page"
     },
     "body": {
       "$value": {
-        "fontFamily": "{font.body}",
+        "fontFamily": "{font.text}",
         "fontSize": "{font-size.body}",
         "fontWeight": 400,
         "letterSpacing": {
-          "value": 0.5,
+          "value": 0.3,
           "unit": "px"
         },
-        "lineHeight": 1.55
+        "lineHeight": 1.65
       }
     },
     "caption": {
       "$value": {
-        "fontFamily": "{font.body}",
+        "fontFamily": "{font.ui}",
         "fontSize": "{font-size.body-sm}",
         "fontWeight": 400,
         "letterSpacing": {
@@ -407,7 +350,7 @@
   "section": {
     "padding": {
       "$value": "clamp(32px, 5vw, 64px)",
-      "$description": "density: balanced — 64 desktop / 48 tablet / 32 mobile",
+      "$description": "density: balanced — 64 / 48 / 32px",
       "$extensions": {
         "com.stardust": {
           "raw": true
@@ -431,7 +374,6 @@
         "value": 0,
         "unit": "px"
       },
-      "$description": "square corners: photography, cards, buttons",
       "$extensions": {
         "com.stardust": {
           "cssName": "--radius"
@@ -440,47 +382,14 @@
     },
     "control": {
       "$value": {
-        "value": 4,
+        "value": 0,
         "unit": "px"
-      },
-      "$description": "form controls only (captured 4–5px on pickers)"
+      }
     }
   },
   "shadow": {
-    "s": {
-      "$type": "shadow",
-      "$value": {
-        "color": {
-          "colorSpace": "srgb",
-          "components": [
-            0.0118,
-            0.0118,
-            0.0118
-          ],
-          "alpha": 0.12,
-          "hex": "#030303"
-        },
-        "offsetX": {
-          "value": 0,
-          "unit": "px"
-        },
-        "offsetY": {
-          "value": 5,
-          "unit": "px"
-        },
-        "blur": {
-          "value": 15,
-          "unit": "px"
-        },
-        "spread": {
-          "value": 0,
-          "unit": "px"
-        }
-      },
-      "$description": "3 uses"
-    },
+    "$type": "shadow",
     "m": {
-      "$type": "shadow",
       "$value": {
         "color": {
           "colorSpace": "srgb",
@@ -489,7 +398,6 @@
             0,
             0
           ],
-          "alpha": 0.25,
           "hex": "#000000"
         },
         "offsetX": {
@@ -497,11 +405,11 @@
           "unit": "px"
         },
         "offsetY": {
-          "value": 3,
+          "value": 8,
           "unit": "px"
         },
         "blur": {
-          "value": 20,
+          "value": 24,
           "unit": "px"
         },
         "spread": {
@@ -509,37 +417,7 @@
           "unit": "px"
         }
       },
-      "$description": "5 uses"
-    },
-    "l": {
-      "$type": "shadow",
-      "$value": {
-        "color": {
-          "colorSpace": "srgb",
-          "components": [
-            0,
-            0,
-            0
-          ],
-          "hex": "#000000"
-        },
-        "offsetX": {
-          "value": 0,
-          "unit": "px"
-        },
-        "offsetY": {
-          "value": 0,
-          "unit": "px"
-        },
-        "blur": {
-          "value": 30,
-          "unit": "px"
-        },
-        "spread": {
-          "value": 0,
-          "unit": "px"
-        }
-      }
+      "$description": "one floating surface only"
     }
   },
   "breakpoint": {
@@ -566,10 +444,10 @@
   "components": {
     "button-primary": {
       "backgroundColor": {
-        "$value": "{color.lacquer}"
+        "$value": "{color.sunrise}"
       },
       "textColor": {
-        "$value": "{color.linen}"
+        "$value": "{color.basalt}"
       },
       "typography": {
         "$value": "{typography.label}"
@@ -578,7 +456,7 @@
         "$value": "{radius.primary}"
       },
       "padding": {
-        "$value": "16px 32px",
+        "$value": "16px 30px",
         "$extensions": {
           "com.stardust": {
             "raw": true
@@ -588,15 +466,10 @@
     },
     "button-secondary": {
       "backgroundColor": {
-        "$value": "transparent",
-        "$extensions": {
-          "com.stardust": {
-            "raw": true
-          }
-        }
+        "$value": "{color.basalt}"
       },
       "textColor": {
-        "$value": "{color.lacquer}"
+        "$value": "{color.bone}"
       },
       "typography": {
         "$value": "{typography.label}"
@@ -605,7 +478,7 @@
         "$value": "{radius.primary}"
       },
       "padding": {
-        "$value": "15px 31px",
+        "$value": "15px 29px",
         "$extensions": {
           "com.stardust": {
             "raw": true
@@ -615,10 +488,10 @@
     },
     "card": {
       "backgroundColor": {
-        "$value": "{color.linen}"
+        "$value": "{color.lava-rock}"
       },
       "textColor": {
-        "$value": "{color.lacquer}"
+        "$value": "{color.bone}"
       },
       "rounded": {
         "$value": "{radius.primary}"
@@ -634,10 +507,10 @@
     },
     "input": {
       "backgroundColor": {
-        "$value": "{color.linen}"
+        "$value": "{color.lava-rock}"
       },
       "textColor": {
-        "$value": "{color.lacquer}"
+        "$value": "{color.bone}"
       },
       "typography": {
         "$value": "{typography.body}"
@@ -656,15 +529,10 @@
     },
     "badge": {
       "backgroundColor": {
-        "$value": "transparent",
-        "$extensions": {
-          "com.stardust": {
-            "raw": true
-          }
-        }
+        "$value": "{color.basalt}"
       },
       "textColor": {
-        "$value": "{color.lacquer}"
+        "$value": "{color.sunrise}"
       },
       "typography": {
         "$value": "{typography.label}"
@@ -673,7 +541,7 @@
         "$value": "{radius.primary}"
       },
       "padding": {
-        "$value": "8px 14px",
+        "$value": "6px 12px",
         "$extensions": {
           "com.stardust": {
             "raw": true
@@ -683,7 +551,7 @@
     },
     "link": {
       "textColor": {
-        "$value": "{color.lacquer}"
+        "$value": "{color.sunrise}"
       },
       "typography": {
         "$value": "{typography.body}"
@@ -699,7 +567,7 @@
         }
       },
       "textColor": {
-        "$value": "{color.linen}"
+        "$value": "{color.bone}"
       },
       "rounded": {
         "$value": "{radius.primary}"

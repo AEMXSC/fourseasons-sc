@@ -1,29 +1,25 @@
 {
   "_provenance": {
-    "writtenBy": "stardust:direct",
-    "writtenAt": "2026-12-23T03:54:54.565Z",
+    "writtenBy": "stardust:direct --re-direct --rebrand",
+    "writtenAt": "2026-12-23T04:47:41.808Z",
     "readArtifacts": [
+      "stardust/research/market-scan.md",
+      "stardust/research/market/capture.json",
       "stardust/current/_brand-extraction.json",
-      "stardust/current/design/",
-      "stardust/uplift-improvements.md",
       "stardust/prototypes/index-improvements.md"
     ],
+    "supersedes": "2026-12-23T03:54:54.565Z",
     "stardustVersion": "1.1.5"
   },
   "id": "B",
   "name": "Journeys",
-  "role": "UX thesis: browse by passion across properties",
-  "amplifies": "the experience catalogue (durations, prices) kept three levels deep today",
-  "personalityMove": "place-led, sensory",
+  "look": "white Paper, four passion colours as wayfinding, Bricolage Extra Bold cover lines, magazine grid",
+  "marketGap": "2 (no passion-led homepage) and 3 (no colour wayfinding)",
+  "amplifies": "the experience catalogue with durations and prices",
   "motion": {
     "register": null,
-    "registerRationale": "Static on purpose: the passion index is a catalogue; photography carries the feeling, so hover inversion and native scroll-snap are enough."
+    "registerRationale": "Static on purpose: colour blocks and photography carry the energy."
   },
-  "differsFrom": [
-    "A: IA priority",
-    "A: section presence",
-    "C: property section sequence (experiences-first vs chapter sequence)"
-  ],
   "improvementsFloor": "stardust/prototypes/index-improvements.md (all 5 items)",
   "iaPriorities": [
     {

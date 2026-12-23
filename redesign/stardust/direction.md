@@ -1,30 +1,134 @@
 <!-- stardust:provenance
-  writtenBy: stardust:direct
-  writtenAt: 2026-12-22T00:00:00Z
+  writtenBy: stardust:direct --re-direct --rebrand
+  writtenAt: 2026-12-23T04:48:17.450Z
   readArtifacts:
-    - stardust/state.json
+    - stardust/research/market-scan.md
+    - stardust/research/market/capture.json
     - stardust/current/_brand-extraction.json
-    - stardust/current/design/DESIGN.md
-    - stardust/current/design/PRODUCT.md
-    - stardust/current/pages/*.json
-    - stardust/uplift-improvements.md
+    - stardust/direction.json
   synthesizedInputs: []
   stardustVersion: 1.1.5
 -->
 ---
-title: "Three concepts on one content model: Concierge, Journeys, Arrival"
-resolvedAt: 2026-12-22T00:00:00Z
+title: "Three concepts, three looks: Concierge, Journeys, Arrival"
+resolvedAt: 2026-12-23T04:48:17.450Z
 toolkitVersion: "v1.0 (stardust v2)"
 schemaVersion: 1
 ---
 
-# Active direction (2026-12-22)
+# Active direction (2026-12-22, re-direct: rebrand)
 
 ## Phrase
 
-> Three concepts on one content model for the Four Seasons RFP demo (Jan 4–8, 2027). Brand pinned (Mode A: Four Seasons type, palette, photography, voice); concepts differ by UX thesis, a named deviation from uplift's A/B/C trait contract. A Concierge: the front door is a question ("Where would you like to wake up?"), answers come back as record cards, with a hand-off to Four Seasons Chat (a human). B Journeys: browse by passion (wellness, culinary, adventure, family) across properties; property pages are made from experience records. C Arrival: cinematic, place-first, arrival motion register, Lighthouse ~100. Pages for each: home, Maui property, experience detail (Oceanfront Sunrise Yoga), plus one app companion screen. Whole-card click targets, JSON-LD, llms.txt, semantic headings.
+> But for redesigning, why would all the designs look the same? … I'm sure they're not going to redesign their site to make it look the same.
+
+> Let's take a look at the market, other brands, luxury brands, Marriott, competition. So that way we come up with some good ideas for redesign.
+
+> Rerun stardust direct with the new looks.
 
 ## Restatement
+
+Four Seasons is redesigning with Accenture, so the concepts must look like a redesign, not a refresh. The market scan shows the category converging on one template: a dark photo, a centred wordmark, a booking bar and a gold accent. fourseasons.com is part of it.
+
+Each concept now takes its own visual system and a market gap no competitor holds:
+- **A, Concierge:** conversation.
+- **B, Journeys:** passion colours.
+- **C, Arrival:** a night-to-dawn film.
+
+Only the identity anchors stay: the name and tree mark, the photography, the people-first voice and the booking path. The structural floor stays as well: whole-card links, agent-readable content, and Lighthouse 95+ on mobile.
+
+## Movements
+
+- **register:** `brand` (unchanged).
+- **mode:** `brand-faithful (Mode A)` → `rebrand`, at the user's explicit direction. The palette and type pins are lifted, and the identity anchors are kept.
+- **expressive axis:** `restrained` → `committed`. B is the most expressive; A stays calm.
+- **distinctiveness:** `familiar` → `distinctive` at the visual level, not just the IA.
+- **tone:** quiet and assured, plus *people-first* (A), *sensory and specific* (B) and *unhurried* (C).
+- **density:** `balanced (default)`, 64 / 48 / 32px (multi-audience floor).
+- **ia-fidelity:** `reimagined` (unchanged).
+- **constraints:** Lighthouse 95+ on mobile, agent-readable, one content model, WCAG 2.2 AA. A and B use OFL fonts, self-hosted; C uses the licensed Four Seasons faces.
+
+## Gaps and questions
+
+Fonts were asked, but the question was interrupted before an answer. **Default applied:** OFL fonts, self-hosted, for A and B, chosen to protect the 95+ Lighthouse budget. Adobe Fonts equivalents are a drop-in swap if preferred. C keeps the licensed Four Seasons faces as a thread to today's brand.
+
+## Anchor references
+
+From `stardust/research/market-scan.md`: 10 homepages captured live, plus trade press. All are cited in `direction.json#extensions.divergence.references_used`.
+- **Ask Bonvoy** (AI-only, beta) and **Explora's "Talk to an Ambassador"** → A.
+- **Mandarin Oriental's and Belmond's activity navigation** → B.
+- **The 7-of-10 video heroes** → C must go beyond a single hero video.
+
+## Anti-references
+
+- **The category template:** Ritz-Carlton, St. Regis and EDITION share one Marriott layout (photo, wordmark, booking bar, bronze).
+- **Colours already owned by competitors:** gold and bronze, Belmond's terracotta, Aman's warm sand ground.
+- **The Generic-2026-SaaS silhouette.**
+- **Chatbot clichés (A).**
+- **Stat bars.**
+- **Fabricated content.**
+
+## Divergence inputs
+
+- **mode:** rebrand plus a multi-variant fork. Reference research ran at tier 2 (web search plus live capture).
+- **seed:** `5130ca11…`, rolled 1930s × marquetry × scorecard × monochrome-tint.
+  - The decade and register are inert; the anchors imply 2025-now and a register per concept.
+  - The monochrome-tint roll became A's cool tinted ground.
+  - Marquetry became C's Sunrise keyline.
+- **font deck:** off-deck, one per concept, each justified (the toolkit's listed substitutes plus the Four Seasons faces):
+  - **A:** Spectral and Hanken Grotesk.
+  - **B:** Bricolage Grotesque and Source Serif 4.
+  - **C:** Saol Display, Monotype Garamond and Neue Helvetica.
+- **palette:** designed per concept from Four Seasons places, with every text pair at AA:
+  - **A:** Sea mist, Foam, Deep water, Tide, Ocean.
+  - **B:** Paper, Night, Driftwood, and the passions Sea glass, Saffron, Dusk and Lagoon.
+  - **C:** Basalt, Lava rock, Bone, Ash, Sunrise.
+- **anti-toolbox audit:**
+  - 1 move used: the show-on-scroll-up header, kept because booking must stay reachable.
+  - 1 move guarded and not used: scrims are required on every photo headline.
+- **off-toolbox moves:** passion colour as wayfinding (B), the question as the whole first screen (A), and the Sunrise keyline (C).
+
+## Variants
+
+| | Concept | Look | Market gap taken | Builds on (captured) | Motion |
+|---|---|---|---|---|---|
+| **A** | Concierge | A cool Sea mist page, Spectral in sentence case at 64px, one Ocean action colour and soft 12px corners. Photography appears only inside answers | 1 (no luxury site opens on a question) and 5 (service as story) | Four Seasons Chat, people-first | none |
+| **B** | Journeys | White Paper, four passion colours as wayfinding, Bricolage Extra Bold cover lines at 88px and a magazine grid | 2 (no passion-led homepage) and 3 (no colour wayfinding) | The experience catalogue with durations and prices | none |
+| **C** | Arrival | A Basalt night page, Bone text, Sunrise keylines, Saol upright at 104px and a chaptered film | 3 (the category's colour story) and 4 (speed and readability) | The property film hero | `arrival` |
+
+**Differentiation:** each pair now differs in palette, type family, shape language and hero layout, as well as IA priority. The shared IA priorities and the improvements floor are unchanged from the prior direction.
+
+## Named deviation
+
+Unchanged: three UX theses on a reimagined IA, with no same-IA variant (see History).
+
+## Command sequence (proposed)
+
+1. `$stardust direct --re-direct --rebrand` (this run).
+2. `$stardust prototype index` for A, then B, then C (`--cinematic`), fed by records from `main--sc-studio-h6--aemxsc.aem.page`.
+3. Repeat for `maui`, the experience detail page and the app screen.
+4. `$impeccable critique`, then `polish`. Review gate with the user.
+5. Deliver on Edge Delivery branches `concierge--`, `journeys--` and `arrival--sc-studio-h6--aemxsc`.
+
+## User confirmation
+
+> "rerun stardust direct with the new looks", 2026-12-22.
+
+## Pages in scope
+
+`index`, `maui`, `maui-experiences` (rendered as the Oceanfront Sunrise Yoga detail) and `mobileapp`. No pages were prototyped yet, so none are marked stale.
+
+---
+
+# History
+
+## Prior direction (2026-12-22, brand-faithful Mode A) — superseded
+
+### Phrase
+
+> Three concepts on one content model for the Four Seasons RFP demo (Jan 4–8, 2027). Brand pinned (Mode A: Four Seasons type, palette, photography, voice); concepts differ by UX thesis, a named deviation from uplift's A/B/C trait contract. A Concierge: the front door is a question ("Where would you like to wake up?"), answers come back as record cards, with a hand-off to Four Seasons Chat (a human). B Journeys: browse by passion (wellness, culinary, adventure, family) across properties; property pages are made from experience records. C Arrival: cinematic, place-first, arrival motion register, Lighthouse ~100. Pages for each: home, Maui property, experience detail (Oceanfront Sunrise Yoga), plus one app companion screen. Whole-card click targets, JSON-LD, llms.txt, semantic headings.
+
+### Restatement
 
 The brand stays exactly as captured: monochrome interface, Neue Helvetica in wide-tracked capitals, Garamond for reading, Saol for the hero and eyebrows, and colour only from photography.
 
@@ -35,7 +139,7 @@ What moves is the information architecture. Each concept puts a different guest 
 
 All three read the same structured records and meet the same floor: whole-card links, no arrow carousels, clean semantics, JSON-LD, and a Lighthouse score of at least 95 on mobile. That floor is the RFP argument: the CMS stores content, and the design is free.
 
-## Movements
+### Movements
 
 - **register:** `brand` (inherited from `current/design/PRODUCT.md`).
 - **expressive axis:** `restrained`, unchanged (Mode A).
@@ -51,18 +155,18 @@ All three read the same structured records and meet the same floor: whole-card l
   - WCAG 2.2 AA.
   - Licensed fonts are approved for the demo.
 
-## Gaps and questions
+### Gaps and questions
 
 None asked. The phrase pinned the concepts, pages and constraints, and the plan was approved earlier. Density took its documented default.
 
-## Anchor references
+### Anchor references
 
 - **Four Seasons Chat**, "people, not chatbots" (captured, `pages/mobileapp.json`) → A.
 - **Marriott natural-language search** and the Adobe Summit 2026 Marriott demo (from earlier plan research, not re-verified) → era and conversational expectation.
 - **The captured Maui experiences catalogue** plus the Global Wellness Journey campaign record → B.
 - **Captured property film heroes** (`voice.heroMedium`: Maui, Oahu) → C.
 
-## Anti-references
+### Anti-references
 
 - Discount-led travel UI: urgency badges, colourful buttons, star ratings.
 - Rounded "app" styling.
@@ -71,7 +175,7 @@ None asked. The phrase pinned the concepts, pages and constraints, and the plan 
 - Stat-callout trust bars.
 - Hero text on photos without a scrim.
 
-## Divergence inputs
+### Divergence inputs
 
 - **mode:** A (brand-faithful) with a multi-variant fork. Signal: `signal-strong`.
 - **seed:** `Four Seasons Hotels and Resorts|2026-12-22`, MD5 `5130ca11…`, rolled `1930s × Wood-veneer marquetry × Sports scorecard × monochrome-tint`. How each dimension resolved:
@@ -91,7 +195,7 @@ None asked. The phrase pinned the concepts, pages and constraints, and the plan 
 - **brand-faithful inversions:** pure white ground, pure black text, hex retention, 0px corners, all-caps headings.
 - **off-toolbox move:** `keyline-frame` (C).
 
-## Named deviation
+### Named deviation
 
 **What it changes:** the variant role contract (`direct/reference/multi-variant.md`).
 - **Standard:** A is a same-IA "faithful + improvements" variant; B and C each amplify one captured trait.
@@ -103,7 +207,7 @@ None asked. The phrase pinned the concepts, pages and constraints, and the plan 
 - **Approved:** by the user, in the plan.
 - **Also recorded in:** `direction.json#extensions.divergence.named_deviations`.
 
-## Variants
+### Variants
 
 | | Concept | Amplifies (captured) | In service of | Leads with (IA priority) | Motion |
 |---|---|---|---|---|---|
@@ -121,7 +225,7 @@ None asked. The phrase pinned the concepts, pages and constraints, and the plan 
 - **Audience routing:** a one-tap Chat hand-off from every discovery path.
 - **Search-led IA:** destination access within two viewports of home, and the property sub-nav.
 
-## Improvements floor
+### Improvements floor
 
 `stardust/prototypes/index-improvements.md`, all 5 items, for every concept:
 1. Whole-card links.
@@ -130,7 +234,7 @@ None asked. The phrase pinned the concepts, pages and constraints, and the plan 
 4. Records with JSON-LD and llms.txt.
 5. A performance budget: Lighthouse at least 95 on mobile.
 
-## Command sequence (proposed)
+### Command sequence (proposed)
 
 1. `$stardust direct` (this run).
 2. `$stardust prototype index` for A first; it sets the canon. Then B, then C (`--cinematic`).
@@ -138,11 +242,11 @@ None asked. The phrase pinned the concepts, pages and constraints, and the plan 
 4. `$impeccable critique`, then `$impeccable polish` per concept. Review gate with the user.
 5. Deliver on Edge Delivery: code branches `concierge--`, `journeys--` and `arrival--sc-studio-h6--aemxsc`.
 
-## User confirmation
+### User confirmation
 
 > Plan approved ("approved"), earlier session; "run stardust direct", 2026-12-22.
 
-## Pages in scope
+### Pages in scope
 
 - `index` (home)
 - `maui` (property)

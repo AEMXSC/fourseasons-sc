@@ -1,29 +1,25 @@
 {
   "_provenance": {
-    "writtenBy": "stardust:direct",
-    "writtenAt": "2026-12-23T03:54:54.565Z",
+    "writtenBy": "stardust:direct --re-direct --rebrand",
+    "writtenAt": "2026-12-23T04:47:41.808Z",
     "readArtifacts": [
+      "stardust/research/market-scan.md",
+      "stardust/research/market/capture.json",
       "stardust/current/_brand-extraction.json",
-      "stardust/current/design/",
-      "stardust/uplift-improvements.md",
       "stardust/prototypes/index-improvements.md"
     ],
+    "supersedes": "2026-12-23T03:54:54.565Z",
     "stardustVersion": "1.1.5"
   },
   "id": "C",
   "name": "Arrival",
-  "role": "UX thesis: cinematic, place-first",
-  "amplifies": "the property background-video hero and full-bleed place photography (voice.heroMedium)",
-  "personalityMove": "place-led, slow-paced",
+  "look": "Basalt night ground, Bone text, Sunrise keylines, Saol upright at 104px, chaptered film",
+  "marketGap": "3 (category colour story) and 4 (speed and readability)",
+  "amplifies": "the property film hero (voice.heroMedium)",
   "motion": {
     "register": "arrival",
-    "registerRationale": "PRODUCT.md traits place-led + institutional → arrival (selection heuristic row 1); user-phrase: \"cinematic, place-first, arrival motion register\"."
+    "registerRationale": "PRODUCT.md traits place-led + institutional → arrival; user phrase \"cinematic, place-first\"."
   },
-  "differsFrom": [
-    "A: hero layout strategy",
-    "B: section sequence",
-    "A/B: section presence (rising plate, keyline chapters)"
-  ],
   "improvementsFloor": "stardust/prototypes/index-improvements.md (all 5 items)",
   "iaPriorities": [
     {

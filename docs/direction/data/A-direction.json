@@ -1,29 +1,25 @@
 {
   "_provenance": {
-    "writtenBy": "stardust:direct",
-    "writtenAt": "2026-12-23T03:54:54.565Z",
+    "writtenBy": "stardust:direct --re-direct --rebrand",
+    "writtenAt": "2026-12-23T04:47:41.808Z",
     "readArtifacts": [
+      "stardust/research/market-scan.md",
+      "stardust/research/market/capture.json",
       "stardust/current/_brand-extraction.json",
-      "stardust/current/design/",
-      "stardust/uplift-improvements.md",
       "stardust/prototypes/index-improvements.md"
     ],
+    "supersedes": "2026-12-23T03:54:54.565Z",
     "stardustVersion": "1.1.5"
   },
   "id": "A",
   "name": "Concierge",
-  "role": "UX thesis: intent-first conversational entry",
-  "amplifies": "Four Seasons Chat people-first service, buried in a footer link today",
-  "personalityMove": "people-first",
+  "look": "cool Sea mist ground, Spectral sentence-case, one Ocean action colour, soft 12px corners",
+  "marketGap": "1 (no luxury site opens on a question) and 5 (service as story)",
+  "amplifies": "Four Seasons Chat people-first service",
   "motion": {
     "register": null,
-    "registerRationale": "Static on purpose: the concierge is a search/configurator surface, and motion-registers.md refuses decorative motion on search surfaces. People-first calm beats spectacle."
+    "registerRationale": "Static on purpose: a conversation surface; motion-registers.md refuses decorative motion on search surfaces."
   },
-  "differsFrom": [
-    "B: IA priority (intent query vs passion index)",
-    "B: section presence (concierge prompt vs passion panels)",
-    "C: hero layout strategy (still + prompt vs full-bleed film)"
-  ],
   "improvementsFloor": "stardust/prototypes/index-improvements.md (all 5 items)",
   "iaPriorities": [
     {

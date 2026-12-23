@@ -8,6 +8,19 @@
 @font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/b25db2e7-6a38-4599-9f7a-9672078d6278.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-Light.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
 @font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-LightItalic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url(../assets/fonts/oss/BricolageGrotesque-600.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url(../assets/fonts/oss/BricolageGrotesque-600.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url(../assets/fonts/oss/BricolageGrotesque-600.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(../assets/fonts/oss/SourceSerif4-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(../assets/fonts/oss/SourceSerif4-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-300i.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-300.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+
 :root{--ink:#000;--linen:#fff;--pewter:#4d4d4d;--stone:#d8d8d8;--shale:#6b6b6b;--alt:#f5f5f5;
 --sans:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Monotype Garamond",Garamond,"Times New Roman",serif;--saol:"Saol Display",Georgia,serif}
 *{box-sizing:border-box}body{margin:0;font:18px/1.55 var(--serif);letter-spacing:.3px;color:var(--ink);background:var(--linen)}
@@ -18,10 +31,11 @@ h1,h2,h3,h4{font-family:var(--sans);text-transform:uppercase;font-weight:200;lin
 h1{font-size:clamp(26px,6vw,40px);letter-spacing:clamp(3px,1vw,6px);margin:.25em 0;overflow-wrap:anywhere}h2{font-size:24px;letter-spacing:4px;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--stone)}
 h3{font-size:15px;font-weight:700;letter-spacing:3px;margin:1.8em 0 .5em}h4{font-size:12px;font-weight:700;letter-spacing:3px}
 a{color:var(--ink)}p,li{max-width:75ch}li{margin:.25em 0}
-code{font:14px ui-monospace,Consolas,monospace;background:var(--alt);padding:1px 5px}pre{background:var(--alt);padding:16px;overflow:auto}pre code{padding:0}
+code{font:14px ui-monospace,Consolas,monospace;background:var(--alt);padding:1px 5px;overflow-wrap:anywhere}pre{background:var(--alt);padding:16px;overflow:auto}pre code{padding:0}
 blockquote{margin:1em 0;padding:4px 20px;border-left:2px solid var(--ink);color:var(--pewter);font-style:italic}
 table{border-collapse:collapse;width:100%;margin:1em 0;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--stone)}
 th{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px}
+@media (width < 700px){table{display:block;overflow-x:auto}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:24px 0}
 .card{position:relative;border:1px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:8px}
 .card h3{margin:0;font-size:20px;font-weight:200;letter-spacing:4px}.card p{margin:0;font-size:16px}
@@ -32,6 +46,9 @@ th{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px}
 .links a:hover{background:var(--ink);color:#fff}
 .sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;margin:16px 0}.sw div{font-size:14px}.sw i{display:block;height:72px;border:1px solid var(--stone);margin-bottom:6px}
 .spec{padding:14px 0;border-bottom:1px solid var(--stone)}.spec code{background:none;padding:0;color:var(--shale);font-size:12px}
+.notice{border:1px solid #000;background:#f5f5f5;padding:14px 18px;margin:0 0 24px;font-size:16px}.notice b{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;margin-right:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin:24px 0}.gallery figure{margin:0;position:relative}.gallery img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--stone);display:block}.gallery figcaption{font-size:14px;padding-top:8px}.gallery figcaption b{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;display:block}.gallery a::after{content:'';position:absolute;inset:0}.gallery i{display:inline-block;width:14px;height:14px;border:1px solid var(--stone);vertical-align:-2px;margin-right:3px}
+.cc{padding:0;gap:0}.cc .pv{min-height:250px}.cc-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}.pv{margin:0 0 8px;overflow:hidden}
 .note{font-size:15px !important;color:var(--pewter)}.card:hover .note{color:#fff}
 footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--stone);font-size:14px;color:var(--pewter)}
 /*fs-nav:start*/
@@ -55,95 +72,75 @@ section[id]{scroll-margin-top:120px}
 @media (width < 700px){.fs-nav{position:static}.fs-bar{padding:12px 16px;gap:8px}.fs-step{padding:6px 8px;letter-spacing:1.5px}.fs-sub{padding:10px 16px}.fs-pager{grid-template-columns:1fr}.fs-pager .fs-next{text-align:left}}
 @media print{.fs-nav{position:static}.fs-pager{display:none}}
 /*fs-nav:end*/</style></head><body>
-<!--fs-nav:start--><header class="fs-nav"><div class="fs-bar"><a class="fs-home" href="../index.html">Four Seasons <span>· RFP redesign</span></a><nav aria-label="Project steps"><ol><li><a class="fs-step" href="../index.html"><i>01</i>Current state</a></li><li><a class="fs-step" href="baseline.html"><i>02</i>Baseline</a></li><li><a class="fs-step" href="index.html"><i>03</i>Direction</a></li><li><a class="fs-step is-active" href="concept-a.html" aria-current="true"><i>04</i>Concepts</a></li><li><span class="fs-step is-upcoming" aria-disabled="true"><i>05</i>Prototypes<em>next</em></span></li></ol></nav></div><nav class="fs-sub" aria-label="Concepts"><a href="concept-a.html">A · Concierge</a><a href="concept-b.html">B · Journeys</a><a href="concept-c.html" aria-current="page">C · Arrival</a></nav></header><!--fs-nav:end-->
+<!--fs-nav:start--><header class="fs-nav"><div class="fs-bar"><a class="fs-home" href="../index.html">Four Seasons <span>· RFP redesign</span></a><nav aria-label="Project steps"><ol><li><a class="fs-step" href="../index.html"><i>01</i>Current state</a></li><li><a class="fs-step" href="baseline.html"><i>02</i>Baseline</a></li><li><a class="fs-step" href="market.html"><i>03</i>Market</a></li><li><a class="fs-step" href="index.html"><i>04</i>Direction</a></li><li><a class="fs-step is-active" href="concept-a.html" aria-current="true"><i>05</i>Concepts</a></li><li><span class="fs-step is-upcoming" aria-disabled="true"><i>06</i>Prototypes<em>next</em></span></li></ol></nav></div><nav class="fs-sub" aria-label="Concepts"><a href="concept-a.html">A · Concierge</a><a href="concept-b.html">B · Journeys</a><a href="concept-c.html" aria-current="page">C · Arrival</a></nav></header><!--fs-nav:end-->
 <main><header class="mast"><p class="eyebrow">Design spec</p><h1>Concept C — Arrival</h1></header>
-<div class="links"><a href="data/C-tokens.json">tokens.json</a><a href="data/C-direction.json">direction.json</a><a href="product.html">PRODUCT.md</a></div>
-<h2>Palette</h2><div class="sw"><div><i style="background:#ffffff"></i><b>Linen</b><br><code>#ffffff</code></div><div><i style="background:#000000"></i><b>Lacquer</b><br><code>#000000</code></div><div><i style="background:#4d4d4d"></i><b>Pewter</b><br><code>#4d4d4d</code></div><div><i style="background:#2d2d2d"></i><b>Evening</b><br><code>#2d2d2d</code></div><div><i style="background:#d8d8d8"></i><b>Stone</b><br><code>#d8d8d8</code></div><div><i style="background:#6b6b6b"></i><b>Shale</b><br><code>#6b6b6b</code></div></div><h2>Type</h2><div class="spec"><code>hero · Saol Display 300 / 60px · tracking 2px</code><div style="font-family:'Saol Display', Georgia, serif;font-size:60px;font-weight:300;letter-spacing:2px;line-height:1.1;text-transform:uppercase;">Where would you like to wake up?</div></div><div class="spec"><code>display · Neue Helvetica 200 / 44px · tracking 6px</code><div style="font-family:'Neue Helvetica', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:44px;font-weight:200;letter-spacing:6px;line-height:1.15;text-transform:uppercase;">Maui at Wailea</div></div><div class="spec"><code>headline · Neue Helvetica 200 / 32px · tracking 5px</code><div style="font-family:'Neue Helvetica', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:32px;font-weight:200;letter-spacing:5px;line-height:1.2;text-transform:uppercase;">Oceanfront Sunrise Yoga</div></div><div class="spec"><code>title · Neue Helvetica 200 / 24px · tracking 4px</code><div style="font-family:'Neue Helvetica', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:24px;font-weight:200;letter-spacing:4px;line-height:1.25;text-transform:uppercase;">Wellness</div></div><div class="spec"><code>subtitle · Neue Helvetica 700 / 16px · tracking 4px</code><div style="font-family:'Neue Helvetica', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:16px;font-weight:700;letter-spacing:4px;line-height:1.3;text-transform:uppercase;">Spa &amp; Wellness</div></div><div class="spec"><code>label · Neue Helvetica 700 / 12px · tracking 3px</code><div style="font-family:'Neue Helvetica', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:12px;font-weight:700;letter-spacing:3px;line-height:1.3;text-transform:uppercase;">Check Rates</div></div><div class="spec"><code>eyebrow · Saol Display 300 / 20px · tracking 0px</code><div style="font-family:'Saol Display', Georgia, serif;font-size:20px;font-weight:300;letter-spacing:0px;line-height:1.3;font-style:italic;">Four Seasons Resort</div></div><div class="spec"><code>body · Monotype Garamond 400 / 18px · tracking 0.5px</code><div style="font-family:'Monotype Garamond', Garamond, 'Times New Roman', serif;font-size:18px;font-weight:400;letter-spacing:0.5px;line-height:1.55;">An oceanfront idyll and a mountain wellness retreat.</div></div><div class="spec"><code>caption · Monotype Garamond 400 / 15px · tracking 0.3px</code><div style="font-family:'Monotype Garamond', Garamond, 'Times New Roman', serif;font-size:15px;font-weight:400;letter-spacing:0.3px;line-height:1.5;">Duration, time of day and price come from the record.</div></div><h1>Concept C — Arrival</h1>
+<div class="pv" style="background:#121110;color:#EDE7DD;padding:clamp(24px,5vw,56px)"><div style="font-family:'Saol Display', Georgia, serif;font-weight:300;letter-spacing:-2px;line-height:0.95;font-size:clamp(36px,6vw,104px);margin:0 0 12px">Maui, before dawn</div><p style="font-family:'Monotype Garamond', Garamond, serif;font-weight:400;letter-spacing:0.3px;line-height:1.65;font-size:18px;max-width:52ch;margin:0 0 18px">An oceanfront idyll and a mountain wellness retreat.</p><span style="display:inline-block;background:#F4A98A;color:#121110;border-radius:0px;padding:16px 30px;font-family:'Neue Helvetica', 'Helvetica Neue', Arial, sans-serif;font-weight:700;letter-spacing:3px;line-height:1.3;text-transform:uppercase;font-size:12px">Check rates</span><div style="margin-top:18px;border:1px solid #F4A98A;padding:22px 26px;display:inline-block"><span style="font-family:'Neue Helvetica', 'Helvetica Neue', Arial, sans-serif;font-weight:700;letter-spacing:3px;line-height:1.3;text-transform:uppercase;color:#F4A98A;font-size:11px">Chapter one</span><div style="font-family:'Saol Display', Georgia, serif;font-weight:300;letter-spacing:-1px;line-height:1;font-size:34px;color:#EDE7DD">The shore</div></div></div><div class="links"><a href="data/C-tokens.json">tokens.json</a><a href="data/C-direction.json">direction.json</a><a href="product.html">PRODUCT.md</a></div><h2>Palette</h2><div class="sw"><div><i style="background:#121110"></i><b>Basalt</b><br><code>#121110</code></div><div><i style="background:#1E1C1A"></i><b>Lava rock</b><br><code>#1E1C1A</code></div><div><i style="background:#EDE7DD"></i><b>Bone</b><br><code>#EDE7DD</code></div><div><i style="background:#9A9187"></i><b>Ash</b><br><code>#9A9187</code></div><div><i style="background:#F4A98A"></i><b>Sunrise</b><br><code>#F4A98A</code></div></div><h2>Type</h2><div class="specs" style="background:#121110;padding:8px 20px"><div class="spec"><code>hero · Saol Display 300 / 104px · tracking -2px</code><div style="font-family:'Saol Display', Georgia, serif;font-weight:300;letter-spacing:-2px;line-height:0.95;font-size:min(104px,11vw);color:#EDE7DD">Maui, before dawn</div></div><div class="spec"><code>display · Saol Display 300 / 64px · tracking -1px</code><div style="font-family:'Saol Display', Georgia, serif;font-weight:300;letter-spacing:-1px;line-height:1;font-size:min(64px,11vw);color:#EDE7DD">The shore</div></div><div class="spec"><code>headline · Saol Display 300 / 40px · tracking -0.4px</code><div style="font-family:'Saol Display', Georgia, serif;font-weight:300;letter-spacing:-0.4px;line-height:1.1;font-size:min(40px,11vw);color:#EDE7DD">Oceanfront Sunrise Yoga</div></div><div class="spec"><code>title · Neue Helvetica 200 / 28px · tracking 1px</code><div style="font-family:'Neue Helvetica', 'Helvetica Neue', Arial, sans-serif;font-weight:200;letter-spacing:1px;line-height:1.2;font-size:min(28px,11vw);color:#EDE7DD">Maui at Wailea</div></div><div class="spec"><code>label · Neue Helvetica 700 / 11px · tracking 3px</code><div style="font-family:'Neue Helvetica', 'Helvetica Neue', Arial, sans-serif;font-weight:700;letter-spacing:3px;line-height:1.3;text-transform:uppercase;font-size:min(11px,11vw);color:#EDE7DD">Check rates</div></div><div class="spec"><code>body · Monotype Garamond 400 / 19px · tracking 0.3px</code><div style="font-family:'Monotype Garamond', Garamond, serif;font-weight:400;letter-spacing:0.3px;line-height:1.65;font-size:min(19px,11vw);color:#EDE7DD">An oceanfront idyll and a mountain wellness retreat.</div></div><div class="spec"><code>caption · Neue Helvetica 400 / 16px · tracking 0.3px</code><div style="font-family:'Neue Helvetica', 'Helvetica Neue', Arial, sans-serif;font-weight:400;letter-spacing:0.3px;line-height:1.5;font-size:min(16px,11vw);color:#EDE7DD">90 minutes · first light</div></div></div><h1>Concept C — Arrival</h1>
 <h2>Overview</h2>
-<p><strong>North star: arrive before you book.</strong> Cinematic and place-first. Maui opens on its own film, and the page moves like an arrival: the hero drifts up, a plate of content rises over it, and each chapter (the shore, the table, the spa, the room) enters in sequence. All of this happens while Lighthouse stays at 95+.</p>
-<p><strong>Captured trait amplified:</strong> the property background video and full-bleed place photography (captured on the Maui and Oahu heroes). Today it plays once and the page drops into carousels. This concept serves the <em>place-led</em> trait in PRODUCT.md.</p>
-<p>Seed influence: the rolled craft <em>wood-veneer marquetry</em> reads as the captured thin Linen keyline that frames editorial panels. It becomes an inlaid hairline frame (<code>keyline-frame</code>) that holds chapter titles over media.</p>
-<p>Key characteristics:</p>
+<p><strong>North star: arrive before you book.</strong> Maui opens in the dark, before dawn. The page is a film told in chapters (Arrive, Shore, Table, Spa, Rest, Stay):</p>
 <ul>
-<li>Immersive chapters on Lacquer ground.</li>
-<li>The arrival motion register.</li>
-<li>The keyline frame.</li>
-<li>A reduced-motion version that is just as complete.</li>
+<li>Basalt black.</li>
+<li>Huge upright Saol headlines in Bone.</li>
+<li>Haleakalā first light (Sunrise) as the only colour.</li>
+</ul>
+<p><strong>Market gap (market scan, 3 and 4):</strong> 7 of 10 competitors play a hero video, so a video alone sets nobody apart. The difference is a whole-page story that still scores 95+ on mobile, against fourseasons.com&#39;s 36 on Maui today.</p>
+<p><strong>Captured trait amplified:</strong> the property film hero and full-bleed place photography (<code>voice.heroMedium</code>: Maui, Oahu).</p>
+<p><strong>Category break:</strong></p>
+<ul>
+<li>A dark ground with no gold.</li>
+<li>The scale-displacement move: headlines at 104px against 11px captions.</li>
+<li>Sunrise keylines instead of a centred wordmark.</li>
+<li>Today&#39;s licensed faces (Saol, Garamond, Neue Helvetica) used at a scale and on a ground the current site never uses. Same type, new brand.</li>
 </ul>
 <p>Voice: unhurried and descriptive.</p>
 <h2>Colors</h2>
-<p>Colour comes from photography and video, never from the interface. The palette is the captured one, renamed in the brand&#39;s own terms.</p>
-<h3>Neutral</h3>
 <ul>
-<li><strong>Linen</strong> <code>#ffffff</code>: page ground, and text on photography and dark bands.</li>
-<li><strong>Lacquer</strong> <code>#000000</code>: headings, body copy, the solid button and the focus ring on light grounds.</li>
-<li><strong>Pewter</strong> <code>#4d4d4d</code>: secondary text such as card meta, durations and prices (8.4:1 on Linen).</li>
-<li><strong>Evening</strong> <code>#2d2d2d</code>: dark bands and overlays on media.</li>
-<li><strong>Shale</strong> <code>#6b6b6b</code>: small meta text and form-control borders (5.3:1 on Linen; it passes the 3:1 non-text rule).</li>
-<li><strong>Stone</strong> <code>#d8d8d8</code>: decorative dividers only, never a control boundary.</li>
+<li><strong>Basalt</strong> <code>#121110</code>: page ground.</li>
+<li><strong>Lava rock</strong> <code>#1E1C1A</code>: raised plates and the booking panel.</li>
+<li><strong>Bone</strong> <code>#EDE7DD</code>: text (15.3:1).</li>
+<li><strong>Ash</strong> <code>#9A9187</code>: captions (6.1:1).</li>
+<li><strong>Sunrise</strong> <code>#F4A98A</code>: keylines and actions (9.8:1, Basalt text on it 9.8:1).</li>
 </ul>
 <h3>Named Rules</h3>
 <ul>
-<li><strong>No brand hue.</strong> No variant introduces a colour outside these six. Badges, states and selection use weight, rule lines or inversion, never colour.</li>
-<li><strong>Pure black and white are deliberate.</strong> <code>#000</code> and <code>#fff</code> are the brand&#39;s own values (a brand-faithful inversion of the &quot;no pure black/white&quot; rule).</li>
-<li><strong>No unstyled links.</strong> Every link is Lacquer on light grounds or Linen on dark ones. The browser-blue leak (80 instances in the census) ends here.</li>
-<li><strong>Every headline on a photo gets a scrim.</strong> Use a black-to-transparent gradient (the captured treatment) strong enough to bring text to 4.5:1.</li>
+<li><strong>One light source.</strong> Sunrise appears only as a keyline, a link or the primary action, as if the sun were catching an edge. It never fills a block larger than a button.</li>
+<li><strong>Night outside, day inside.</strong> Immersive chapters stay on Basalt. The reading sections (detail pages, the booking panel) use Lava rock, never white.</li>
 </ul>
 <h2>Typography</h2>
-<h3>Hierarchy</h3>
 <ul>
-<li><strong>Hero</strong> (homepage-level display): Saol Display 300, 60px, uppercase, 2px tracking. At most one per page.</li>
-<li><strong>Display (h1)</strong>: Neue Helvetica 200, 44px, uppercase, 6px tracking.</li>
-<li><strong>Headline (h2)</strong>: Neue Helvetica 200, 32px, uppercase, 5px tracking.</li>
-<li><strong>Title (h2 in bands, h3 in panels)</strong>: Neue Helvetica 200, 24px, uppercase, 4px tracking.</li>
-<li><strong>Subtitle (card titles)</strong>: Neue Helvetica 700, 16px, uppercase, 4px tracking.</li>
-<li><strong>Label (buttons, nav, chips)</strong>: Neue Helvetica 700, 12px, uppercase, 3px tracking.</li>
-<li><strong>Eyebrow</strong>: Saol Display Light Italic, 20px, mixed case. Used sparingly above section titles.</li>
-<li><strong>Body</strong>: Monotype Garamond 18px / 1.55, 0.5px tracking. <strong>Caption</strong>: Garamond 15px.</li>
-</ul>
-<p>The ad hoc captured scale (44 / 36 / 28 / 18 / 16) is regularised to a ratio of about 1.36 (60 / 44 / 32 / 24 / 18). The families, weights and tracking are unchanged.</p>
-<h3>Named Rules</h3>
-<ul>
-<li>Uppercase belongs to the sans; the serif is never set in capitals except the Saol hero. (This keeps the brand&#39;s all-caps signature, a brand-faithful inversion of the &quot;sentence case&quot; reflex.)</li>
-<li>Reading copy is Garamond, at 65–75ch.</li>
+<li><strong>Saol Display</strong> 300, upright, sentence case: 104px for the hero, 64px for chapter titles. One italic word per chapter is allowed.</li>
+<li><strong>Monotype Garamond:</strong> reading text, 19px.</li>
+<li><strong>Neue Helvetica:</strong> 200 for titles; 700 uppercase at 11px with 3px tracking for labels, the only capitals.</li>
+<li><strong>Scale:</strong> 104 / 64 / 40 / 28. The jump from 104px headlines to 11px labels is deliberate (scale-displacement, non-template move bank).</li>
 </ul>
 <h2>Layout</h2>
 <ul>
-<li><strong>Home:</strong> a full-bleed place film, with a poster image as the LCP element. A rising plate carries the intro, followed by destination chapters, each one full-bleed image plus text in a keyline frame.</li>
-<li><strong>Property:</strong> a chapter sequence (Arrive, Shore, Table, Spa, Rest, Stay). Immersive chapters run on Lacquer (<code>color.ground</code>), and the reading sections return to Linen.</li>
-<li><strong>Experience:</strong> one cinematic header, then a calm Linen detail page.</li>
-<li><strong>Grid:</strong> a 12-column container capped at 1280px, with balanced section padding (64 / 48 / 32px). Media is full-bleed.</li>
+<li><strong>Home:</strong> the place film (the poster is the LCP image), then a rising plate with the intro, then destination chapters. Each chapter is a full-bleed image with a keyline-framed title.</li>
+<li><strong>Property:</strong> a chapter sequence, then the Stay chapter with rooms and booking.</li>
+<li><strong>Experience detail:</strong> one cinematic header, then a calm Lava rock detail page.</li>
+<li><strong>Grid:</strong> a 1280px container. Media is full-bleed, and copy sits in a 6-column plate.</li>
 </ul>
 <h2>Elevation &amp; Depth</h2>
-<p>Flat by default. One soft shadow (<code>--shadow-m</code>) is reserved for a surface that floats over media: a booking panel, a sheet or a dialog. Depth over photography comes from the scrim gradient, not from shadows.</p>
+<p>Depth comes from light, not shadow. A scrim deepens as you scroll, and plates rise over the media. No drop shadows.</p>
 <h2>Shapes</h2>
-<p>Square corners on photography, cards, buttons and chips (<code>--radius: 0</code>). A 4px radius (<code>--radius-control</code>) appears only on form controls: date, guest and text inputs. Rule lines are 1px Stone dividers on light grounds and 1px Linen keylines on dark.</p>
+<p>Square everywhere. The 1px Sunrise keyline frame (<code>keyline-frame</code>) is the only ornament. It comes from the captured thin keyline on editorial panels, crossed with the seed&#39;s marquetry inlay.</p>
 <h2>Components</h2>
 <ul>
-<li><strong>Site header</strong>: tree mark, uppercase label nav and CHECK RATES. The header shows again when the guest scrolls up; it is not a fixed sticky bar.</li>
-<li><strong>Booking access</strong>: dates, guests and promo code in one panel, reachable from every page (IA priority: commercial conversion).</li>
-<li><strong>Record card</strong>: image (fixed aspect ratio), uppercase subtitle, Garamond meta (duration, location) and a price line only when the record has one. <strong>The whole card is one link.</strong></li>
-<li><strong>Chat hand-off</strong>: &quot;Chat with the Maui team&quot; opens Four Seasons Chat for that property. It is labelled as people, never as a bot.</li>
-<li><strong>Buttons</strong>: solid Lacquer with Linen text, or a 1px Lacquer outline. The hover inverts (fill ↔ outline). On dark grounds the colours flip.</li>
-<li><strong>Footer</strong>: link columns (About, Reservations, News, More), language and currency.</li>
-<li><strong>Keyline frame</strong> (<code>keyline-frame</code>): a 1px Linen hairline box inset over media that holds a chapter&#39;s eyebrow and title. It is the only ornament.</li>
-<li><strong>Chapter</strong>: full-bleed media under a scrim, with a keyline-framed title; the copy plate rises over it.</li>
-<li><strong>Film hero</strong>: muted, looping, with a visible pause control. The poster is the LCP image, and the video loads after idle. It is replaced by the poster under <code>prefers-reduced-motion</code> or Save-Data.</li>
+<li><strong>Film hero:</strong> muted and looping, with a visible pause control. The poster is the LCP image, and the video loads after idle. It is replaced by the poster under <code>prefers-reduced-motion</code> or Save-Data.</li>
+<li><strong>Chapter:</strong> full-bleed media under a scrim, a keyline-framed Saol title, and a copy plate that rises over the media.</li>
+<li><strong>Booking panel:</strong> a Lava rock plate with Sunrise for the primary action, reachable from every chapter.</li>
 </ul>
 <h2>Motion</h2>
-<p>Register <strong>arrival</strong> (tokens: <code>--ease-out-cubic</code>, <code>--enter-duration: 700ms</code>, <code>--enter-stagger: 90ms</code>, <code>--parallax-translate: 35</code>). Moves: hero parallax up, a rising plate, a scrim that deepens on scroll, and staggered chapter entrances. There is no motion on the booking panel or the concierge/search surfaces.</p>
+<p>Register <strong>arrival</strong> (<code>--ease-out-cubic</code>, <code>--enter-duration: 700ms</code>, <code>--enter-stagger: 90ms</code>, <code>--parallax-translate: 35</code>). Moves: hero parallax, the rising plate, a scrim that deepens on scroll, and staggered chapter entrances. There is no motion on the booking panel. With reduced motion, the page is static and complete.</p>
 <h2>Do&#39;s and Don&#39;ts</h2>
 <ul>
-<li>Do let photography and video carry the colour.</li>
-<li>Do apply every item in <code>stardust/prototypes/index-improvements.md</code>: whole-card links, no arrow carousels, clean semantics, records with JSON-LD, and the performance budget.</li>
-<li>Do keep every motion effect optional: <code>prefers-reduced-motion</code> gives a complete static page.</li>
-<li>Do ship no motion library; use IntersectionObserver plus CSS transforms only, so the motion costs nothing in Lighthouse.</li>
-<li>Don&#39;t add a brand hue, rounded photography, urgency badges or star ratings (none are captured, so they would be fabricated).</li>
-<li>Don&#39;t page content with arrows. Grids and native scroll rows only.</li>
-<li>Don&#39;t put a headline on a photograph without a scrim.</li>
-<li>Don&#39;t invent prices, durations, staff names or reviews; they come from records or stay as placeholders.</li>
+<li>Do use IntersectionObserver plus CSS transforms only, with no motion library.</li>
+<li>Do keep Sunrise to edges and actions.</li>
+<li>Do apply every item in <code>stardust/prototypes/index-improvements.md</code>: whole-card links, no arrow carousels, clean semantics and alt text, records with JSON-LD and llms.txt, and the performance budget (Lighthouse 95+ on mobile).</li>
+<li>Do keep booking one tap away on every page (IA priority: commercial conversion), and keep the Four Seasons Chat hand-off reachable from every discovery path.</li>
+<li>Don&#39;t use the category template from the market scan (a dark photo, a centred wordmark, a booking bar and a gold accent) as the page&#39;s first impression.</li>
+<li>Don&#39;t invent prices, durations, staff names, ratings or reviews; they come from records or stay as marked placeholders.</li>
 </ul>
 
-<!--fs-pager:start--><nav class="fs-pager" aria-label="Previous and next"><a class="fs-prev" href="concept-b.html"><small>← Previous · 04 Concepts</small>B · Journeys</a><span></span></nav><!--fs-pager:end-->
+<!--fs-pager:start--><nav class="fs-pager" aria-label="Previous and next"><a class="fs-prev" href="concept-b.html"><small>← Previous · 05 Concepts</small>B · Journeys</a><span></span></nav><!--fs-pager:end-->
 <footer>Generated from <code>redesign/stardust/</code> on branch <code>redesign-stardust</code> of AEMXSC/fourseasons-sc · Stardust 1.1.5 · 2026-12-23. Demo material for the Four Seasons CMS RFP; not a live Four Seasons property.</footer>
 </main></body></html>

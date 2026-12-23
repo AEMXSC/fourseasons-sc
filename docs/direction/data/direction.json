@@ -1,13 +1,14 @@
 {
   "_provenance": {
-    "writtenBy": "stardust:direct",
-    "writtenAt": "2026-12-23T03:54:54.565Z",
+    "writtenBy": "stardust:direct --re-direct --rebrand",
+    "writtenAt": "2026-12-23T04:47:41.808Z",
     "readArtifacts": [
+      "stardust/research/market-scan.md",
+      "stardust/research/market/capture.json",
       "stardust/current/_brand-extraction.json",
-      "stardust/current/design/",
-      "stardust/uplift-improvements.md",
       "stardust/prototypes/index-improvements.md"
     ],
+    "supersedes": "2026-12-23T03:54:54.565Z",
     "stardustVersion": "1.1.5"
   },
   "variantMode": "role-differentiated (named deviation)",
@@ -42,134 +43,223 @@
   "extensions": {
     "divergence": {
       "toolkit_version": "v1.0 (stardust v2)",
-      "mode": "A (brand-faithful) + multi-variant, ia-fidelity reimagined",
-      "signal": "signal-strong (6 captured colours; Neue Helvetica / Monotype Garamond / Saol Display named)",
+      "mode": "rebrand (user-directed re-direct) + multi-variant, ia-fidelity reimagined",
+      "modeReason": "User, 2026-12-22: \"for redesigning, why would all the designs look the same … I'm sure they're not going to redesign their site to make it look the same.\" Rebrand trigger: explicit phrase (redo the look) overriding the signal-strong Mode A default.",
+      "identityAnchors": [
+        "name and tree mark",
+        "Four Seasons photography and video",
+        "people-first voice",
+        "booking path"
+      ],
+      "research": {
+        "tier": "websearch + live capture (refero MCP not available)",
+        "artifact": "stardust/research/market-scan.md",
+        "captures": "stardust/research/market/capture.json",
+        "notCaptured": "marriott, peninsula, six-senses, cheval-blanc, bulgari-hotels, aesop, hermes (bot protection)"
+      },
       "seed": {
         "input": "Four Seasons Hotels and Resorts|2026-12-22",
         "md5": "5130ca119449adbf82880006a9a56941",
-        "decade": "2025-now",
-        "craft": "Wood-veneer marquetry",
-        "register": "per variant (see candidates)",
-        "ground_family": "stark-white",
-        "picked_by": "mixed",
-        "overrides": [
-          {
-            "dimension": "decade",
-            "rolled": "1930s",
-            "resolved": "2025-now",
-            "picked_by": "reasoned: anchors (2026 conversational and experience-led hotel discovery) imply current era"
+        "rolled": {
+          "decade": "1930s",
+          "craft": "Wood-veneer marquetry",
+          "register": "Sports scorecard",
+          "ground_family": "monochrome-tint"
+        },
+        "resolved": {
+          "A": {
+            "decade": "2025-now",
+            "craft": "none",
+            "register": "conversation (service desk)",
+            "ground_family": "pale-gray (cool)",
+            "picked_by": "reasoned: market gap 1/5; Aman owns warm sand, so the ground goes cool"
           },
-          {
-            "dimension": "craft",
-            "rolled": "Wood-veneer marquetry",
-            "resolved": "Wood-veneer marquetry",
-            "picked_by": "deterministic",
-            "applied": "variant C only: read as the captured Linen keyline frame (inlaid hairline), keyline-frame component"
+          "B": {
+            "decade": "2025-now",
+            "craft": "magazine print",
+            "register": "travel magazine",
+            "ground_family": "stark-white",
+            "picked_by": "reasoned: market gap 2/3; white lets four passion colours carry the page"
           },
-          {
-            "dimension": "register",
-            "rolled": "Sports scorecard",
-            "resolved": "inert",
-            "picked_by": "reasoned: anchors imply per-variant registers; scorecard conflicts with PRODUCT.md brand register"
-          },
-          {
-            "dimension": "ground_family",
-            "rolled": "monochrome-tint",
-            "resolved": "stark-white",
-            "picked_by": "override",
-            "override": "brand-faithful",
-            "note": "Mode C: Linen #ffffff is the captured ground. The roll would have informed the alt-section surface, but a tinted neutral is outside the captured palette (Mode A pin), so it is inert; alt surfaces use Evening/Lacquer."
+          "C": {
+            "decade": "2025-now",
+            "craft": "Wood-veneer marquetry (keyline inlay)",
+            "register": "film",
+            "ground_family": "dark",
+            "picked_by": "craft deterministic; ground reasoned: night-to-dawn arrival on Maui"
           }
+        },
+        "note": "Rolled decade 1930s and register \"Sports scorecard\" are inert: research anchors imply 2025-now and per-variant registers. The rolled monochrome-tint informed A (a cool tinted neutral, not cream)."
+      },
+      "font_deck": "off-deck, per variant (justified)",
+      "divergence_justifications": [
+        {
+          "font": "Spectral",
+          "variant": "A",
+          "position": "display + reading serif",
+          "reason": "Listed substitute for Cormorant (toolkit § 3 substitute table); a literary, conversational serif for a sentence-case question. OFL, self-hosted."
+        },
+        {
+          "font": "Hanken Grotesk",
+          "variant": "A",
+          "position": "UI",
+          "reason": "Listed substitute for Inter; neutral UI that stays out of the conversation. OFL."
+        },
+        {
+          "font": "Bricolage Grotesque",
+          "variant": "B",
+          "position": "display + UI",
+          "reason": "Listed substitute for Space Grotesk; tight Extra Bold cover lines give the magazine register. OFL, variable."
+        },
+        {
+          "font": "Source Serif 4",
+          "variant": "B",
+          "position": "reading + standfirst",
+          "reason": "Listed substitute for Newsreader/Lora; editorial reading face. OFL."
+        },
+        {
+          "font": "Saol Display, Monotype Garamond, Neue Helvetica",
+          "variant": "C",
+          "position": "display, reading, labels",
+          "reason": "Four Seasons licensed faces, kept as the thread to today's brand; changed by scale (104px upright), case (sentence) and ground (Basalt)."
+        }
+      ],
+      "palette_source": {
+        "method": "designed per variant from Four Seasons places; every text pair validated WCAG AA",
+        "A": {
+          "sea_mist": "#E9EEF0",
+          "foam": "#F7F9FA",
+          "deep_water": "#13222B",
+          "tide": "#4A5D68",
+          "ocean": "#0B4F6C",
+          "shoal": "#8A9BA5"
+        },
+        "B": {
+          "paper": "#FFFFFF",
+          "night": "#17150F",
+          "driftwood": "#5E5A52",
+          "sand_rule": "#E6E1D8",
+          "sea_glass": "#2F6F62",
+          "saffron": "#9A5A0E",
+          "dusk": "#5A3E85",
+          "lagoon": "#1F5F8B"
+        },
+        "C": {
+          "basalt": "#121110",
+          "lava_rock": "#1E1C1A",
+          "bone": "#EDE7DD",
+          "ash": "#9A9187",
+          "sunrise": "#F4A98A"
+        },
+        "contrast": {
+          "A deep-water/sea-mist": 13.9,
+          "A white/ocean": 8.94,
+          "A tide/sea-mist": 5.87,
+          "B white/sea-glass": 5.88,
+          "B white/saffron": 5.46,
+          "B white/dusk": 8.53,
+          "B white/lagoon": 6.84,
+          "C bone/basalt": 15.34,
+          "C sunrise/basalt": 9.78,
+          "C ash/basalt": 6.08
+        },
+        "avoided": [
+          "gold/bronze (St. Regis, Rosewood, Mandarin Oriental)",
+          "terracotta #C04E37 (Belmond)",
+          "warm sand ground #F3EEE7 (Aman)"
         ]
       },
-      "font_deck": "brand-inherited",
-      "font_deck_picked_by": "user-constraint",
-      "palette_source": {
-        "source": "inherited from _brand-extraction.json",
-        "picked_by": "user-constraint",
-        "role_renaming": {
-          "#ffffff": "Linen",
-          "#000000": "Lacquer",
-          "#4d4d4d": "Pewter",
-          "#2d2d2d": "Evening",
-          "#d8d8d8": "Stone",
-          "#6b6b6b": "Shale"
-        }
-      },
-      "brand_faithful_inversions": [
-        "`#ffffff` retained as page ground (Linen; existing Four Seasons decision). The \"no pure black/white\" rule is inverted per brand-faithful direction.",
-        "`#000000` retained as primary text and solid fill (Lacquer). The \"no pure black/white\" rule is inverted per brand-faithful direction.",
-        "Colour tokens retained in hex (matches the captured surface). OKLCH applies to new authoring; this is inheritance.",
-        "Sharp 0px corners retained on photography, cards, buttons and chips (captured practice); 4px only on form controls. The rounded-corner reflex is inverted.",
-        "All-caps wide-tracked Neue Helvetica retained on h1/h2/h3 and labels (the brand's visual signature on every captured page). The sentence-case reflex is inverted."
-      ],
-      "brand_adjacent_refinements": [
-        {
-          "what": "type scale regularised 44/36/28/18/16 → 60/44/32/24/18 (ratio ~1.36)",
-          "evidence": "_brand-extraction.json type.scaleAudit.kind = ad-hoc",
-          "bound": "same families, weights and tracking"
-        },
-        {
-          "what": "control borders move from Stone #d8d8d8 (1.4:1) to Shale #6b6b6b (5.3:1)",
-          "evidence": "WCAG 1.4.11; improvements item 3",
-          "bound": "captured colour, reassigned role"
-        }
-      ],
       "references_used": [
         {
-          "anchor": "Four Seasons Chat (people, not chatbots)",
-          "source": "captured: stardust/current/pages/mobileapp.json",
-          "implies": "variant A register: service-led conversational",
-          "picked_by": "reasoned: captured"
+          "source": "websearch",
+          "title": "Marriott: Ask Bonvoy (beta, June 16, 2026)",
+          "url": "https://news.marriott.com/news/2026/06/16/marriott-international-introduces-ask-bonvoy-a-new-ai-powered-search-experience-transforming-travel-exploration",
+          "grounds": "A: conversational discovery is now expected; Ask Bonvoy is AI-only and Marriott-wide, so the people hand-off is the differentiator",
+          "tag": "off-toolbox"
         },
         {
-          "anchor": "Marriott natural-language search on Marriott.com and Bonvoy; Adobe Summit 2026 Marriott demo",
-          "source": "plan research (earlier session), not re-verified today",
-          "implies": "decade 2025-now; conversational discovery is now table stakes",
-          "picked_by": "reasoned: anchor"
+          "source": "capture",
+          "title": "Explora Journeys homepage",
+          "url": "https://explorajourneys.com/",
+          "grounds": "A: \"Talk to an Explora Ambassador\" in the header shows people-led service as a lane",
+          "tag": "off-toolbox"
         },
         {
-          "anchor": "Experience-led travel discovery (browse by passion across places)",
-          "source": "captured Maui experiences catalogue + RFP campaign (Global Wellness Journey)",
-          "implies": "variant B register: catalogue by passion",
-          "picked_by": "reasoned: captured"
+          "source": "capture",
+          "title": "Raffles homepage",
+          "url": "https://www.raffles.com/",
+          "grounds": "A/C: service as the headline (\"The butler gifted it\"); sentence-case thin serif (Canela) at display size",
+          "tag": "in-toolbox"
         },
         {
-          "anchor": "Property background video heroes",
-          "source": "captured: _brand-extraction.json voice.heroMedium (maui, oahu)",
-          "implies": "variant C register: arrival (motion)",
-          "picked_by": "reasoned: captured"
+          "source": "capture",
+          "title": "Mandarin Oriental homepage",
+          "url": "https://www.mandarinoriental.com/",
+          "grounds": "B: activity IA (Stay · Dine · Wellness · Explore · Celebrate) proves demand, but it is only an icon row; B makes it the spine",
+          "tag": "off-toolbox"
+        },
+        {
+          "source": "capture",
+          "title": "Belmond homepage",
+          "url": "https://www.belmond.com/",
+          "grounds": "B: journey-type IA (Hotels · Trains · Boats · Lodges); also claims terracotta #C04E37, so A avoids it",
+          "tag": "off-toolbox"
+        },
+        {
+          "source": "capture",
+          "title": "Aman homepage",
+          "url": "https://www.aman.com/",
+          "grounds": "A/C: restraint and environment-led imagery; claims a warm sand ground #F3EEE7, so A goes cool instead",
+          "tag": "off-toolbox"
+        },
+        {
+          "source": "capture",
+          "title": "Ritz-Carlton / St. Regis / EDITION homepages",
+          "url": "https://www.ritzcarlton.com/",
+          "grounds": "all: the shared Marriott template (photo + wordmark + booking bar + bronze) is the anti-reference",
+          "tag": "in-toolbox"
         }
       ],
-      "anti_toolbox_count": 3,
+      "anti_toolbox_count": 2,
       "anti_toolbox_hits": [
         {
           "move": "Sticky top navigation",
-          "justification": "Captured: the property booking bar and header stay reachable because CHECK RATES is the conversion path (iaPriorities commercial-conversion). Softened to show-on-scroll-up, not fixed."
+          "justification": "Booking must stay reachable (iaPriorities commercial-conversion); show-on-scroll-up, not fixed."
         },
         {
-          "move": "UPPERCASE condensed sans as the primary display register",
-          "justification": "Near-hit: Four Seasons uses wide-tracked (not condensed) uppercase Neue Helvetica on every captured page; this is inheritance, not a reach."
-        },
-        {
-          "move": "Italic expressive serif used for single-word accents",
-          "justification": "Captured: Saol Display Light Italic eyebrows (\"Featured Properties\", \"Four Seasons Resort\"); kept at the captured frequency, not spread."
+          "move": "Hero text on photographic background without contrast scrim",
+          "justification": "Guarded, not used: C chapters and B passion panels carry a scrim or a solid colour block at 4.5:1."
         }
       ],
       "guardrails": [
-        "Generic-2026-SaaS silhouette: no two-button CTA pair in heroes; one primary action per hero.",
-        "Hero text on photographic background without contrast scrim: every photo headline carries the captured black-to-transparent scrim at 4.5:1.",
-        "Stat-callout bar: not used.",
-        "Fabricated content: names, durations and prices only from records or captured pages; otherwise data-placeholder=\"true\".",
-        "Chatbot clichés (bubble avatars, sparkles, \"AI assistant\") in variant A: refused."
+        "Generic-2026-SaaS silhouette: no CTA pair in heroes; B's large grotesk cover line ships without the sticky-nav and serial-footer parts of the composite.",
+        "C-cliff: C is defined by a captured trait (property film) and the scale-displacement move, not by size; hero capped at 104px.",
+        "Fabricated content: names, durations and prices only from records.",
+        "Chatbot clichés in A: refused.",
+        "Stat-callout bar: not used."
       ],
       "off_toolbox_moves": [
         {
-          "move": "keyline-frame (variant C)",
-          "basis": "captured thin Linen keyline on editorial hero panels × rolled craft wood-veneer marquetry (inlay hairline)"
+          "move": "Passion colour as wayfinding (B)",
+          "basis": "market gap 3: no captured luxury brand uses colour for navigation"
+        },
+        {
+          "move": "Question as the whole first screen, photography only inside answers (A)",
+          "basis": "market gap 1: every captured competitor leads with a full-bleed photo"
+        },
+        {
+          "move": "Sunrise keyline frame (C)",
+          "basis": "captured thin keyline on editorial panels × rolled craft marquetry"
         }
       ],
-      "audit_adjustments": [],
+      "audit_adjustments": [
+        {
+          "from": "brand_faithful (Mode A)",
+          "to": "rebrand",
+          "move": "palette and type pins",
+          "reason": "user re-direct after review: three concepts in one palette did not read as a redesign"
+        }
+      ],
       "named_deviations": [
         {
           "what": "Variant role contract",

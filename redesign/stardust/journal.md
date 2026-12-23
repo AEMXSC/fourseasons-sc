@@ -28,3 +28,10 @@
 - Named deviation: all three are UX theses on reimagined IA (no same-IA variant A); each still amplifies one captured trait and applies all 5 items in prototypes/index-improvements.md.
 - C carries the arrival register; A and B static. Seed craft (marquetry) became the keyline-frame in C.
 - Next: `prototype index` for A.
+
+## 2026-12-22 · direct · re-direct (rebrand)
+- User: three concepts in one palette did not read as a redesign. Ran a market scan (research/market-scan.md, 10 sites captured live), then re-directed in rebrand mode.
+- A Concierge: Sea mist/Ocean, Spectral + Hanken, sentence case, 12px corners. B Journeys: Paper + passion colours (Sea glass, Saffron, Dusk, Lagoon), Bricolage + Source Serif. C Arrival: Basalt/Bone/Sunrise, Saol + Garamond + Neue Helvetica, arrival motion.
+- Kept: name, tree mark, photography, people-first voice, booking path, improvements floor. Avoided owned colours: gold/bronze, Belmond terracotta, Aman sand.
+- Fonts default: OFL self-hosted for A/B (question interrupted); Adobe Fonts swap possible. Each candidate validator 0 errors. No stale pages.
+- Next: `prototype index` for A.

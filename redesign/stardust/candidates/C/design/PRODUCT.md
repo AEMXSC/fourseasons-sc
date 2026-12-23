@@ -39,15 +39,22 @@ Service by people, at every property. Four Seasons Chat promises a real team mem
   - Content in the HTML.
   - JSON-LD per page type.
   - `llms.txt`, plus a `.md` and `.json` per record.
-- **Fonts:** the licensed fonts (Neue Helvetica, Monotype Garamond, Saol Display) are customer-approved for the demo.
+- **Fonts:**
+  - Concepts A and B use open-licence (OFL) faces, self-hosted, so the pages carry no third-party font requests and stay at Lighthouse 95+. Adobe Fonts equivalents can be swapped in.
+  - Concept C uses the licensed Four Seasons faces (Saol Display, Monotype Garamond, Neue Helvetica), which are customer-approved for the demo.
 
 ## Brand Commitments
 - **Register:** brand (marketing and inspiration surface).
-- **Personality:** quiet, assured, sensory, place-led, people-first (traits: `place-led`, `institutional`, `slow-paced`). The interface stays monochrome, and colour comes only from photography and video.
-- **Identity:** the tree mark, the licensed fonts, wide-tracked uppercase labels, Garamond for reading, and Saol Display for the hero and italic eyebrows.
+- **Personality:** quiet, assured, sensory, place-led, people-first (traits: `place-led`, `institutional`, `slow-paced`).
+- **What stays (identity anchors):**
+  - The name and the tree mark.
+  - Four Seasons photography and video.
+  - The people-first voice ("people, not chatbots").
+  - The booking path.
+- **What is free (re-direct, December 22, 2026):** palette, type, scale, shape and layout. Four Seasons is redesigning with Accenture, and the market scan (`stardust/research/market-scan.md`) shows the category converging on dark photography, centred wordmarks and gold. Each concept takes its own visual system. Concept C keeps Saol Display and Monotype Garamond as a thread to today's brand.
 - **Anti-references:**
   - Discount-led travel UI: colourful buttons, urgency badges, "only 2 left".
-  - Rounded "app" styling.
+  - The category template (market scan): a dark photo, a centred wordmark, a booking bar and a gold or bronze accent. Also terracotta (Belmond) and warm sand grounds (Aman), which are already owned.
   - The Generic-2026-SaaS silhouette: an oversized sans hero, a two-button CTA pair, a sticky nav and a serial footer.
   - The chatbot cliché for the concierge: bubble avatars, gradient sparkles, "Hi! I'm your AI assistant".
   - Stat-callout trust bars.
@@ -64,7 +71,7 @@ Service by people, at every property. Four Seasons Chat promises a real team mem
 2. **Hand off to a person:** every discovery path ends one tap from the property team on Four Seasons Chat. (Tone: assured and human.)
 3. **One record, every surface:** web, app and chat read the same record; nothing is typed twice. (Constraint: structured content.)
 4. **Fast and legible to machines:** no concept trades Lighthouse or agent readability for effect. (Constraint: performance.)
-5. **Colour belongs to the place:** the interface stays black, white and grey so the photography carries the brand. (Mode A palette pin.)
+5. **Colour belongs to the place:** each palette is drawn from a Four Seasons place (sea mist, sea glass, volcanic stone, Haleakalā first light), never from the category's default gold. (Rebrand mode; market gap 3.)
 
 ## Accessibility & Inclusion
 - WCAG 2.2 AA.

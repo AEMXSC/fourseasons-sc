@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "writtenBy": "stardust:direct",
-    "writtenAt": "2026-12-23T03:56:43Z",
+    "writtenAt": "2026-12-23T04:48:32Z",
     "stardustVersion": "1.1.5"
   },
   "site": {
@@ -13,8 +13,8 @@
     "crawled": 8
   },
   "direction": {
-    "resolvedAt": "2026-12-23T03:56:42.858Z",
-    "phrase": "Three concepts on one content model for the Four Seasons RFP demo: A Concierge, B Journeys, C Arrival (Mode A, ia-fidelity reimagined)",
+    "resolvedAt": "2026-12-23T04:48:32.514Z",
+    "phrase": "Re-direct (rebrand): three concepts, three looks: A Concierge (Sea mist, Spectral), B Journeys (passion colours, Bricolage), C Arrival (Basalt, Saol, arrival motion)",
     "directionFile": "stardust/direction.md",
     "variantMode": "role-differentiated (named deviation)",
     "variants": [
@@ -34,7 +34,8 @@
         "path": "stardust/candidates/C/design/",
         "motion": "arrival"
       }
-    ]
+    ],
+    "mode": "rebrand"
   },
   "flow": "redesign",
   "flowChosenAt": "2026-12-23T02:37:59.560Z",
@@ -54,6 +55,10 @@
         {
           "status": "directed",
           "at": "2026-12-23T03:56:43Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T04:48:32Z"
         }
       ],
       "stale": false,
@@ -76,6 +81,10 @@
         {
           "status": "directed",
           "at": "2026-12-23T03:56:43Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T04:48:32Z"
         }
       ],
       "stale": false,
@@ -170,6 +179,10 @@
         {
           "status": "directed",
           "at": "2026-12-23T03:56:43Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T04:48:32Z"
         }
       ],
       "stale": false,
@@ -192,6 +205,10 @@
         {
           "status": "directed",
           "at": "2026-12-23T03:56:43Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T04:48:32Z"
         }
       ],
       "stale": false,

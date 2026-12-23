@@ -1,77 +1,79 @@
 ---
 name: "Four Seasons — Concept B"
 colors:
-  linen: "#ffffff"
-  lacquer: "#000000"
-  pewter: "#4d4d4d"
-  evening: "#2d2d2d"
-  stone: "#d8d8d8"
-  shale: "#6b6b6b"
-  bg: "#ffffff"
-  fg: "#000000"
-  accent: "#000000"
-  text: "#000000"
-  primary: "#000000"
-  on-primary: "#ffffff"
-  link: "#000000"
+  paper: "#FFFFFF"
+  night: "#17150F"
+  driftwood: "#5E5A52"
+  sand-rule: "#E6E1D8"
+  sea-glass: "#2F6F62"
+  saffron: "#9A5A0E"
+  dusk: "#5A3E85"
+  lagoon: "#1F5F8B"
+  bg: "#FFFFFF"
+  fg: "#17150F"
+  accent: "#17150F"
+  text: "#17150F"
+  primary: "#17150F"
+  on-primary: "#FFFFFF"
+  link: "#17150F"
 typography:
   hero:
-    fontFamily: "\"Saol Display\", Georgia, serif"
-    fontSize: "60px"
-    fontWeight: 300
-    letterSpacing: "2px"
-    lineHeight: 1.1
+    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
+    fontSize: "88px"
+    fontWeight: 800
+    letterSpacing: "-2.5px"
+    lineHeight: 0.95
   display:
-    fontFamily: "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
-    fontSize: "44px"
-    fontWeight: 200
-    letterSpacing: "6px"
-    lineHeight: 1.15
+    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
+    fontSize: "56px"
+    fontWeight: 700
+    letterSpacing: "-1.5px"
+    lineHeight: 1
   headline:
-    fontFamily: "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
-    fontSize: "32px"
-    fontWeight: 200
-    letterSpacing: "5px"
-    lineHeight: 1.2
+    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
+    fontSize: "36px"
+    fontWeight: 700
+    letterSpacing: "-0.8px"
+    lineHeight: 1.05
   title:
-    fontFamily: "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
     fontSize: "24px"
-    fontWeight: 200
-    letterSpacing: "4px"
-    lineHeight: 1.25
-  subtitle:
-    fontFamily: "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
-    fontSize: "16px"
+    fontWeight: 600
+    letterSpacing: "-0.3px"
+    lineHeight: 1.15
+  kicker:
+    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
+    fontSize: "13px"
     fontWeight: 700
-    letterSpacing: "4px"
-    lineHeight: 1.3
+    letterSpacing: "1.5px"
+    lineHeight: 1.2
   label:
-    fontFamily: "\"Neue Helvetica\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
     fontSize: "12px"
-    fontWeight: 700
-    letterSpacing: "3px"
+    fontWeight: 600
+    letterSpacing: "0.4px"
     lineHeight: 1.3
-  eyebrow:
-    fontFamily: "\"Saol Display\", Georgia, serif"
-    fontSize: "20px"
-    fontWeight: 300
+  deck:
+    fontFamily: "\"Source Serif 4\", Georgia, serif"
+    fontSize: "22px"
+    fontWeight: 400
     letterSpacing: "0px"
-    lineHeight: 1.3
+    lineHeight: 1.4
   body:
-    fontFamily: "\"Monotype Garamond\", Garamond, \"Times New Roman\", serif"
+    fontFamily: "\"Source Serif 4\", Georgia, serif"
     fontSize: "18px"
     fontWeight: 400
-    letterSpacing: "0.5px"
-    lineHeight: 1.55
+    letterSpacing: "0px"
+    lineHeight: 1.6
   caption:
-    fontFamily: "\"Monotype Garamond\", Garamond, \"Times New Roman\", serif"
+    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
     fontSize: "15px"
-    fontWeight: 400
-    letterSpacing: "0.3px"
-    lineHeight: 1.5
+    fontWeight: 500
+    letterSpacing: "0px"
+    lineHeight: 1.4
 rounded:
   primary: "0px"
-  control: "4px"
+  control: "6px"
 spacing:
   xs: "4px"
   sm: "8px"
@@ -81,129 +83,112 @@ spacing:
   "2xl": "80px"
 components:
   button-primary:
-    backgroundColor: "{colors.lacquer}"
-    textColor: "{colors.linen}"
+    backgroundColor: "{colors.night}"
+    textColor: "{colors.paper}"
     typography: "{typography.label}"
-    rounded: "{rounded.primary}"
-    padding: "16px 32px"
+    rounded: "{rounded.control}"
+    padding: "15px 26px"
   button-secondary:
-    backgroundColor: "transparent"
-    textColor: "{colors.lacquer}"
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.night}"
     typography: "{typography.label}"
-    rounded: "{rounded.primary}"
-    padding: "15px 31px"
+    rounded: "{rounded.control}"
+    padding: "14px 25px"
   card:
-    backgroundColor: "{colors.linen}"
-    textColor: "{colors.lacquer}"
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.night}"
     rounded: "{rounded.primary}"
-    padding: "0 0 24px"
+    padding: "0 0 16px"
   input:
-    backgroundColor: "{colors.linen}"
-    textColor: "{colors.lacquer}"
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.night}"
     typography: "{typography.body}"
     rounded: "{rounded.control}"
-    padding: "14px 16px"
+    padding: "12px 14px"
   badge:
-    backgroundColor: "transparent"
-    textColor: "{colors.lacquer}"
+    backgroundColor: "{colors.sea-glass}"
+    textColor: "{colors.paper}"
     typography: "{typography.label}"
-    rounded: "{rounded.primary}"
-    padding: "8px 14px"
+    rounded: "{rounded.control}"
+    padding: "6px 12px"
   link:
-    textColor: "{colors.lacquer}"
+    textColor: "{colors.night}"
     typography: "{typography.body}"
-  passion-chip:
-    backgroundColor: "transparent"
-    textColor: "{colors.lacquer}"
-    typography: "{typography.label}"
+  passion-panel:
+    backgroundColor: "{colors.sea-glass}"
+    textColor: "{colors.paper}"
+    typography: "{typography.display}"
     rounded: "{rounded.primary}"
-    padding: "10px 18px"
+    padding: "32px"
 ---
 
 # Four Seasons — Concept B
 
 # Concept B — Journeys
 
-<!-- stardust:provenance writtenBy=stardust:direct writtenAt=2026-12-22 readArtifacts=stardust/current/_brand-extraction.json,stardust/current/design/DESIGN.md,stardust/prototypes/index-improvements.md,stardust/direction.json synthesized=prose -->
+<!-- stardust:provenance writtenBy=stardust:direct (re-direct, rebrand mode) writtenAt=2026-12-22 readArtifacts=stardust/research/market-scan.md,stardust/research/market/capture.json,stardust/current/_brand-extraction.json,stardust/prototypes/index-improvements.md,stardust/direction.json synthesized=prose -->
 
 ## Overview
-**North star: book what you want to feel, not a room.** The homepage is a passion index (Wellness, Culinary, Adventure, Family). Each passion opens a journey across properties made from experience records. A property page leads with what you can do there before it shows the rooms.
+**North star: book a feeling.** The site is organised by what you want to do: Wellness, Culinary, Adventure and Family. Each passion has its own colour taken from a place, and the colour follows you from the homepage to the property page to the experience and the app.
 
-**Captured trait amplified:** the experience catalogue, with its durations and prices ("Haleakala Classic Sunrise Tour · 10 hours · From CAD 339 /person"). The current site keeps it three levels deep, behind Maui › Experiences › Load More. This concept serves the *place-led, sensory* trait in PRODUCT.md and the reuse principle: one experience record shows on the passion page, the property page and the app.
+**Market gap (market scan, 2 and 3):** Mandarin Oriental, Belmond and Auberge list activities in their navigation, but none builds the homepage around passions or shows priced experiences across properties. No luxury brand uses colour for wayfinding.
 
-Key characteristics:
-- The IA is organised by passion.
-- Experience records are the main building block.
-- Property pages are composed from those records.
+**Captured trait amplified:** the experience catalogue with durations and prices ("Haleakala Classic Sunrise Tour · 10 hours · From CAD 339 /person"), which today is three levels deep.
 
-Voice: sensory and specific (durations, times of day, places).
+**Category break:** a magazine, not a hotel brochure. Big, tight grotesk headlines, colour blocks, an editorial grid and white space.
+
+Voice: sensory and specific, with times of day, durations and places.
 
 ## Colors
-Colour comes from photography and video, never from the interface. The palette is the captured one, renamed in the brand's own terms.
-
-### Neutral
-- **Linen** `#ffffff`: page ground, and text on photography and dark bands.
-- **Lacquer** `#000000`: headings, body copy, the solid button and the focus ring on light grounds.
-- **Pewter** `#4d4d4d`: secondary text such as card meta, durations and prices (8.4:1 on Linen).
-- **Evening** `#2d2d2d`: dark bands and overlays on media.
-- **Shale** `#6b6b6b`: small meta text and form-control borders (5.3:1 on Linen; it passes the 3:1 non-text rule).
-- **Stone** `#d8d8d8`: decorative dividers only, never a control boundary.
+- **Paper** `#FFFFFF`: page ground.
+- **Night** `#17150F`: text and the primary button.
+- **Driftwood** `#5E5A52`: meta.
+- **Sand rule** `#E6E1D8`: dividers.
+- **Passion colours** (white text on each passes AA):
+  - **Sea glass** `#2F6F62`: Wellness.
+  - **Saffron** `#9A5A0E`: Culinary.
+  - **Dusk** `#5A3E85`: Adventure.
+  - **Lagoon** `#1F5F8B`: Family.
 
 ### Named Rules
-- **No brand hue.** No variant introduces a colour outside these six. Badges, states and selection use weight, rule lines or inversion, never colour.
-- **Pure black and white are deliberate.** `#000` and `#fff` are the brand's own values (a brand-faithful inversion of the "no pure black/white" rule).
-- **No unstyled links.** Every link is Lacquer on light grounds or Linen on dark ones. The browser-blue leak (80 instances in the census) ends here.
-- **Every headline on a photo gets a scrim.** Use a black-to-transparent gradient (the captured treatment) strong enough to bring text to 4.5:1.
+- **Colour means passion.** A passion colour only ever marks its passion: the panel, the kicker, the chip and the rule above a card. Never decoration, never two passions in one block.
+- **Paper carries the rest.** UI chrome stays Night on Paper so the four colours read as wayfinding.
 
 ## Typography
-### Hierarchy
-- **Hero** (homepage-level display): Saol Display 300, 60px, uppercase, 2px tracking. At most one per page.
-- **Display (h1)**: Neue Helvetica 200, 44px, uppercase, 6px tracking.
-- **Headline (h2)**: Neue Helvetica 200, 32px, uppercase, 5px tracking.
-- **Title (h2 in bands, h3 in panels)**: Neue Helvetica 200, 24px, uppercase, 4px tracking.
-- **Subtitle (card titles)**: Neue Helvetica 700, 16px, uppercase, 4px tracking.
-- **Label (buttons, nav, chips)**: Neue Helvetica 700, 12px, uppercase, 3px tracking.
-- **Eyebrow**: Saol Display Light Italic, 20px, mixed case. Used sparingly above section titles.
-- **Body**: Monotype Garamond 18px / 1.55, 0.5px tracking. **Caption**: Garamond 15px.
-
-The ad hoc captured scale (44 / 36 / 28 / 18 / 16) is regularised to a ratio of about 1.36 (60 / 44 / 32 / 24 / 18). The families, weights and tracking are unchanged.
-
-### Named Rules
-- Uppercase belongs to the sans; the serif is never set in capitals except the Saol hero. (This keeps the brand's all-caps signature, a brand-faithful inversion of the "sentence case" reflex.)
-- Reading copy is Garamond, at 65–75ch.
+- **Bricolage Grotesque** (OFL, variable): Extra Bold 800 for the cover line (88px, -2.5px tracking), and Bold for displays and headlines. It is tight and confident, like a magazine cover.
+- **Source Serif 4** (OFL): reading text, plus an italic standfirst ("deck", 22px) under each headline.
+- **Kicker:** the passion name in uppercase, 13px, set in its colour. These are the only capitals.
+- **Scale:** 88 / 56 / 36 / 24, body 18px.
 
 ## Layout
-- **Home:** a short hero line, then the passion index as four large photographic panels in a 2×2 grid on desktop (stacked on mobile). Next comes a featured journey (campaign: Global Wellness Journey) as a row of experience cards across properties, then destinations.
-- **Property:** experiences first, grouped by passion, then rooms and dining.
-- **Experience:** a detail page with the facts (duration, time, price from the record) in a definition list, then related experiences in the same passion.
-- **Grid:** a 12-column container capped at 1280px, with balanced section padding (64 / 48 / 32px).
+- **Home:**
+  - A cover line ("What do you want to feel?").
+  - The four passion panels as a 2×2 colour-block grid (stacked on mobile). Each panel holds a photo, the kicker and a headline, and the whole panel is a link.
+  - A featured journey (the Global Wellness Journey campaign) as a row of experience cards across properties.
+  - Destinations.
+- **Property:** experiences first, grouped by passion with a colour rule above each group, then rooms and dining.
+- **Experience detail:** a passion-coloured header band, then a fact list (duration, time, price from the record), then related experiences.
+- **Grid:** a 1320px container on a 12-column magazine grid. Feature cards span 6 or 8 columns, and the rest span 4.
 
 ## Elevation & Depth
-Flat by default. One soft shadow (`--shadow-m`) is reserved for a surface that floats over media: a booking panel, a sheet or a dialog. Depth over photography comes from the scrim gradient, not from shadows.
+Flat. Depth comes from colour blocks and scale, not shadows.
 
 ## Shapes
-Square corners on photography, cards, buttons and chips (`--radius: 0`). A 4px radius (`--radius-control`) appears only on form controls: date, guest and text inputs. Rule lines are 1px Stone dividers on light grounds and 1px Linen keylines on dark.
+Square corners on panels, cards and photography; 6px on buttons and inputs only. A 4px passion-coloured rule sits above every experience card.
 
 ## Components
-- **Site header**: tree mark, uppercase label nav and CHECK RATES. The header shows again when the guest scrolls up; it is not a fixed sticky bar.
-- **Booking access**: dates, guests and promo code in one panel, reachable from every page (IA priority: commercial conversion).
-- **Record card**: image (fixed aspect ratio), uppercase subtitle, Garamond meta (duration, location) and a price line only when the record has one. **The whole card is one link.**
-- **Chat hand-off**: "Chat with the Maui team" opens Four Seasons Chat for that property. It is labelled as people, never as a bot.
-- **Buttons**: solid Lacquer with Linen text, or a 1px Lacquer outline. The hover inverts (fill ↔ outline). On dark grounds the colours flip.
-- **Footer**: link columns (About, Reservations, News, More), language and currency.
-- **Passion panel**: a photograph with a scrim, a Saol italic eyebrow and an uppercase title. The whole panel is a link.
-- **Passion chips** (`passion-chip`): filter a journey row by passion. Label type, 1px outline, inverted when selected. Each is a real URL.
-- **Fact list**: duration, time of day and price from the record, as `<dl>` in Label and Garamond.
+- **Passion panel:** a colour block (the passion colour), a photo, the kicker and a Bricolage headline. The whole panel is a link.
+- **Experience card:** a passion rule, the image, a Bricolage title and Driftwood meta (duration, place, price from the record). The whole card is one link.
+- **Passion chips:** filter a row by passion. Outlined in the passion colour, filled when selected, and each is a real URL.
+- **Fact list:** a `<dl>` of duration, time of day and price.
 
 ## Motion
-Static. Hover inversion and native scroll-snap only; no register is engaged.
+Static, with no register. Hover inverts panels (photo dims, colour deepens) and rows use native scroll-snap.
 
 ## Do's and Don'ts
-- Do let photography and video carry the colour.
-- Do apply every item in `stardust/prototypes/index-improvements.md`: whole-card links, no arrow carousels, clean semantics, records with JSON-LD, and the performance budget.
-- Do reuse the same experience record on the passion, property and app surfaces; the card is identical everywhere.
-- Do show price lines only from the record ("From CAD 339 /person"), with the currency as stored.
-- Don't add a brand hue, rounded photography, urgency badges or star ratings (none are captured, so they would be fabricated).
-- Don't page content with arrows. Grids and native scroll rows only.
-- Don't put a headline on a photograph without a scrim.
-- Don't invent prices, durations, staff names or reviews; they come from records or stay as placeholders.
+- Do use the identical experience card on passion, property and app surfaces.
+- Do show prices only from the record, in the stored currency.
+- Do apply every item in `stardust/prototypes/index-improvements.md`: whole-card links, no arrow carousels, clean semantics and alt text, records with JSON-LD and llms.txt, and the performance budget (Lighthouse 95+ on mobile).
+- Do keep booking one tap away on every page (IA priority: commercial conversion), and keep the Four Seasons Chat hand-off reachable from every discovery path.
+- Don't use the category template from the market scan (a dark photo, a centred wordmark, a booking bar and a gold accent) as the page's first impression.
+- Don't invent prices, durations, staff names, ratings or reviews; they come from records or stay as marked placeholders.
