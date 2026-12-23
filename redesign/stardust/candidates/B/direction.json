@@ -44,5 +44,63 @@
       "mutability": "movable"
     }
   ],
-  "capOverrides": []
+  "capOverrides": [],
+  "prototypes": {
+    "index": {
+      "path": "stardust/prototypes/index-B-proposed.html",
+      "shape": "stardust/prototypes/index-B-shape.md",
+      "generator": "stardust/.work/prototype/build-B.mjs + lib-B.mjs + lib-A.mjs data helpers",
+      "lighthouse": {
+        "mobile": "99/100/100/100 (agentic 100), LCP 2.2s, CLS 0",
+        "desktop": "100/100/100/100, LCP 0.4s, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "approval": "auto (\"just do all the pages\", 2026-12-23); gates unchanged",
+      "deviationsFromDesign": [
+        "passion tag after the title, not a kicker above it (craft floor)"
+      ]
+    },
+    "maui": {
+      "path": "stardust/prototypes/maui-B-proposed.html",
+      "shape": "stardust/prototypes/maui-B-shape.md",
+      "generator": "stardust/.work/prototype/build-B.mjs + lib-B.mjs + lib-A.mjs data helpers",
+      "lighthouse": {
+        "mobile": "99/100/100/100 (agentic 100), LCP 2.3s, CLS 0",
+        "desktop": "100/100/100/100, LCP 0.5s, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "approval": "auto (\"just do all the pages\", 2026-12-23); gates unchanged",
+      "deviationsFromDesign": [
+        "passion tag after the title, not a kicker above it (craft floor)"
+      ]
+    },
+    "maui-experiences": {
+      "path": "stardust/prototypes/maui-experiences-B-proposed.html",
+      "shape": "stardust/prototypes/maui-experiences-B-shape.md",
+      "generator": "stardust/.work/prototype/build-B.mjs + lib-B.mjs + lib-A.mjs data helpers",
+      "lighthouse": {
+        "mobile": "100/100/100/100 (agentic 100), LCP 1.9s, CLS 0",
+        "desktop": "100/100/100/100, LCP 0.4s, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "approval": "auto (\"just do all the pages\", 2026-12-23); gates unchanged",
+      "deviationsFromDesign": [
+        "passion tag after the title, not a kicker above it (craft floor)"
+      ]
+    },
+    "mobileapp": {
+      "path": "stardust/prototypes/mobileapp-B-proposed.html",
+      "shape": "stardust/prototypes/mobileapp-B-shape.md",
+      "generator": "stardust/.work/prototype/build-B.mjs + lib-B.mjs + lib-A.mjs data helpers",
+      "lighthouse": {
+        "mobile": "99/100/100/100 (agentic 100), LCP 1.7s, CLS 0",
+        "desktop": "100/100/100/100, LCP 0.3s, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "approval": "auto (\"just do all the pages\", 2026-12-23); gates unchanged",
+      "deviationsFromDesign": [
+        "passion tag after the title, not a kicker above it (craft floor)"
+      ]
+    }
+  }
 }

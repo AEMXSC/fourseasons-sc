@@ -104,7 +104,19 @@ From `stardust/research/market-scan.md`: 10 homepages captured live, plus trade 
 
 ## Named deviation
 
-- **Record-generated prototypes (2026-12-22).** Prototype HTML for Concept A is produced by a generator (stardust/.work/prototype/build-index-A.mjs) that reads the SC records and writes the page and its markdown alternate, under impeccable new-work. Reason: the demo's hero moment is an SC Studio edit (Sunrise Yoga 60→90 min) showing on every surface; a generator re-renders on --live without hand edits. Craft decisions live in the generator's CSS and markup; contract gates run on its output. Since the Maui page (2026-12-22) the shared parts (records, cards, hand-off, offer, header, footer, base CSS) live in stardust/.work/prototype/lib-A.mjs, with one generator per page (build-index-A.mjs, build-maui-A.mjs).
+- **Record-generated prototypes (2026-12-22).** Prototype HTML for Concept A is produced by a generator (stardust/.work/prototype/build-index-A.mjs) that reads the SC records and writes the page and its markdown alternate, under impeccable new-work. Reason: the demo's hero moment is an SC Studio edit (Sunrise Yoga 60→90 min) showing on every surface; a generator re-renders on --live without hand edits. Craft decisions live in the generator's CSS and markup; contract gates run on its output. Since the Maui page (2026-12-22) the shared parts (records, cards, hand-off, offer, header, footer, base CSS) live in stardust/.work/prototype/lib-A.mjs, with one generator per page (build-index-A.mjs, build-maui-A.mjs, build-maui-experiences-A.mjs, build-mobileapp-A.mjs).
+- **Concept B and C generators (2026-12-23).** Each concept has a design layer and one generator for all four of its pages:
+  - B: lib-B.mjs with build-B.mjs.
+  - C: lib-C.mjs with build-C.mjs.
+  - Both reuse the concept-neutral data helpers in lib-A.mjs: records, display images, JSON-LD and the head/write shell.
+
+  The gates run on their output, as for A.
+- **B passion tag after the title (2026-12-23).** DESIGN.md B sets the passion name as a kicker above titles. The impeccable craft floor bans eyebrows above headings, so the tag follows the title. The colour wayfinding is unchanged.
+- **C motion in the proposed file (2026-12-23).** The arrival register ships inside `<slug>-C-proposed.html`; there is no separate `-cinematic.html`. The runtime is the one DESIGN.md C names (IntersectionObserver plus CSS transforms, no Lenis):
+  - Below-fold `[data-anim]` elements only get the pre-state from JS, so first paint and no-JS show everything.
+  - Reduced motion and Save-Data exit early.
+
+  Checked by stardust/.work/prototype/motion-C.mjs (Phase 2.8 stand-in). The C app screen carries no motion.
 
 Unchanged: three UX theses on a reimagined IA, with no same-IA variant (see History).
 
@@ -147,6 +159,40 @@ The record images are AI-generated and carry a ~300 KB C2PA manifest at every wi
 - Amenities H2: "At the resort"
 - Chips: the experience records' `category` values, capitalised ("Wellness", "Adventure")
 - Sub-nav "Resort Overview" shortened to "Overview"; captured story headings in sentence case ("Dining at its finest", "Connect with the rich Hawaiian culture")
+
+### 2026-12-23 · Remaining pages built hands-off for briefs
+
+> "just do all the pages"
+
+**What this approves:** every remaining shape brief (A maui-experiences and mobileapp; B ×4; C ×4) and the new copy each brief lists below.
+
+**What it does not change:** the quality gates. Every page still passes:
+- the whole-card click check;
+- the detector;
+- the breakpoint lint;
+- Lighthouse ≥ 95 on mobile;
+- on C only, the motion, reduced-motion and no-JS checks.
+
+**Not covered:** committing and pushing still wait for the user.
+
+### Authorised copy: remaining pages (auto-approved 2026-12-23, "just do all the pages")
+
+- **A maui-experiences:**
+  - Fact labels "Duration", "When" and "Hosted by".
+  - Prompt placeholder "Can beginners join?".
+- **A mobileapp:**
+  - "Four Seasons app · web version" and "Sample stay".
+  - H2s "Your mornings" and "Personalize your stay".
+  - Tabs Stay · Mornings · Chat.
+  - Composer "Message the Maui team" with "Send".
+- **B:**
+  - H2s "Destinations", "Rooms and dining" and "Your days".
+  - Header nav: the passion names (DESIGN.md).
+  - Fact labels plus "Where".
+  - Tabs Stay · Days · Chat.
+- **C:**
+  - Chapter nav "Arrive", "Shore", "Table", "Spa", "Rest", "Stay" (candidates/C/design/DESIGN.md).
+  - Otherwise only captured strings, records and the copy approved above.
 
 ---
 

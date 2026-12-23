@@ -3,7 +3,7 @@
 <head>
   <!-- stardust:provenance
     writtenBy:         stardust:prototype (rendered via impeccable craft → new-work, code-led; generator stardust/.work/prototype/build-index-A.mjs + lib-A.mjs)
-    writtenAt:         2026-12-23T06:19:04.962Z
+    writtenAt:         2026-12-23T06:33:31.030Z
     page:              index
     variant:           A (Concierge)
     pageUrl:           https://www.fourseasons.com/
@@ -33,10 +33,10 @@
   <link rel="alternate" hreflang="fr" href="https://www.fourseasons.com/fr/">
   <link rel="alternate" type="text/markdown" href="index-A-proposed.md">
   <meta name="theme-color" content="#E9EEF0">
-  <link rel="preload" href="assets/fonts/Spectral-300.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/Spectral-300i.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/Spectral-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/HankenGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/Spectral-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/Spectral-300i.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/Spectral-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/HankenGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
   <style>
 /* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
 
@@ -114,10 +114,10 @@
   --components-team-handoff-padding: 24px;
 }
 
-@font-face{font-family:Spectral;src:url(assets/fonts/Spectral-300.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
-@font-face{font-family:Spectral;src:url(assets/fonts/Spectral-300i.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
-@font-face{font-family:Spectral;src:url(assets/fonts/Spectral-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Hanken Grotesk";src:url(assets/fonts/HankenGrotesk-400.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
+@font-face{font-family:Spectral;src:url(../assets/fonts/Spectral-300.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:Spectral;src:url(../assets/fonts/Spectral-300i.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:Spectral;src:url(../assets/fonts/Spectral-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/HankenGrotesk-400.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
 
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;hanging-punctuation:first;scroll-behavior:smooth;scroll-padding-top:128px;accent-color:var(--color-ocean)}
@@ -152,6 +152,16 @@ a{color:var(--color-link);text-underline-offset:.18em;text-decoration-thickness:
 .btn-light{background:var(--color-foam);color:var(--color-ocean)}
 .btn-light:hover{background:var(--color-white)}
 .btn-light:focus-visible{outline-color:var(--color-foam)}
+.btn-secondary{background:var(--components-button-secondary-backgroundColor);color:var(--components-button-secondary-textColor);box-shadow:inset 0 0 0 1px var(--color-tide)}
+.btn-secondary:hover{background:var(--color-white)}
+.text-action{display:inline-block;padding:14px 0;font:600 16px/1 var(--font-ui)}
+
+/* Breadcrumb */
+.crumbs ol{list-style:none;padding:var(--spacing-md) 0 0;display:flex;flex-wrap:wrap;font:400 16px/1.4 var(--font-ui);color:var(--color-tide)}
+.crumbs li+li::before{content:"/";padding:0 var(--spacing-sm);color:var(--color-shoal)}
+.crumbs li{display:flex;align-items:center}
+.crumbs li[aria-current]{padding:4px 0}
+.crumbs a{color:var(--color-tide);display:inline-block;padding:4px 0}
 
 /* Prompt and chips */
 .prompt{margin-top:var(--spacing-xl);display:flex;align-items:center;gap:var(--spacing-sm);background:var(--components-concierge-prompt-backgroundColor);border:1px solid var(--color-tide);border-radius:var(--components-concierge-prompt-rounded);flex-wrap:wrap;padding:8px;transition:border-color .15s ease-out}
@@ -287,7 +297,7 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
   <a class="skip" href="#main">Skip to main content</a>
   <header class="site-header" data-section="header" data-intent="navigate and book" data-layout="contained">
     <div class="wrap header-row">
-      <a class="brand" href="https://www.fourseasons.com/"><img src="assets/logo-deep-water.svg" width="220" height="102" alt="Four Seasons Hotels and Resorts, home"></a>
+      <a class="brand" href="https://www.fourseasons.com/"><img src="../assets/logo-deep-water.svg" width="220" height="102" alt="Four Seasons Hotels and Resorts, home"></a>
       <nav class="nav" aria-label="Main">
         <a href="https://www.fourseasons.com/find_a_hotel_or_resort/">Hotels &amp; Resorts</a>
         <a href="https://www.fourseasons.com/dining/">Dining</a>
@@ -336,7 +346,7 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
         </div>
         <div class="answer-cards cards-3">
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/properties/maui">
-          <img src="assets/media/media_1446c6fe19d54ec4b4131fbf1055e7f58a111e0ad-750.webp" srcset="assets/media/media_1446c6fe19d54ec4b4131fbf1055e7f58a111e0ad-480.webp 480w, assets/media/media_1446c6fe19d54ec4b4131fbf1055e7f58a111e0ad-750.webp 750w, assets/media/media_1446c6fe19d54ec4b4131fbf1055e7f58a111e0ad-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="Terraced pools and palms at an oceanfront resort on Maui at golden hour" loading="eager" fetchpriority="high">
+          <img src="../assets/media/media_1446c6fe19d54ec4b4131fbf1055e7f58a111e0ad-750.webp" srcset="../assets/media/media_1446c6fe19d54ec4b4131fbf1055e7f58a111e0ad-480.webp 480w, ../assets/media/media_1446c6fe19d54ec4b4131fbf1055e7f58a111e0ad-750.webp 750w, ../assets/media/media_1446c6fe19d54ec4b4131fbf1055e7f58a111e0ad-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="Terraced pools and palms at an oceanfront resort on Maui at golden hour" loading="eager" fetchpriority="high">
           <div class="card-body">
             <h3 class="card-title"><a href="maui.html">Four Seasons Resort Maui at Wailea</a></h3>
             <p class="card-meta">Wailea, Maui · United States</p>
@@ -344,7 +354,7 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
           </div>
         </article>
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/properties/paris">
-          <img src="assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-750.webp" srcset="assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-480.webp 480w, assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-750.webp 750w, assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A Paris suite with open balcony doors and the Eiffel Tower in morning light" loading="lazy" decoding="async">
+          <img src="../assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-750.webp" srcset="../assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-480.webp 480w, ../assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-750.webp 750w, ../assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A Paris suite with open balcony doors and the Eiffel Tower in morning light" loading="lazy" decoding="async">
           <div class="card-body">
             <h3 class="card-title"><a href="https://www.fourseasons.com/paris/">Four Seasons Hotel George V, Paris</a></h3>
             <p class="card-meta">Paris · France</p>
@@ -352,7 +362,7 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
           </div>
         </article>
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/properties/tokyo">
-          <img src="assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-750.webp" srcset="assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-480.webp 480w, assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-750.webp 750w, assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A hotel room above Tokyo at dusk, looking over palace gardens and the skyline" loading="lazy" decoding="async">
+          <img src="../assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-750.webp" srcset="../assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-480.webp 480w, ../assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-750.webp 750w, ../assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A hotel room above Tokyo at dusk, looking over palace gardens and the skyline" loading="lazy" decoding="async">
           <div class="card-body">
             <h3 class="card-title"><a href="https://www.fourseasons.com/otemachi/">Four Seasons Hotel Tokyo at Otemachi</a></h3>
             <p class="card-meta">Tokyo · Japan</p>
@@ -372,15 +382,15 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
         </div>
         <div class="answer-cards cards-3">
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/experiences/maui-sunrise-yoga">
-          <img src="assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-750.webp" srcset="assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-480.webp 480w, assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-750.webp 750w, assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="Guests in tree pose on the oceanfront lawn as the sun rises" loading="lazy" decoding="async">
+          <img src="../assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-750.webp" srcset="../assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-480.webp 480w, ../assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-750.webp 750w, ../assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="Guests in tree pose on the oceanfront lawn as the sun rises" loading="lazy" decoding="async">
           <div class="card-body">
-            <h3 class="card-title"><a href="https://www.fourseasons.com/maui/spa/">Oceanfront Sunrise Yoga</a></h3>
+            <h3 class="card-title"><a href="maui-experiences.html">Oceanfront Sunrise Yoga</a></h3>
             <p class="card-meta">Wailea, Maui · <span class="num">60 min</span> · Daily at 6:30 am</p>
             <p class="card-text">Greet the day on the oceanfront lawn with a guided vinyasa flow as the sun rises over Haleakalā. Mats, towels and chilled coconut water are provided.</p>
           </div>
         </article>
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/experiences/maui-lomi-lomi">
-          <img src="assets/media/media_1216c9727b95c1e4bbb00be73bcc637a97fecfeb5-750.webp" srcset="assets/media/media_1216c9727b95c1e4bbb00be73bcc637a97fecfeb5-480.webp 480w, assets/media/media_1216c9727b95c1e4bbb00be73bcc637a97fecfeb5-750.webp 750w, assets/media/media_1216c9727b95c1e4bbb00be73bcc637a97fecfeb5-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A lomi lomi massage in an open-air spa pavilion above the ocean" loading="lazy" decoding="async">
+          <img src="../assets/media/media_1216c9727b95c1e4bbb00be73bcc637a97fecfeb5-750.webp" srcset="../assets/media/media_1216c9727b95c1e4bbb00be73bcc637a97fecfeb5-480.webp 480w, ../assets/media/media_1216c9727b95c1e4bbb00be73bcc637a97fecfeb5-750.webp 750w, ../assets/media/media_1216c9727b95c1e4bbb00be73bcc637a97fecfeb5-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A lomi lomi massage in an open-air spa pavilion above the ocean" loading="lazy" decoding="async">
           <div class="card-body">
             <h3 class="card-title"><a href="https://www.fourseasons.com/maui/spa/">Lomi Lomi Ritual</a></h3>
             <p class="card-meta">Wailea, Maui · <span class="num">90 min</span> · Daily, 10 am to 6 pm</p>
@@ -388,7 +398,7 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
           </div>
         </article>
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/experiences/maui-outrigger-canoe">
-          <img src="assets/media/media_1472d60b8ddf72163054cdb1fe9ddd0e8e7db2515-750.webp" srcset="assets/media/media_1472d60b8ddf72163054cdb1fe9ddd0e8e7db2515-480.webp 480w, assets/media/media_1472d60b8ddf72163054cdb1fe9ddd0e8e7db2515-750.webp 750w, assets/media/media_1472d60b8ddf72163054cdb1fe9ddd0e8e7db2515-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="Guests paddling an outrigger canoe in clear turquoise water off Maui" loading="lazy" decoding="async">
+          <img src="../assets/media/media_1472d60b8ddf72163054cdb1fe9ddd0e8e7db2515-750.webp" srcset="../assets/media/media_1472d60b8ddf72163054cdb1fe9ddd0e8e7db2515-480.webp 480w, ../assets/media/media_1472d60b8ddf72163054cdb1fe9ddd0e8e7db2515-750.webp 750w, ../assets/media/media_1472d60b8ddf72163054cdb1fe9ddd0e8e7db2515-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="Guests paddling an outrigger canoe in clear turquoise water off Maui" loading="lazy" decoding="async">
           <div class="card-body">
             <h3 class="card-title"><a href="https://www.fourseasons.com/maui/">Outrigger Canoe Paddle</a></h3>
             <p class="card-meta">Wailea, Maui · <span class="num">75 min</span> · Tuesdays and Fridays at 8 am</p>
@@ -408,15 +418,15 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
         </div>
         <div class="answer-cards cards-3">
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/experiences/maui-sunrise-yoga">
-          <img src="assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-750.webp" srcset="assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-480.webp 480w, assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-750.webp 750w, assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="Guests in tree pose on the oceanfront lawn as the sun rises" loading="lazy" decoding="async">
+          <img src="../assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-750.webp" srcset="../assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-480.webp 480w, ../assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-750.webp 750w, ../assets/media/media_1e996d331d7d64b5a6259e66dda6ad85c6598ed02-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="Guests in tree pose on the oceanfront lawn as the sun rises" loading="lazy" decoding="async">
           <div class="card-body">
-            <h3 class="card-title"><a href="https://www.fourseasons.com/maui/spa/">Oceanfront Sunrise Yoga</a></h3>
+            <h3 class="card-title"><a href="maui-experiences.html">Oceanfront Sunrise Yoga</a></h3>
             <p class="card-meta">Wailea, Maui · <span class="num">60 min</span> · Daily at 6:30 am</p>
             <p class="card-text">Greet the day on the oceanfront lawn with a guided vinyasa flow as the sun rises over Haleakalā. Mats, towels and chilled coconut water are provided.</p>
           </div>
         </article>
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/experiences/paris-morning-pilates">
-          <img src="assets/media/media_180fde3731d37c276056f8dd5148c4777235d6e98-750.webp" srcset="assets/media/media_180fde3731d37c276056f8dd5148c4777235d6e98-480.webp 480w, assets/media/media_180fde3731d37c276056f8dd5148c4777235d6e98-750.webp 750w, assets/media/media_180fde3731d37c276056f8dd5148c4777235d6e98-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="Reformer pilates with an instructor in a sunlit Parisian studio" loading="lazy" decoding="async">
+          <img src="../assets/media/media_180fde3731d37c276056f8dd5148c4777235d6e98-750.webp" srcset="../assets/media/media_180fde3731d37c276056f8dd5148c4777235d6e98-480.webp 480w, ../assets/media/media_180fde3731d37c276056f8dd5148c4777235d6e98-750.webp 750w, ../assets/media/media_180fde3731d37c276056f8dd5148c4777235d6e98-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="Reformer pilates with an instructor in a sunlit Parisian studio" loading="lazy" decoding="async">
           <div class="card-body">
             <h3 class="card-title"><a href="https://www.fourseasons.com/paris/spa/">Morning Pilates</a></h3>
             <p class="card-meta">Paris · <span class="num">45 min</span> · Daily at 7:30 am</p>
@@ -424,7 +434,7 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
           </div>
         </article>
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/experiences/tokyo-garden-walk">
-          <img src="assets/media/media_1f4d8e3c9346b642a3ba84cd0873a4aa0acdd7d7d-750.webp" srcset="assets/media/media_1f4d8e3c9346b642a3ba84cd0873a4aa0acdd7d7d-480.webp 480w, assets/media/media_1f4d8e3c9346b642a3ba84cd0873a4aa0acdd7d7d-750.webp 750w, assets/media/media_1f4d8e3c9346b642a3ba84cd0873a4aa0acdd7d7d-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A guest on a stone path through a Japanese garden, the Tokyo skyline beyond" loading="lazy" decoding="async">
+          <img src="../assets/media/media_1f4d8e3c9346b642a3ba84cd0873a4aa0acdd7d7d-750.webp" srcset="../assets/media/media_1f4d8e3c9346b642a3ba84cd0873a4aa0acdd7d7d-480.webp 480w, ../assets/media/media_1f4d8e3c9346b642a3ba84cd0873a4aa0acdd7d7d-750.webp 750w, ../assets/media/media_1f4d8e3c9346b642a3ba84cd0873a4aa0acdd7d7d-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A guest on a stone path through a Japanese garden, the Tokyo skyline beyond" loading="lazy" decoding="async">
           <div class="card-body">
             <h3 class="card-title"><a href="https://www.fourseasons.com/otemachi/">Mindful Garden Walk</a></h3>
             <p class="card-meta">Tokyo · <span class="num">60 min</span> · Saturdays at 8 am</p>
@@ -444,7 +454,7 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
         </div>
         <div class="answer-cards cards-2">
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/properties/paris">
-          <img src="assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-750.webp" srcset="assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-480.webp 480w, assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-750.webp 750w, assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A Paris suite with open balcony doors and the Eiffel Tower in morning light" loading="lazy" decoding="async">
+          <img src="../assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-750.webp" srcset="../assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-480.webp 480w, ../assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-750.webp 750w, ../assets/media/media_1e8b0fd4579fd42d9430a46cb98c74972461d6bfc-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A Paris suite with open balcony doors and the Eiffel Tower in morning light" loading="lazy" decoding="async">
           <div class="card-body">
             <h3 class="card-title"><a href="https://www.fourseasons.com/paris/">Four Seasons Hotel George V, Paris</a></h3>
             <p class="card-meta">Paris · France</p>
@@ -452,7 +462,7 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
           </div>
         </article>
         <article class="card" data-module="answer-card" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/properties/tokyo">
-          <img src="assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-750.webp" srcset="assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-480.webp 480w, assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-750.webp 750w, assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A hotel room above Tokyo at dusk, looking over palace gardens and the skyline" loading="lazy" decoding="async">
+          <img src="../assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-750.webp" srcset="../assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-480.webp 480w, ../assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-750.webp 750w, ../assets/media/media_19dee417a7ae182f505b39e328c5212fea9ff096b-1200.webp 1200w" sizes="(min-width: 1024px) 260px, (min-width: 700px) 45vw, 92vw" width="750" height="563" alt="A hotel room above Tokyo at dusk, looking over palace gardens and the skyline" loading="lazy" decoding="async">
           <div class="card-body">
             <h3 class="card-title"><a href="https://www.fourseasons.com/otemachi/">Four Seasons Hotel Tokyo at Otemachi</a></h3>
             <p class="card-meta">Tokyo · Japan</p>
@@ -466,7 +476,7 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
 
     <section class="offer" id="offer" aria-labelledby="offer-h" data-section="offer" data-intent="drive action" data-layout="split-media" data-items="1" data-media="image" data-fragment="record-card" data-fragment-role="reuse" data-fragment-source="/offers/maui-wellness">
       <div class="wrap offer-grid">
-        <div class="offer-media"><img src="assets/media/media_1f463f26d19af3f130704cdba0bc8f99028809d7e-750.webp" srcset="assets/media/media_1f463f26d19af3f130704cdba0bc8f99028809d7e-480.webp 480w, assets/media/media_1f463f26d19af3f130704cdba0bc8f99028809d7e-750.webp 750w, assets/media/media_1f463f26d19af3f130704cdba0bc8f99028809d7e-1200.webp 1200w" sizes="(min-width: 1024px) 560px, 92vw" width="750" height="563" alt="A guest meditating on a cabana daybed facing the ocean" loading="lazy" decoding="async"></div>
+        <div class="offer-media"><img src="../assets/media/media_1f463f26d19af3f130704cdba0bc8f99028809d7e-750.webp" srcset="../assets/media/media_1f463f26d19af3f130704cdba0bc8f99028809d7e-480.webp 480w, ../assets/media/media_1f463f26d19af3f130704cdba0bc8f99028809d7e-750.webp 750w, ../assets/media/media_1f463f26d19af3f130704cdba0bc8f99028809d7e-1200.webp 1200w" sizes="(min-width: 1024px) 560px, 92vw" width="750" height="563" alt="A guest meditating on a cabana daybed facing the ocean" loading="lazy" decoding="async"></div>
         <div class="offer-body">
           <h2 class="offer-title" id="offer-h">Wellness Journey in Wailea</h2>
           <p class="offer-meta"><span class="num">3</span>-night minimum · until June 30, 2027</p>
@@ -507,7 +517,7 @@ body:has(#a-city-morning:target) .chip[href="#a-city-morning"]{background:var(--
   <footer class="site-footer" data-section="footer" data-intent="navigate" data-layout="grid" data-items="4">
     <div class="wrap">
       <div class="footer-top">
-        <div class="footer-brand"><img src="assets/logo.svg" width="220" height="102" alt="Four Seasons Hotels and Resorts" loading="lazy"></div>
+        <div class="footer-brand"><img src="../assets/logo.svg" width="220" height="102" alt="Four Seasons Hotels and Resorts" loading="lazy"></div>
         <nav class="footer-col" aria-labelledby="f-about">
           <h2 id="f-about">About</h2>
           <ul><li><a href="https://www.fourseasons.com/about_four_seasons/">About Us</a></li><li><a href="https://www.fourseasons.com/landing-pages/corporate/esg/">Four Seasons for Good</a></li><li><a href="https://www.fourseasons.com/leadwithcare/">Health and Safety</a></li><li><a href="https://careers.fourseasons.com">Careers</a></li><li><a href="https://www.fourseasons.com/contact-us/">Contact Us</a></li></ul>

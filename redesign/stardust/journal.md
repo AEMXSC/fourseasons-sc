@@ -69,3 +69,48 @@
 ## 2026-12-23 · prototype · display images (Concept A)
 - User: "strip it for display, keep originals, then commit and push". lib-A.mjs now writes credential-free display renditions (C2PA RIFF chunk removed, no re-encode; 30 files, 2.1 MB) to stardust/prototypes/assets/media and drops stale ones; JSON-LD keeps the original URLs. Recorded in direction.md as a 2026-12-23 amendment.
 - Lighthouse: maui mobile 98 (LCP 2.3 s), desktop 100; index mobile and desktop 100. Click checks, detector, mobile-first lint all pass on both pages.
+
+## render — remaining pages for A, B and C (2026-12-23)
+
+**Prompt:** "just do all the pages"
+
+**Approval.** Shape briefs and their new copy were auto-approved. The gates did not change. Recorded in direction.md under § 2026-12-23 · Remaining pages built hands-off for briefs and § Authorised copy: remaining pages. Committing and pushing still wait for the user.
+
+**A (Concierge).** Pages: maui-experiences (the Oceanfront Sunrise Yoga detail) and mobileapp (the app screen, labelled web version).
+- Generators: build-maui-experiences-A.mjs and build-mobileapp-A.mjs.
+- CTA pairs on Maui and Sunrise became one button plus a text link (anti-reference: one primary action per hero).
+- Eyebrows moved below headings or into meta lines.
+- Lighthouse on mobile 100 and 100.
+
+**B (Journeys).** All 4 pages, from lib-B.mjs and build-B.mjs.
+- The passion tag follows the title (named deviation from DESIGN.md's kicker; the craft floor bans eyebrows).
+- Lighthouse on mobile 99/99/100/99, desktop 100.
+
+**C (Arrival).** All 4 pages, from lib-C.mjs and build-C.mjs.
+- Design:
+  - Basalt ground, Saol, Sunrise keylines.
+  - Full-bleed chapters under scrims.
+  - Lava rock plates and booking panel.
+  - Maui told as the chapters Arrive / Shore / Table / Spa / Rest / Stay, with the film slot kept.
+- Arrival motion (IntersectionObserver and transforms) ships in the proposed file (named deviation). The new motion-C.mjs checks it, and it passes:
+  - nothing on screen is ever pre-hidden;
+  - every element rises in;
+  - the hero parallax moves;
+  - reduced motion and no JS are static and complete.
+- Fixed during render:
+  - The scrim was too light behind the hero copy.
+  - The `.wrap` padding was overridden.
+  - Grid auto margins shrink-wrapped the chapter bodies.
+  - Tracking was measured against `clamp()`.
+  - Off-ramp font sizes moved to tokens.
+  - The mobile hero pulled the 1800w rendition (247 KB). Capping phones at 1200w took mobile from 89/91 to 97/96.
+- Lighthouse on mobile 97/96/99/100, desktop 100.
+
+**Shared.**
+- lib-A.mjs gained 1800w display renditions for full-bleed media.
+- check-A.mjs now also probes C chapters that have no nested rows, and waits out the rise before probing.
+- Detector clean on all 12 pages (root design context pointed at each concept in turn). Breakpoint lint clean.
+
+**State.** maui-experiences and mobileapp are now prototyped; all 4 pages are prototyped, none approved.
+
+**Next.** Docs hub for B and C, then a review with the user before any commit.

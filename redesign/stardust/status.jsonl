@@ -21,3 +21,6 @@
 {"ts":"2026-12-23T05:35:40Z","skill":"stardust:prototype","phase":"plan","event":"end","detail":"maui-A shape brief written; awaiting confirmation (video decision open)"}
 {"ts":"2026-12-23T06:00:17Z","skill":"stardust:prototype","phase":"render","event":"end","detail":"maui variant A rendered; LH desktop 99, mobile 88 pending C2PA decision; all other gates pass"}
 {"ts":"2026-12-23T06:21:24Z","skill":"stardust:prototype","phase":"render","event":"end","detail":"display renditions without C2PA; maui LH mobile 98 / desktop 100; index 100s"}
+{"ts":"2026-12-23T06:58:54Z","skill":"stardust:prototype","phase":"render","event":"end","detail":"A maui-experiences + mobileapp rendered; gates pass; LH mobile 100/100"}
+{"ts":"2026-12-23T06:58:54Z","skill":"stardust:prototype","phase":"render","event":"end","detail":"B index, maui, maui-experiences, mobileapp rendered; gates pass; LH mobile 99/99/100/99, desktop 100"}
+{"ts":"2026-12-23T06:58:54Z","skill":"stardust:prototype","phase":"render","event":"end","detail":"C index, maui, maui-experiences, mobileapp rendered with arrival motion; gates + motion checks pass; LH mobile 97/96/99/100, desktop 100"}

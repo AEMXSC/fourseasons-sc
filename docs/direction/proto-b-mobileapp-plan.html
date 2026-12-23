@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four Seasons redesign · Page shape: mobileapp, Concept B (Journeys)</title><link rel="icon" href="../assets/favicon.png">
+<style>@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/18fbcb9a-96e4-4820-8f60-312aadce6d35.woff2) format("woff2");font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/08b57253-2e0d-4c12-9c57-107f6c67bc49.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/f350f87a-2ea2-408b-98bb-580827d1a634.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/2facc835-78c9-4456-b5dc-807374ccbaa4.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/b25db2e7-6a38-4599-9f7a-9672078d6278.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-Light.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-LightItalic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-300i.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-300.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Caslon Display";src:url(../assets/fonts/oss/LibreCaslonDisplay-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Caslon Text";src:url(../assets/fonts/oss/LibreCaslonText-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Caslon Text";src:url(../assets/fonts/oss/LibreCaslonText-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost";src:url(../assets/fonts/oss/Jost-var.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap}
+
+:root{--ink:#000;--linen:#fff;--pewter:#4d4d4d;--stone:#d8d8d8;--shale:#6b6b6b;--alt:#f5f5f5;
+--sans:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Monotype Garamond",Garamond,"Times New Roman",serif;--saol:"Saol Display",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;font:18px/1.55 var(--serif);letter-spacing:.3px;color:var(--ink);background:var(--linen)}
+main{max-width:1040px;margin:0 auto;padding:0 24px 96px}
+.mast{padding:64px 0 32px;border-bottom:1px solid var(--stone);margin-bottom:24px}
+.eyebrow{font:italic 300 22px var(--saol);color:var(--pewter);margin:0}
+h1,h2,h3,h4{font-family:var(--sans);text-transform:uppercase;font-weight:200;line-height:1.2}
+h1{font-size:clamp(26px,6vw,40px);letter-spacing:clamp(3px,1vw,6px);margin:.25em 0;overflow-wrap:anywhere}h2{font-size:24px;letter-spacing:4px;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--stone)}
+h3{font-size:15px;font-weight:700;letter-spacing:3px;margin:1.8em 0 .5em}h4{font-size:12px;font-weight:700;letter-spacing:3px}
+a{color:var(--ink)}p,li{max-width:75ch}li{margin:.25em 0}
+code{font:14px ui-monospace,Consolas,monospace;background:var(--alt);padding:1px 5px;overflow-wrap:anywhere}pre{background:var(--alt);padding:16px;overflow:auto}pre code{padding:0}
+blockquote{margin:1em 0;padding:4px 20px;border-left:2px solid var(--ink);color:var(--pewter);font-style:italic}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--stone)}
+th{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px}
+@media (width < 700px){table{display:block;overflow-x:auto}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:24px 0}
+.card{position:relative;border:1px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:20px;font-weight:200;letter-spacing:4px}.card p{margin:0;font-size:16px}
+.card a.go{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:3px;text-decoration:none;margin-top:auto;padding-top:12px}
+.card a.go::after{content:"";position:absolute;inset:0}.card:hover{background:var(--ink);color:#fff}.card:hover a{color:#fff}
+.meta{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:2px;color:var(--shale)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.links a{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;text-decoration:none;border:1px solid var(--ink);padding:10px 16px}
+.links a:hover{background:var(--ink);color:#fff}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;margin:16px 0}.sw div{font-size:14px}.sw i{display:block;height:72px;border:1px solid var(--stone);margin-bottom:6px}
+.spec{padding:14px 0;border-bottom:1px solid var(--stone)}.spec code{background:none;padding:0;color:var(--shale);font-size:12px}
+.notice{border:1px solid #000;background:#f5f5f5;padding:14px 18px;margin:0 0 24px;font-size:16px}.notice b{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;margin-right:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin:24px 0}.gallery figure{margin:0;position:relative}.gallery img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--stone);display:block}.gallery figcaption{font-size:14px;padding-top:8px}.gallery figcaption b{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;display:block}.gallery a::after{content:'';position:absolute;inset:0}.gallery i{display:inline-block;width:14px;height:14px;border:1px solid var(--stone);vertical-align:-2px;margin-right:3px}
+.cc{padding:0;gap:0}.cc .pv{min-height:250px}.cc-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}.pv{margin:0 0 8px;overflow:hidden}
+.note{font-size:15px !important;color:var(--pewter)}.card:hover .note{color:#fff}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--stone);font-size:14px;color:var(--pewter)}
+/*fs-nav:start*/
+.fs-nav{position:sticky;top:0;z-index:20;background:#000;color:#fff;font-family:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif}
+.fs-bar{display:flex;align-items:center;gap:8px 32px;flex-wrap:wrap;padding:14px 24px}
+.fs-home{color:#fff;text-decoration:none;font-weight:200;font-size:13px;letter-spacing:4px;text-transform:uppercase;white-space:nowrap}.fs-home span{color:#aaa}
+.fs-nav ol{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:0;padding:0}
+.fs-step{display:flex;align-items:baseline;gap:8px;color:#fff;text-decoration:none;font-weight:700;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;padding:8px 14px;border:1px solid transparent}
+.fs-step i{font-style:normal;font-weight:200;color:#aaa;letter-spacing:1px}
+.fs-step:hover{border-color:#fff}.fs-step.is-active{background:#fff;color:#000}.fs-step.is-active i{color:#4d4d4d}
+.fs-step.is-upcoming{color:#8a8a8a;cursor:default}.fs-step em{font:italic 300 13px "Saol Display",Georgia,serif;letter-spacing:0;text-transform:none}
+.fs-sub{display:flex;gap:4px 22px;overflow-x:auto;padding:10px 24px 12px;border-top:1px solid #2d2d2d;background:#111;scrollbar-width:none}
+.fs-sub a{color:#ccc;text-decoration:none;font-weight:700;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;white-space:nowrap;padding:3px 0;border-bottom:1px solid transparent}
+.fs-sub a:hover,.fs-sub a[aria-current]{color:#fff;border-bottom-color:#fff}
+.fs-nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.fs-pager{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:64px 0 0;padding-top:24px;border-top:1px solid #d8d8d8}
+.fs-pager a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#000;border:1px solid #000;padding:18px 22px;font:200 20px "Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+.fs-pager a small{font-weight:700;font-size:10px;letter-spacing:2.5px;color:#6b6b6b}.fs-pager .fs-next{text-align:right}
+.fs-pager a:hover{background:#000;color:#fff}.fs-pager a:hover small{color:#ccc}
+section[id]{scroll-margin-top:120px}
+@media (width < 700px){.fs-nav{position:static}.fs-bar{padding:12px 16px;gap:8px}.fs-step{padding:6px 8px;letter-spacing:1.5px}.fs-sub{padding:10px 16px}.fs-pager{grid-template-columns:1fr}.fs-pager .fs-next{text-align:left}}
+@media print{.fs-nav{position:static}.fs-pager{display:none}}
+/*fs-nav:end*/</style></head><body>
+<!--fs-nav:start--><header class="fs-nav"><div class="fs-bar"><a class="fs-home" href="../index.html">Four Seasons <span>· RFP redesign</span></a><nav aria-label="Project steps"><ol><li><a class="fs-step" href="../index.html"><i>01</i>Current state</a></li><li><a class="fs-step" href="baseline.html"><i>02</i>Baseline</a></li><li><a class="fs-step" href="market.html"><i>03</i>Market</a></li><li><a class="fs-step" href="index.html"><i>04</i>Direction</a></li><li><a class="fs-step" href="concept-a.html"><i>05</i>Concepts</a></li><li><a class="fs-step is-active" href="prototypes.html" aria-current="true"><i>06</i>Prototypes</a></li></ol></nav></div><nav class="fs-sub" aria-label="Prototypes"><a href="prototypes.html">Overview</a><a href="proto-a-index-plan.html">A · Home plan</a><a href="proto-a-maui-plan.html">A · Maui plan</a><a href="proto-a-maui-experiences-plan.html">A · Sunrise Yoga plan</a><a href="proto-a-mobileapp-plan.html">A · App plan</a><a href="proto-b-index-plan.html">B · Home plan</a><a href="proto-b-maui-plan.html">B · Maui plan</a><a href="proto-b-maui-experiences-plan.html">B · Sunrise Yoga plan</a><a href="proto-b-mobileapp-plan.html" aria-current="page">B · App plan</a><a href="proto-c-index-plan.html">C · Home plan</a><a href="proto-c-maui-plan.html">C · Maui plan</a><a href="proto-c-maui-experiences-plan.html">C · Sunrise Yoga plan</a><a href="proto-c-mobileapp-plan.html">C · App plan</a></nav></header><!--fs-nav:end-->
+<main><header class="mast"><p class="eyebrow">Page plan (shape brief) · auto-approved December 23, 2026 (“just do all the pages”); quality gates unchanged</p><h1>Page shape: mobileapp, Concept B (Journeys)</h1></header>
+<p><strong>Thesis on this page:</strong> The app as a day planner grouped by passion, with the same colours as the site. It is built from the same records.</p>
+<h2>Sections</h2>
+<ol>
+<li><strong>header:</strong> app bar with the logo and &quot;Four Seasons app · web version&quot;.</li>
+<li><strong>stay</strong> (H1 property name): &quot;Sample stay&quot;, and the offer with a Sea glass rule.</li>
+<li><strong>day-planner</strong> (H2 &quot;Your days&quot;): passion chips, then one colour-ruled group per category with experience rows (title, schedule, duration, team).</li>
+<li><strong>chat</strong> (H2 &quot;Chat with the Maui team&quot;): the captured line &quot;We&#39;ll be there to help in every moment.&quot; and a composer.</li>
+<li><strong>tab-bar:</strong> Stay · Days · Chat.</li>
+</ol>
+<h2>System rules applied</h2>
+<ul>
+<li>Colour means passion. A passion colour marks only its own passion: panel, rule, chip and tag.</li>
+<li><strong>Deviation from DESIGN.md:</strong> the passion name is set as a tag <em>after</em> the title, not as a kicker above it. The impeccable craft floor bans eyebrows above headings; the colour wayfinding is kept.</li>
+<li>Square corners on panels, cards and photographs, 6px on buttons and inputs. Caslon Display for cover lines, Caslon Text for titles, Jost in capitals for UI only.</li>
+<li>Booking is one tap away (header Check rates). The chat hand-off can be reached from every discovery group.</li>
+<li>Prices appear only from records. The records carry none, so none are shown.</li>
+</ul>
+<h2>New copy (auto-approved; recorded in direction.md)</h2>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Copy</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>H2</td>
+<td>&quot;Your days&quot;</td>
+</tr>
+<tr>
+<td>Tabs</td>
+<td>&quot;Stay&quot; · &quot;Days&quot; · &quot;Chat&quot;</td>
+</tr>
+<tr>
+<td>Composer</td>
+<td>&quot;Message the Maui team&quot; · &quot;Send&quot;</td>
+</tr>
+</tbody></table>
+<h2>Unsourced content</h2>
+<p>(none)</p>
+<pre><code class="language-yaml">_provenance:
+  approval: auto (&quot;just do all the pages&quot;)
+  signatureElements: []
+  compositionDelta_vs_A: [&quot;passion-grouped planner vs A&#39;s stay-then-chat&quot;]
+  compositionDelta_vs_C: [&quot;vs C&#39;s dark arrival screen&quot;]
+  unsourcedContent: []
+</code></pre>
+
+<!--fs-pager:start--><nav class="fs-pager" aria-label="Previous and next"><a class="fs-prev" href="proto-b-maui-experiences-plan.html"><small>← Previous · 06 Prototypes</small>B · Sunrise Yoga plan</a><a class="fs-next" href="proto-c-index-plan.html"><small>Next → · 06 Prototypes</small>C · Home plan</a></nav><!--fs-pager:end-->
+<footer>Generated from <code>redesign/stardust/</code> on branch <code>redesign-stardust</code> of AEMXSC/fourseasons-sc · Stardust 1.1.5 · 2026-12-23. Demo material for the Four Seasons CMS RFP; not a live Four Seasons property.</footer>
+</main></body></html>

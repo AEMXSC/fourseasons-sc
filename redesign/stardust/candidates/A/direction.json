@@ -95,6 +95,30 @@
         "Sunrise Yoga card links to the detail prototype once maui-experiences is rendered",
         "EDS build: same display renditions (the media service keeps the ~300KB C2PA chunk at every width)"
       ]
+    },
+    "maui-experiences": {
+      "path": "stardust/prototypes/maui-experiences-A-proposed.html",
+      "shape": "stardust/prototypes/maui-experiences-A-shape.md",
+      "generator": "stardust/.work/prototype/build-maui-experiences-A.mjs + lib-A.mjs",
+      "lighthouse": {
+        "mobile": "100/100/100/100 (agentic 100), LCP 0.8s, CLS 0",
+        "desktop": "100/100/100/100, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "approval": "auto (\"just do all the pages\", 2026-12-23); gates unchanged",
+      "renders": "Oceanfront Sunrise Yoga detail"
+    },
+    "mobileapp": {
+      "path": "stardust/prototypes/mobileapp-A-proposed.html",
+      "shape": "stardust/prototypes/mobileapp-A-shape.md",
+      "generator": "stardust/.work/prototype/build-mobileapp-A.mjs + lib-A.mjs",
+      "lighthouse": {
+        "mobile": "100/100/100/100 (agentic 100), LCP 1.7s, CLS 0",
+        "desktop": "100/100/100/100, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "approval": "auto (\"just do all the pages\", 2026-12-23); gates unchanged",
+      "renders": "app companion screen, labelled web version"
     }
   }
 }

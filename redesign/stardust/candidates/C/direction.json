@@ -44,5 +44,76 @@
       "mutability": "movable"
     }
   ],
-  "capOverrides": []
+  "capOverrides": [],
+  "prototypes": {
+    "index": {
+      "path": "stardust/prototypes/index-C-proposed.html",
+      "shape": "stardust/prototypes/index-C-shape.md",
+      "generator": "stardust/.work/prototype/build-C.mjs + lib-C.mjs + lib-A.mjs data helpers",
+      "lighthouse": {
+        "mobile": "97/100/100/100 (agentic 100), LCP 2.6s, CLS 0",
+        "desktop": "100/100/100/100, LCP 0.7s, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "approval": "auto (\"just do all the pages\", 2026-12-23); gates unchanged",
+      "motion": {
+        "register": "arrival",
+        "in": "proposed file (named deviation: no separate -cinematic.html)",
+        "check": "stardust/.work/prototype/motion-C.mjs: on-screen never pre-hidden, all rise in, hero parallax, reduced motion and no-JS static (390, 1440)"
+      }
+    },
+    "maui": {
+      "path": "stardust/prototypes/maui-C-proposed.html",
+      "shape": "stardust/prototypes/maui-C-shape.md",
+      "generator": "stardust/.work/prototype/build-C.mjs + lib-C.mjs + lib-A.mjs data helpers",
+      "lighthouse": {
+        "mobile": "96/100/100/100 (agentic 100), LCP 2.7s, CLS 0",
+        "desktop": "100/100/100/100, LCP 0.7s, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "approval": "auto (\"just do all the pages\", 2026-12-23); gates unchanged",
+      "motion": {
+        "register": "arrival",
+        "in": "proposed file (named deviation: no separate -cinematic.html)",
+        "check": "stardust/.work/prototype/motion-C.mjs: on-screen never pre-hidden, all rise in, hero parallax, reduced motion and no-JS static (390, 1440)"
+      },
+      "signatureElements": [
+        {
+          "kind": "hero video",
+          "mechanism": "film slot bound to /properties/maui#video with visible pause control and idle load; field absent, record image shown"
+        }
+      ]
+    },
+    "maui-experiences": {
+      "path": "stardust/prototypes/maui-experiences-C-proposed.html",
+      "shape": "stardust/prototypes/maui-experiences-C-shape.md",
+      "generator": "stardust/.work/prototype/build-C.mjs + lib-C.mjs + lib-A.mjs data helpers",
+      "lighthouse": {
+        "mobile": "99/100/100/100 (agentic 100), LCP 2.0s, CLS 0",
+        "desktop": "100/100/100/100, LCP 0.5s, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "approval": "auto (\"just do all the pages\", 2026-12-23); gates unchanged",
+      "motion": {
+        "register": "arrival",
+        "in": "proposed file (named deviation: no separate -cinematic.html)",
+        "check": "stardust/.work/prototype/motion-C.mjs: on-screen never pre-hidden, all rise in, hero parallax, reduced motion and no-JS static (390, 1440)"
+      }
+    },
+    "mobileapp": {
+      "path": "stardust/prototypes/mobileapp-C-proposed.html",
+      "shape": "stardust/prototypes/mobileapp-C-shape.md",
+      "generator": "stardust/.work/prototype/build-C.mjs + lib-C.mjs + lib-A.mjs data helpers",
+      "lighthouse": {
+        "mobile": "100/100/100/100 (agentic 100), LCP 1.7s, CLS 0",
+        "desktop": "100/100/100/100, LCP 0.4s, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "approval": "auto (\"just do all the pages\", 2026-12-23); gates unchanged",
+      "motion": {
+        "register": null,
+        "reason": "app screen stays still"
+      }
+    }
+  }
 }

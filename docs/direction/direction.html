@@ -193,7 +193,25 @@ section[id]{scroll-margin-top:120px}
 </ul>
 <h2>Named deviation</h2>
 <ul>
-<li><strong>Record-generated prototypes (2026-12-22).</strong> Prototype HTML for Concept A is produced by a generator (stardust/.work/prototype/build-index-A.mjs) that reads the SC records and writes the page and its markdown alternate, under impeccable new-work. Reason: the demo&#39;s hero moment is an SC Studio edit (Sunrise Yoga 60→90 min) showing on every surface; a generator re-renders on --live without hand edits. Craft decisions live in the generator&#39;s CSS and markup; contract gates run on its output. Since the Maui page (2026-12-22) the shared parts (records, cards, hand-off, offer, header, footer, base CSS) live in stardust/.work/prototype/lib-A.mjs, with one generator per page (build-index-A.mjs, build-maui-A.mjs).</li>
+<li><p><strong>Record-generated prototypes (2026-12-22).</strong> Prototype HTML for Concept A is produced by a generator (stardust/.work/prototype/build-index-A.mjs) that reads the SC records and writes the page and its markdown alternate, under impeccable new-work. Reason: the demo&#39;s hero moment is an SC Studio edit (Sunrise Yoga 60→90 min) showing on every surface; a generator re-renders on --live without hand edits. Craft decisions live in the generator&#39;s CSS and markup; contract gates run on its output. Since the Maui page (2026-12-22) the shared parts (records, cards, hand-off, offer, header, footer, base CSS) live in stardust/.work/prototype/lib-A.mjs, with one generator per page (build-index-A.mjs, build-maui-A.mjs, build-maui-experiences-A.mjs, build-mobileapp-A.mjs).</p>
+</li>
+<li><p><strong>Concept B and C generators (2026-12-23).</strong> Each concept has a design layer and one generator for all four of its pages:</p>
+<ul>
+<li>B: lib-B.mjs with build-B.mjs.</li>
+<li>C: lib-C.mjs with build-C.mjs.</li>
+<li>Both reuse the concept-neutral data helpers in lib-A.mjs: records, display images, JSON-LD and the head/write shell.</li>
+</ul>
+<p>The gates run on their output, as for A.</p>
+</li>
+<li><p><strong>B passion tag after the title (2026-12-23).</strong> DESIGN.md B sets the passion name as a kicker above titles. The impeccable craft floor bans eyebrows above headings, so the tag follows the title. The colour wayfinding is unchanged.</p>
+</li>
+<li><p><strong>C motion in the proposed file (2026-12-23).</strong> The arrival register ships inside <code>&lt;slug&gt;-C-proposed.html</code>; there is no separate <code>-cinematic.html</code>. The runtime is the one DESIGN.md C names (IntersectionObserver plus CSS transforms, no Lenis):</p>
+<ul>
+<li>Below-fold <code>[data-anim]</code> elements only get the pre-state from JS, so first paint and no-JS show everything.</li>
+<li>Reduced motion and Save-Data exit early.</li>
+</ul>
+<p>Checked by stardust/.work/prototype/motion-C.mjs (Phase 2.8 stand-in). The C app screen carries no motion.</p>
+</li>
 </ul>
 <p>Unchanged: three UX theses on a reimagined IA, with no same-IA variant (see History).</p>
 <h2>Command sequence (proposed)</h2>
@@ -232,6 +250,47 @@ section[id]{scroll-margin-top:120px}
 <li>Amenities H2: &quot;At the resort&quot;</li>
 <li>Chips: the experience records&#39; <code>category</code> values, capitalised (&quot;Wellness&quot;, &quot;Adventure&quot;)</li>
 <li>Sub-nav &quot;Resort Overview&quot; shortened to &quot;Overview&quot;; captured story headings in sentence case (&quot;Dining at its finest&quot;, &quot;Connect with the rich Hawaiian culture&quot;)</li>
+</ul>
+<h3>2026-12-23 · Remaining pages built hands-off for briefs</h3>
+<blockquote>
+<p>&quot;just do all the pages&quot;</p>
+</blockquote>
+<p><strong>What this approves:</strong> every remaining shape brief (A maui-experiences and mobileapp; B ×4; C ×4) and the new copy each brief lists below.</p>
+<p><strong>What it does not change:</strong> the quality gates. Every page still passes:</p>
+<ul>
+<li>the whole-card click check;</li>
+<li>the detector;</li>
+<li>the breakpoint lint;</li>
+<li>Lighthouse ≥ 95 on mobile;</li>
+<li>on C only, the motion, reduced-motion and no-JS checks.</li>
+</ul>
+<p><strong>Not covered:</strong> committing and pushing still wait for the user.</p>
+<h3>Authorised copy: remaining pages (auto-approved 2026-12-23, &quot;just do all the pages&quot;)</h3>
+<ul>
+<li><strong>A maui-experiences:</strong><ul>
+<li>Fact labels &quot;Duration&quot;, &quot;When&quot; and &quot;Hosted by&quot;.</li>
+<li>Prompt placeholder &quot;Can beginners join?&quot;.</li>
+</ul>
+</li>
+<li><strong>A mobileapp:</strong><ul>
+<li>&quot;Four Seasons app · web version&quot; and &quot;Sample stay&quot;.</li>
+<li>H2s &quot;Your mornings&quot; and &quot;Personalize your stay&quot;.</li>
+<li>Tabs Stay · Mornings · Chat.</li>
+<li>Composer &quot;Message the Maui team&quot; with &quot;Send&quot;.</li>
+</ul>
+</li>
+<li><strong>B:</strong><ul>
+<li>H2s &quot;Destinations&quot;, &quot;Rooms and dining&quot; and &quot;Your days&quot;.</li>
+<li>Header nav: the passion names (DESIGN.md).</li>
+<li>Fact labels plus &quot;Where&quot;.</li>
+<li>Tabs Stay · Days · Chat.</li>
+</ul>
+</li>
+<li><strong>C:</strong><ul>
+<li>Chapter nav &quot;Arrive&quot;, &quot;Shore&quot;, &quot;Table&quot;, &quot;Spa&quot;, &quot;Rest&quot;, &quot;Stay&quot; (candidates/C/design/DESIGN.md).</li>
+<li>Otherwise only captured strings, records and the copy approved above.</li>
+</ul>
+</li>
 </ul>
 <hr>
 <h1>History</h1>
