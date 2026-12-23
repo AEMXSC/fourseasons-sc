@@ -11,14 +11,11 @@
 :root{--ink:#000;--linen:#fff;--pewter:#4d4d4d;--stone:#d8d8d8;--shale:#6b6b6b;--alt:#f5f5f5;
 --sans:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Monotype Garamond",Garamond,"Times New Roman",serif;--saol:"Saol Display",Georgia,serif}
 *{box-sizing:border-box}body{margin:0;font:18px/1.55 var(--serif);letter-spacing:.3px;color:var(--ink);background:var(--linen)}
-nav.top{position:sticky;top:0;z-index:9;background:var(--ink);display:flex;flex-wrap:wrap;gap:4px 6px;padding:12px 24px;font:700 11px/1.6 var(--sans);text-transform:uppercase;letter-spacing:2px}
-nav.top b{color:#fff;margin-right:14px;font-weight:200;letter-spacing:3px}nav.top a{color:#fff;text-decoration:none;padding:3px 10px;border:1px solid transparent}
-nav.top a:hover,nav.top a[aria-current]{border-color:#fff}
 main{max-width:1040px;margin:0 auto;padding:0 24px 96px}
 .mast{padding:64px 0 32px;border-bottom:1px solid var(--stone);margin-bottom:24px}
 .eyebrow{font:italic 300 22px var(--saol);color:var(--pewter);margin:0}
 h1,h2,h3,h4{font-family:var(--sans);text-transform:uppercase;font-weight:200;line-height:1.2}
-h1{font-size:40px;letter-spacing:6px;margin:.25em 0}h2{font-size:24px;letter-spacing:4px;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--stone)}
+h1{font-size:clamp(26px,6vw,40px);letter-spacing:clamp(3px,1vw,6px);margin:.25em 0;overflow-wrap:anywhere}h2{font-size:24px;letter-spacing:4px;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--stone)}
 h3{font-size:15px;font-weight:700;letter-spacing:3px;margin:1.8em 0 .5em}h4{font-size:12px;font-weight:700;letter-spacing:3px}
 a{color:var(--ink)}p,li{max-width:75ch}li{margin:.25em 0}
 code{font:14px ui-monospace,Consolas,monospace;background:var(--alt);padding:1px 5px}pre{background:var(--alt);padding:16px;overflow:auto}pre code{padding:0}
@@ -37,8 +34,28 @@ th{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px}
 .spec{padding:14px 0;border-bottom:1px solid var(--stone)}.spec code{background:none;padding:0;color:var(--shale);font-size:12px}
 .note{font-size:15px !important;color:var(--pewter)}.card:hover .note{color:#fff}
 footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--stone);font-size:14px;color:var(--pewter)}
-@media print{nav.top{position:static}}</style></head><body>
-<nav class="top" aria-label="Direction pages"><b>Four Seasons · Redesign direction</b><a href="index.html">Overview</a><a href="direction.html" aria-current="page">Direction</a><a href="improvements.html">Improvements</a><a href="concept-a.html">A · Concierge</a><a href="concept-b.html">B · Journeys</a><a href="concept-c.html">C · Arrival</a><a href="product.html">Product</a><a href="baseline.html">Baseline</a><a href="../index.html">Brand review</a></nav>
+/*fs-nav:start*/
+.fs-nav{position:sticky;top:0;z-index:20;background:#000;color:#fff;font-family:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif}
+.fs-bar{display:flex;align-items:center;gap:8px 32px;flex-wrap:wrap;padding:14px 24px}
+.fs-home{color:#fff;text-decoration:none;font-weight:200;font-size:13px;letter-spacing:4px;text-transform:uppercase;white-space:nowrap}.fs-home span{color:#aaa}
+.fs-nav ol{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:0;padding:0}
+.fs-step{display:flex;align-items:baseline;gap:8px;color:#fff;text-decoration:none;font-weight:700;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;padding:8px 14px;border:1px solid transparent}
+.fs-step i{font-style:normal;font-weight:200;color:#aaa;letter-spacing:1px}
+.fs-step:hover{border-color:#fff}.fs-step.is-active{background:#fff;color:#000}.fs-step.is-active i{color:#4d4d4d}
+.fs-step.is-upcoming{color:#8a8a8a;cursor:default}.fs-step em{font:italic 300 13px "Saol Display",Georgia,serif;letter-spacing:0;text-transform:none}
+.fs-sub{display:flex;gap:4px 22px;overflow-x:auto;padding:10px 24px 12px;border-top:1px solid #2d2d2d;background:#111;scrollbar-width:none}
+.fs-sub a{color:#ccc;text-decoration:none;font-weight:700;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;white-space:nowrap;padding:3px 0;border-bottom:1px solid transparent}
+.fs-sub a:hover,.fs-sub a[aria-current]{color:#fff;border-bottom-color:#fff}
+.fs-nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.fs-pager{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:64px 0 0;padding-top:24px;border-top:1px solid #d8d8d8}
+.fs-pager a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#000;border:1px solid #000;padding:18px 22px;font:200 20px "Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+.fs-pager a small{font-weight:700;font-size:10px;letter-spacing:2.5px;color:#6b6b6b}.fs-pager .fs-next{text-align:right}
+.fs-pager a:hover{background:#000;color:#fff}.fs-pager a:hover small{color:#ccc}
+section[id]{scroll-margin-top:120px}
+@media (width < 700px){.fs-nav{position:static}.fs-bar{padding:12px 16px;gap:8px}.fs-step{padding:6px 8px;letter-spacing:1.5px}.fs-sub{padding:10px 16px}.fs-pager{grid-template-columns:1fr}.fs-pager .fs-next{text-align:left}}
+@media print{.fs-nav{position:static}.fs-pager{display:none}}
+/*fs-nav:end*/</style></head><body>
+<!--fs-nav:start--><header class="fs-nav"><div class="fs-bar"><a class="fs-home" href="../index.html">Four Seasons <span>· RFP redesign</span></a><nav aria-label="Project steps"><ol><li><a class="fs-step" href="../index.html"><i>01</i>Current state</a></li><li><a class="fs-step" href="baseline.html"><i>02</i>Baseline</a></li><li><a class="fs-step is-active" href="index.html" aria-current="true"><i>03</i>Direction</a></li><li><a class="fs-step" href="concept-a.html"><i>04</i>Concepts</a></li><li><span class="fs-step is-upcoming" aria-disabled="true"><i>05</i>Prototypes<em>next</em></span></li></ol></nav></div><nav class="fs-sub" aria-label="Direction"><a href="index.html">Overview</a><a href="direction.html" aria-current="page">Full direction</a><a href="improvements.html">Improvements</a><a href="product.html">Product</a></nav></header><!--fs-nav:end-->
 <main><header class="mast"><p class="eyebrow">Active direction · December 22, 2026</p><h1>Three concepts on one content model: Concierge, Journeys, Arrival</h1></header>
 <div class="links"><a href="data/direction.json">direction.json</a><a href="improvements.html">Improvements floor</a></div><h2>Phrase</h2>
 <blockquote>
@@ -208,5 +225,6 @@ footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--stone);font-s
 </ul>
 <p>Evidence only, not prototyped: <code>oahu</code>, <code>paris</code>, <code>maui-dining</code>, <code>maui-spa</code>.</p>
 
+<!--fs-pager:start--><nav class="fs-pager" aria-label="Previous and next"><a class="fs-prev" href="index.html"><small>← Previous · 03 Direction</small>Overview</a><a class="fs-next" href="improvements.html"><small>Next → · 03 Direction</small>Improvements</a></nav><!--fs-pager:end-->
 <footer>Generated from <code>redesign/stardust/</code> on branch <code>redesign-stardust</code> of AEMXSC/fourseasons-sc · Stardust 1.1.5 · 2026-12-23. Demo material for the Four Seasons CMS RFP; not a live Four Seasons property.</footer>
 </main></body></html>
