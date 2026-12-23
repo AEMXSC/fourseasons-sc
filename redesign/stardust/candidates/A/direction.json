@@ -65,9 +65,35 @@
       },
       "finishReview": "inline (no subagent); fix → ship (card-title wrap)",
       "openNotes": [
-        "record images carry ~240KB embedded metadata each (image-delivery insight ~1MB); strip on upload for the EDS build",
+        "display images are the record renditions with the C2PA chunk removed (assets/media, bytes otherwise unchanged); JSON-LD links the originals, which keep Content Credentials (user decision 2026-12-23). The EDS build needs the same display step",
         "offer CTA renders the record label \"Check Rates\" verbatim; header uses sentence-case \"Check rates\"",
         "Chat with the team links to /mobileapp/ until the Brand Concierge embed"
+      ]
+    },
+    "maui": {
+      "path": "stardust/prototypes/maui-A-proposed.html",
+      "shape": "stardust/prototypes/maui-A-shape.md",
+      "generator": "stardust/.work/prototype/build-maui-A.mjs + lib-A.mjs",
+      "lighthouse": {
+        "mobile": "98/100/100/100 (agentic 100), LCP 2.3s, CLS 0 (credential-free display renditions)",
+        "desktop": "100/100/100/100 (agentic 100), LCP 0.5s, CLS 0"
+      },
+      "finishReview": "inline (no subagent); ship",
+      "signatureElements": [
+        {
+          "kind": "hero video",
+          "mechanism": "<video> slot bound to /properties/maui#video; field absent, record image shown",
+          "tested": "temporary clip: autoplay, pause toggle, reduced-motion still all pass; record restored"
+        }
+      ],
+      "deviationsFromBrief": [
+        "Check rates uses the captured booker URL (locationId=OGG516); the record bookingUrl is the property page itself",
+        "people section has no heading: none was captured, and none was invented",
+        "story list is 3 columns at >=1024px instead of one 65ch column (the single column left most of the desktop width empty)"
+      ],
+      "openNotes": [
+        "Sunrise Yoga card links to the detail prototype once maui-experiences is rendered",
+        "EDS build: same display renditions (the media service keeps the ~300KB C2PA chunk at every width)"
       ]
     }
   }

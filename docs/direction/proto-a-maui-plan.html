@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four Seasons redesign · Page shape: Maui, Concept A (Concierge)</title><link rel="icon" href="../assets/favicon.png">
+<style>@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/18fbcb9a-96e4-4820-8f60-312aadce6d35.woff2) format("woff2");font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/08b57253-2e0d-4c12-9c57-107f6c67bc49.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/f350f87a-2ea2-408b-98bb-580827d1a634.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/2facc835-78c9-4456-b5dc-807374ccbaa4.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/b25db2e7-6a38-4599-9f7a-9672078d6278.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-Light.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-LightItalic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-300i.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-300.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Caslon Display";src:url(../assets/fonts/oss/LibreCaslonDisplay-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Caslon Text";src:url(../assets/fonts/oss/LibreCaslonText-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Caslon Text";src:url(../assets/fonts/oss/LibreCaslonText-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost";src:url(../assets/fonts/oss/Jost-var.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap}
+
+:root{--ink:#000;--linen:#fff;--pewter:#4d4d4d;--stone:#d8d8d8;--shale:#6b6b6b;--alt:#f5f5f5;
+--sans:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Monotype Garamond",Garamond,"Times New Roman",serif;--saol:"Saol Display",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;font:18px/1.55 var(--serif);letter-spacing:.3px;color:var(--ink);background:var(--linen)}
+main{max-width:1040px;margin:0 auto;padding:0 24px 96px}
+.mast{padding:64px 0 32px;border-bottom:1px solid var(--stone);margin-bottom:24px}
+.eyebrow{font:italic 300 22px var(--saol);color:var(--pewter);margin:0}
+h1,h2,h3,h4{font-family:var(--sans);text-transform:uppercase;font-weight:200;line-height:1.2}
+h1{font-size:clamp(26px,6vw,40px);letter-spacing:clamp(3px,1vw,6px);margin:.25em 0;overflow-wrap:anywhere}h2{font-size:24px;letter-spacing:4px;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--stone)}
+h3{font-size:15px;font-weight:700;letter-spacing:3px;margin:1.8em 0 .5em}h4{font-size:12px;font-weight:700;letter-spacing:3px}
+a{color:var(--ink)}p,li{max-width:75ch}li{margin:.25em 0}
+code{font:14px ui-monospace,Consolas,monospace;background:var(--alt);padding:1px 5px;overflow-wrap:anywhere}pre{background:var(--alt);padding:16px;overflow:auto}pre code{padding:0}
+blockquote{margin:1em 0;padding:4px 20px;border-left:2px solid var(--ink);color:var(--pewter);font-style:italic}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--stone)}
+th{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px}
+@media (width < 700px){table{display:block;overflow-x:auto}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:24px 0}
+.card{position:relative;border:1px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:20px;font-weight:200;letter-spacing:4px}.card p{margin:0;font-size:16px}
+.card a.go{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:3px;text-decoration:none;margin-top:auto;padding-top:12px}
+.card a.go::after{content:"";position:absolute;inset:0}.card:hover{background:var(--ink);color:#fff}.card:hover a{color:#fff}
+.meta{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:2px;color:var(--shale)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.links a{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;text-decoration:none;border:1px solid var(--ink);padding:10px 16px}
+.links a:hover{background:var(--ink);color:#fff}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;margin:16px 0}.sw div{font-size:14px}.sw i{display:block;height:72px;border:1px solid var(--stone);margin-bottom:6px}
+.spec{padding:14px 0;border-bottom:1px solid var(--stone)}.spec code{background:none;padding:0;color:var(--shale);font-size:12px}
+.notice{border:1px solid #000;background:#f5f5f5;padding:14px 18px;margin:0 0 24px;font-size:16px}.notice b{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;margin-right:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin:24px 0}.gallery figure{margin:0;position:relative}.gallery img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--stone);display:block}.gallery figcaption{font-size:14px;padding-top:8px}.gallery figcaption b{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;display:block}.gallery a::after{content:'';position:absolute;inset:0}.gallery i{display:inline-block;width:14px;height:14px;border:1px solid var(--stone);vertical-align:-2px;margin-right:3px}
+.cc{padding:0;gap:0}.cc .pv{min-height:250px}.cc-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}.pv{margin:0 0 8px;overflow:hidden}
+.note{font-size:15px !important;color:var(--pewter)}.card:hover .note{color:#fff}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--stone);font-size:14px;color:var(--pewter)}
+/*fs-nav:start*/
+.fs-nav{position:sticky;top:0;z-index:20;background:#000;color:#fff;font-family:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif}
+.fs-bar{display:flex;align-items:center;gap:8px 32px;flex-wrap:wrap;padding:14px 24px}
+.fs-home{color:#fff;text-decoration:none;font-weight:200;font-size:13px;letter-spacing:4px;text-transform:uppercase;white-space:nowrap}.fs-home span{color:#aaa}
+.fs-nav ol{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:0;padding:0}
+.fs-step{display:flex;align-items:baseline;gap:8px;color:#fff;text-decoration:none;font-weight:700;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;padding:8px 14px;border:1px solid transparent}
+.fs-step i{font-style:normal;font-weight:200;color:#aaa;letter-spacing:1px}
+.fs-step:hover{border-color:#fff}.fs-step.is-active{background:#fff;color:#000}.fs-step.is-active i{color:#4d4d4d}
+.fs-step.is-upcoming{color:#8a8a8a;cursor:default}.fs-step em{font:italic 300 13px "Saol Display",Georgia,serif;letter-spacing:0;text-transform:none}
+.fs-sub{display:flex;gap:4px 22px;overflow-x:auto;padding:10px 24px 12px;border-top:1px solid #2d2d2d;background:#111;scrollbar-width:none}
+.fs-sub a{color:#ccc;text-decoration:none;font-weight:700;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;white-space:nowrap;padding:3px 0;border-bottom:1px solid transparent}
+.fs-sub a:hover,.fs-sub a[aria-current]{color:#fff;border-bottom-color:#fff}
+.fs-nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.fs-pager{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:64px 0 0;padding-top:24px;border-top:1px solid #d8d8d8}
+.fs-pager a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#000;border:1px solid #000;padding:18px 22px;font:200 20px "Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+.fs-pager a small{font-weight:700;font-size:10px;letter-spacing:2.5px;color:#6b6b6b}.fs-pager .fs-next{text-align:right}
+.fs-pager a:hover{background:#000;color:#fff}.fs-pager a:hover small{color:#ccc}
+section[id]{scroll-margin-top:120px}
+@media (width < 700px){.fs-nav{position:static}.fs-bar{padding:12px 16px;gap:8px}.fs-step{padding:6px 8px;letter-spacing:1.5px}.fs-sub{padding:10px 16px}.fs-pager{grid-template-columns:1fr}.fs-pager .fs-next{text-align:left}}
+@media print{.fs-nav{position:static}.fs-pager{display:none}}
+/*fs-nav:end*/</style></head><body>
+<!--fs-nav:start--><header class="fs-nav"><div class="fs-bar"><a class="fs-home" href="../index.html">Four Seasons <span>· RFP redesign</span></a><nav aria-label="Project steps"><ol><li><a class="fs-step" href="../index.html"><i>01</i>Current state</a></li><li><a class="fs-step" href="baseline.html"><i>02</i>Baseline</a></li><li><a class="fs-step" href="market.html"><i>03</i>Market</a></li><li><a class="fs-step" href="index.html"><i>04</i>Direction</a></li><li><a class="fs-step" href="concept-a.html"><i>05</i>Concepts</a></li><li><a class="fs-step is-active" href="prototypes.html" aria-current="true"><i>06</i>Prototypes</a></li></ol></nav></div><nav class="fs-sub" aria-label="Prototypes"><a href="prototypes.html">Overview</a><a href="proto-a-index-plan.html">A · Home plan</a><a href="proto-a-maui-plan.html" aria-current="page">A · Maui plan</a></nav></header><!--fs-nav:end-->
+<main><header class="mast"><p class="eyebrow">Page plan (shape brief) · approved December 22, 2026, with the photo default</p><h1>Page shape: Maui, Concept A (Concierge)</h1></header>
+<p><strong>Thesis on this page:</strong> the property page is a conversation with one hotel. You see the place, ask Maui, and Maui&#39;s own teams answer. Booking stays in the first screen.</p>
+<p><strong>Canon from the homepage (unchanged):</strong> the header, footer, answer card, team hand-off, offer block, tokens and type. This page adds a property header, a property sub-nav, a facts list and one quote.</p>
+<h2>Sections (in render order)</h2>
+<ol>
+<li><strong>header</strong> (canon). The breadcrumb &quot;Four Seasons / Maui&quot; sits under it.</li>
+<li><strong>property-nav</strong> (captured sub-nav as plain text links, improvement 2; it replaces the translucent hero tile rail):<ul>
+<li>Links: Overview · Accommodations · Dining · Spa · Offers · Location.</li>
+<li>It is a row that scrolls natively on mobile, with no arrows.</li>
+</ul>
+</li>
+<li><strong>property-hero</strong> (H1, from the record):<ul>
+<li><strong>Text column:</strong><ul>
+<li>The record <code>name</code> in Spectral Light 64px.</li>
+<li><code>city · country</code> in Hanken.</li>
+<li>The record <code>summary</code> in the concierge&#39;s italic voice.</li>
+<li><strong>Check rates</strong> (Ocean, the record&#39;s <code>bookingUrl</code>) and <strong>Chat with the Maui team</strong> (secondary).</li>
+</ul>
+</li>
+<li><strong>Media column:</strong> the property film frame, a 16:10 frame with 12px radius beside the text on desktop and under it on mobile.<ul>
+<li>Shows the record image as a still (see the open decision on video).</li>
+<li>The only eager image on the page.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>ask-maui</strong> (scoped prompt, H2 &quot;Ask about Maui&quot;):<ul>
+<li>Smaller than the homepage question (44px).</li>
+<li>Same Foam prompt and Ask button.</li>
+<li>Chips from the record <code>category</code> values: <strong>Wellness</strong> and <strong>Adventure</strong>.</li>
+</ul>
+</li>
+<li><strong>answers</strong> (CSS-only switching, as on the homepage):<ul>
+<li><strong>Default &quot;Discover Maui&quot;</strong> (captured H2): all three Maui experience cards, then a hand-off naming each card&#39;s team.</li>
+<li><strong>&quot;Wellness&quot;</strong>: Sunrise Yoga and Lomi Lomi, then the Maui wellness team.</li>
+<li><strong>&quot;Adventure&quot;</strong>: Outrigger Canoe, then the Maui guest experience team.</li>
+</ul>
+</li>
+<li><strong>at-the-resort</strong> (H2): the record&#39;s <code>amenities</code> as a plain two-column typographic list in Spectral 24px, with no icons.</li>
+<li><strong>offer</strong> (canon): <em>Wellness Journey in Wailea</em>, from its record.</li>
+<li><strong>people</strong> (H2, captured):<ul>
+<li>The quote &quot;The best part of my job is we have the chance to make dreams come true every day for our guests.&quot;, attributed to <strong>Lucas Medeiros, Director of Concierge and Guest Experience</strong>. Both quote and name are captured verbatim from <code>pages/maui.json</code>.</li>
+<li>Set as a Spectral Light plate on Foam.</li>
+<li>The page&#39;s proof that people answer.</li>
+</ul>
+</li>
+<li><strong>maui-by-four-seasons</strong> (H2, captured; this was a second H1 on the live page, fixed here as improvement 3):<ul>
+<li>Three captured stories as a text list with H3 plus paragraph, no images: <em>Oceanfront on Wailea Beach</em>, <em>Dining At Its Finest</em>, <em>Connect with the Rich Hawaiian culture</em>.</li>
+</ul>
+</li>
+<li><strong>footer</strong> (canon).</li>
+</ol>
+<h2>Layout strategy</h2>
+<ul>
+<li><strong>Property hero:</strong><ul>
+<li>At ≥1024px it is a 5/7 split, text left and frame right.</li>
+<li>At &lt;1024px the text sits first, then the frame.</li>
+<li>Check rates sits in the first mobile viewport (IA priority: commercial conversion).</li>
+</ul>
+</li>
+<li>Ask, answers and offer reuse the homepage grid. The people plate and story list are a single 65ch reading column.</li>
+<li>Mobile-first CSS; 80px section spacing (48px on mobile).</li>
+</ul>
+<h2>Interaction model</h2>
+<ul>
+<li><strong>Cards:</strong> whole-card links. Experience cards link to the record <code>bookingUrl</code> until the Sunrise Yoga detail prototype exists; then Sunrise Yoga links to it.</li>
+<li><strong>Homepage link:</strong> the homepage&#39;s Maui property card links to this page once it exists. The generator checks which prototypes are on disk.</li>
+<li><strong>Chips:</strong> <code>#wellness</code> and <code>#adventure</code> work with <code>:target</code>, with no JS.</li>
+<li><strong>Sub-nav:</strong> each link goes to its captured fourseasons.com page. Overview is the current page.</li>
+</ul>
+<h2>Data attributes</h2>
+<ul>
+<li><code>section[data-section=&quot;property-nav&quot;][data-intent=&quot;navigate the property&quot;][data-layout=&quot;contained&quot;]</code></li>
+<li><code>section[data-section=&quot;property-hero&quot;][data-intent=&quot;place and book&quot;][data-layout=&quot;split-media&quot;][data-media=&quot;image&quot;]</code></li>
+<li><code>section[data-section=&quot;ask-maui&quot;][data-intent=&quot;ask the hotel&quot;][data-layout=&quot;stack&quot;][data-interactive=&quot;form&quot;]</code></li>
+<li><code>section[data-section=&quot;answers&quot;][data-intent=&quot;answer from records&quot;][data-layout=&quot;side-rail&quot;][data-items=&quot;3&quot;][data-interactive=&quot;tabs&quot;]</code></li>
+<li><code>section[data-section=&quot;at-the-resort&quot;][data-intent=&quot;inform&quot;][data-layout=&quot;grid&quot;][data-items=&quot;5&quot;][data-media=&quot;none&quot;]</code></li>
+<li><code>section[data-section=&quot;offer&quot;]</code> (canon); <code>section[data-section=&quot;people&quot;][data-intent=&quot;build trust&quot;][data-layout=&quot;contained&quot;]</code>; <code>section[data-section=&quot;maui-by-four-seasons&quot;][data-intent=&quot;inspire&quot;][data-layout=&quot;stack&quot;][data-items=&quot;3&quot;]</code></li>
+<li><code>body[data-template=&quot;property&quot;]</code></li>
+</ul>
+<h2>Agent-readable layer</h2>
+<ul>
+<li><strong>JSON-LD:</strong><ul>
+<li><code>Resort</code> (name, description, image, address, <code>amenityFeature</code> from <code>amenities</code>, url).</li>
+<li><code>BreadcrumbList</code>.</li>
+<li>Three <code>TouristTrip</code> entries (with <code>duration</code> from <code>durationMinutes</code>).</li>
+<li><code>Offer</code>.</li>
+</ul>
+</li>
+<li><strong>Markdown alternate</strong> <code>maui-A-proposed.md</code>, generated from the same records.</li>
+</ul>
+<h2>New copy for you to approve</h2>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Copy</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Breadcrumb</td>
+<td>&quot;Four Seasons / Maui&quot;</td>
+</tr>
+<tr>
+<td>Hero secondary button</td>
+<td>&quot;Chat with the Maui team&quot;</td>
+</tr>
+<tr>
+<td>Scoped prompt H2</td>
+<td>&quot;Ask about Maui&quot; (already in DESIGN.md)</td>
+</tr>
+<tr>
+<td>Prompt placeholder</td>
+<td>&quot;Something calm before breakfast…&quot;</td>
+</tr>
+<tr>
+<td>Amenities H2</td>
+<td>&quot;At the resort&quot;</td>
+</tr>
+</tbody></table>
+<p>Captured: the sub-nav labels, &quot;Discover Maui&quot;, the quote and attribution, &quot;Maui by Four Seasons&quot; and the three stories. From records: the name, place, summary, experiences, teams, amenities and the offer. Chip labels are the records&#39; <code>category</code> values.</p>
+<h2>Open decision: the property film</h2>
+<p>The live page&#39;s signature is its ambient hero video, which Stardust requires the redesign to keep. It can&#39;t be used here:</p>
+<ul>
+<li>The video URL refuses every request from outside fourseasons.com: 403 to curl, and a media error in Chrome.</li>
+<li>The property record has no video field.</li>
+</ul>
+<p><strong>Default:</strong> build the film frame as a <code>&lt;video&gt;</code> slot that plays the record&#39;s <code>video</code> field when there is one. Until then it shows the record image as its poster, with a pause control and a still fallback for reduced motion. The provenance records the gap.</p>
+<p>Alternatives:</p>
+<ol>
+<li>Add a <code>video</code> field to the property model in SC Studio and attach a demo clip. This is a good demo moment: &quot;the record gains a field and every page picks it up.&quot;</li>
+<li>Generate an ambient clip of the Maui image.</li>
+</ol>
+<h2>Unsourced content</h2>
+<p>(none). The film frame shows the record image until a video is in the record, and that gap is noted under signature elements, not shown as a fake placeholder.</p>
+<pre><code class="language-yaml">_provenance:
+  capturedSourceLineage:
+    - { section: header, source: &quot;canon: index-A-proposed.html header&quot; }
+    - { section: property-nav, source: &quot;pages/maui.json ctas (Resort Overview, Accommodations, Dining, Spa, Offers) + hero tile rail (Location)&quot; }
+    - { section: property-hero, source: &quot;record /properties/maui; replaces captured video hero + booking bar (pages/maui.json)&quot; }
+    - { section: ask-maui, source: &quot;direction-authorized new: DESIGN.md § Layout (Property: a scoped prompt &#39;Ask about Maui&#39;)&quot; }
+    - { section: answers, source: &quot;captured h2 &#39;Discover Maui&#39; experience carousel → record experiences&quot; }
+    - { section: at-the-resort, source: &quot;record /properties/maui amenities&quot; }
+    - { section: offer, source: &quot;canon + record /offers/maui-wellness (captured &#39;Featured Offers&#39; carousel)&quot; }
+    - { section: people, source: &quot;pages/maui.json quote + attribution (Lucas Medeiros, Director of Concierge and Guest Experience)&quot; }
+    - { section: maui-by-four-seasons, source: &quot;pages/maui.json h1 &#39;Maui by Four Seasons&#39; tiles (3 of 5)&quot; }
+    - { section: footer, source: &quot;canon: index-A-proposed.html footer&quot; }
+  antiTemplatePass:
+    - pattern: property hero
+      defaultReflex: &quot;full-bleed ambient video + booking bar + translucent tile rail (captured)&quot;
+      alternatives: [&quot;5/7 split: record text + framed film&quot;, &quot;full-bleed film with scrim&quot;, &quot;type-only header, film below&quot;]
+      picked: &quot;5/7 split: record text + framed film&quot;
+      rationale: &quot;DESIGN.md: photography in property headers, never full-bleed; booking stays in the first viewport&quot;
+    - pattern: experience carousel
+      defaultReflex: &quot;arrow carousel &#39;Discover Maui&#39; (captured)&quot;
+      alternatives: [&quot;scoped prompt + answer grid&quot;, &quot;ledger list with durations&quot;, &quot;scroll-snap row&quot;]
+      picked: &quot;scoped prompt + answer grid&quot;
+      rationale: &quot;the concept&#39;s mechanism at property scope; improvement 2&quot;
+    - pattern: amenities
+      defaultReflex: &quot;icon tiles&quot;
+      alternatives: [&quot;typographic list&quot;, &quot;inline sentence&quot;, &quot;icon grid&quot;]
+      picked: &quot;typographic list&quot;
+      rationale: &quot;craft floor refuses icon+heading tile grids; record gives plain names&quot;
+    - pattern: story tiles
+      defaultReflex: &quot;5-slide image carousel &#39;Maui by Four Seasons&#39; (captured)&quot;
+      alternatives: [&quot;text list of 3&quot;, &quot;image grid&quot;, &quot;drop&quot;]
+      picked: &quot;text list of 3&quot;
+      rationale: &quot;photography stays in answers and the film frame; captured copy carries the place&quot;
+  substrateTransitions:
+    default: &quot;Sea mist&quot;
+    exceptions:
+      - { section: team-handoff, substrate: &quot;Deep water&quot;, purpose: &quot;a person takes over&quot; }
+      - { section: footer, substrate: &quot;Deep water&quot;, purpose: &quot;canon&quot; }
+  voiceClassification:
+    - { section: property-nav, classification: captured-verbatim, source: &quot;pages/maui.json (Resort Overview → Overview: direction-authorized rewrite)&quot; }
+    - { section: property-hero, classification: captured-verbatim, source: &quot;record /properties/maui; &#39;Chat with the Maui team&#39; approved copy&quot; }
+    - { section: ask-maui, classification: direction-authorized rewrite, copy: &quot;Ask about Maui / placeholder&quot;, source: &quot;DESIGN.md + approved-copy table&quot; }
+    - { section: answers, classification: captured-verbatim, source: &quot;records; &#39;Discover Maui&#39; from pages/maui.json&quot; }
+    - { section: at-the-resort, classification: captured-verbatim, source: &quot;record amenities; H2 approved copy&quot; }
+    - { section: offer, classification: captured-verbatim, source: &quot;record /offers/maui-wellness&quot; }
+    - { section: people, classification: captured-verbatim, source: &quot;pages/maui.json&quot; }
+    - { section: maui-by-four-seasons, classification: captured-verbatim, source: &quot;pages/maui.json&quot; }
+  signatureElements:
+    - { kind: &quot;hero video&quot;, capturedSource: &quot;_brand-extraction.json#voice.heroMedium (maui); pages/maui.json media.videos[0]&quot;, mechanism: &quot;&lt;video&gt; slot bound to record video field (absent) → record image poster; framed, not full-bleed&quot;, fallback: &quot;poster still; pause control; prefers-reduced-motion shows still&quot; }
+  compositionDelta_vs_B:
+    - &quot;property opens on record text + framed film and a scoped question vs B&#39;s passion-coloured cover with experience panels&quot;
+    - &quot;experiences answered by asking (category chips) vs browsed by passion colour&quot;
+  compositionDelta_vs_C:
+    - &quot;framed film inside a split vs C&#39;s full-bleed chaptered film&quot;
+    - &quot;static vs arrival motion&quot;
+  unsourcedContent: []
+</code></pre>
+
+<!--fs-pager:start--><nav class="fs-pager" aria-label="Previous and next"><a class="fs-prev" href="proto-a-index-plan.html"><small>← Previous · 06 Prototypes</small>A · Home plan</a><span></span></nav><!--fs-pager:end-->
+<footer>Generated from <code>redesign/stardust/</code> on branch <code>redesign-stardust</code> of AEMXSC/fourseasons-sc · Stardust 1.1.5 · 2026-12-23. Demo material for the Four Seasons CMS RFP; not a live Four Seasons property.</footer>
+</main></body></html>

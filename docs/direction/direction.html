@@ -193,7 +193,7 @@ section[id]{scroll-margin-top:120px}
 </ul>
 <h2>Named deviation</h2>
 <ul>
-<li><strong>Record-generated prototypes (2026-12-22).</strong> Prototype HTML for Concept A is produced by a generator (stardust/.work/prototype/build-index-A.mjs) that reads the SC records and writes the page and its markdown alternate, under impeccable new-work. Reason: the demo&#39;s hero moment is an SC Studio edit (Sunrise Yoga 60→90 min) showing on every surface; a generator re-renders on --live without hand edits. Craft decisions live in the generator&#39;s CSS and markup; contract gates run on its output.</li>
+<li><strong>Record-generated prototypes (2026-12-22).</strong> Prototype HTML for Concept A is produced by a generator (stardust/.work/prototype/build-index-A.mjs) that reads the SC records and writes the page and its markdown alternate, under impeccable new-work. Reason: the demo&#39;s hero moment is an SC Studio edit (Sunrise Yoga 60→90 min) showing on every surface; a generator re-renders on --live without hand edits. Craft decisions live in the generator&#39;s CSS and markup; contract gates run on its output. Since the Maui page (2026-12-22) the shared parts (records, cards, hand-off, offer, header, footer, base CSS) live in stardust/.work/prototype/lib-A.mjs, with one generator per page (build-index-A.mjs, build-maui-A.mjs).</li>
 </ul>
 <p>Unchanged: three UX theses on a reimagined IA, with no same-IA variant (see History).</p>
 <h2>Command sequence (proposed)</h2>
@@ -208,6 +208,11 @@ section[id]{scroll-margin-top:120px}
 <blockquote>
 <p>&quot;rerun stardust direct with the new looks&quot;, 2026-12-22.</p>
 </blockquote>
+<h3>2026-12-23 · Display images without Content Credentials</h3>
+<blockquote>
+<p>&quot;strip it for display, keep originals, then commit and push&quot;</p>
+</blockquote>
+<p>The record images are AI-generated and carry a ~300 KB C2PA manifest at every width the media service returns. Prototypes now show display renditions with only the C2PA chunk removed (stardust/prototypes/assets/media/, written by lib-A.mjs). JSON-LD and the markdown alternates link the originals, which keep their credentials. Maui mobile Lighthouse: 88 → 98.</p>
 <h2>Pages in scope</h2>
 <p><code>index</code>, <code>maui</code>, <code>maui-experiences</code> (rendered as the Oceanfront Sunrise Yoga detail) and <code>mobileapp</code>. No pages were prototyped yet, so none are marked stale.</p>
 <h3>Authorised copy: Concept A, index (user-approved 2026-12-22, &quot;yes build it&quot;)</h3>
@@ -218,6 +223,15 @@ section[id]{scroll-margin-top:120px}
 <li>Hand-off: &quot;{owner} can take it from here.&quot; · button &quot;Chat with the team&quot; ({owner} from the record)</li>
 <li>How it works (H2 &quot;How it works&quot;): &quot;Ask in your own words.&quot; · &quot;See the places and moments that fit, from each hotel&#39;s own team.&quot; · &quot;A person at the hotel takes it from there, on Four Seasons Chat.&quot;</li>
 <li>Case rewrites to sentence case on captured labels (e.g. CHECK RATES → Check rates, A World That Knows You by Heart → A world that knows you by heart).</li>
+</ul>
+<h3>Authorised copy: Concept A, maui (user-approved 2026-12-22, &quot;yes build it with the photo default&quot;)</h3>
+<ul>
+<li>Breadcrumb: &quot;Four Seasons / Maui&quot;</li>
+<li>Hero secondary button: &quot;Chat with the Maui team&quot;</li>
+<li>Scoped prompt H2: &quot;Ask about Maui&quot; (from DESIGN.md) · placeholder &quot;Something calm before breakfast…&quot;</li>
+<li>Amenities H2: &quot;At the resort&quot;</li>
+<li>Chips: the experience records&#39; <code>category</code> values, capitalised (&quot;Wellness&quot;, &quot;Adventure&quot;)</li>
+<li>Sub-nav &quot;Resort Overview&quot; shortened to &quot;Overview&quot;; captured story headings in sentence case (&quot;Dining at its finest&quot;, &quot;Connect with the rich Hawaiian culture&quot;)</li>
 </ul>
 <hr>
 <h1>History</h1>

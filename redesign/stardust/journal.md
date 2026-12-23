@@ -49,3 +49,23 @@
 - Finish review ran inline (no subagent): fix (card titles split "George / V") → ship.
 - Open: record images carry ~240 KB metadata each (strip for EDS); "Check Rates" on the offer is the record label verbatim; chat links to /mobileapp/ until Brand Concierge.
 - Next: maui, then the Sunrise Yoga detail and the app screen for A; then B and C.
+
+## plan — prototype maui, variant A: shape brief (2026-12-22)
+
+**Prompt:** "yes commit, push to GH Pages and start Maui"
+**Sub-command:** prototype (Phase 1)
+**Wrote:** stardust/prototypes/maui-A-shape.md
+**Notes:** Canon from index-A (header, footer, card, hand-off, offer). New: property sub-nav, record-driven property hero with framed film slot, scoped "Ask about Maui" with record-category chips, amenities list, captured staff quote (Lucas Medeiros), captured story list. Signature video is blocked (403, browser media error 4) and the property record has no video field; default is a record-bound <video> slot with the record image as poster. Awaiting user confirmation and copy approval before render.
+
+## 2026-12-23 · prototype · maui, Concept A (Concierge)
+- Shape brief stardust/prototypes/maui-A-shape.md approved ("yes build it with the photo default"); copy recorded in direction.md § Authorised copy: Concept A, maui.
+- Generator split: shared parts moved to stardust/.work/prototype/lib-A.mjs; build-index-A.mjs re-checked (same body and JSON-LD; Lighthouse 100s unchanged; the homepage Maui card now links to the Maui prototype). New build-maui-A.mjs.
+- Rendered stardust/prototypes/maui-A-proposed.html (+ .md). Film frame is a video slot bound to /properties/maui#video; the field is absent, so the record image shows. Video branch tested with a temporary clip (autoplay, pause, reduced motion), record restored.
+- Gates: :root verbatim; provenance first; data-* on all 8 sections; 1 h1, no skips; mobile-first lint clean; 360–1920 no overflow; 3 routes × 2 widths one answer each, 36/36 card hits; detector clean (tab-rule suppression recorded); first-viewport ok at 1440 and 390.
+- Lighthouse desktop 99/100/100/100, agentic 100. Mobile 88: the LCP hero image is 373 KB, ~300 KB of it a C2PA Content Credentials manifest (the images are AI-generated). Stripping it from the hero alone measured 99 / LCP 2.0 s. Decision pending with the user.
+- Fixed during render: hero image was lazy (cards were built first); quote measure; story layout; leading.
+- Finish review inline (no subagent): ship.
+
+## 2026-12-23 · prototype · display images (Concept A)
+- User: "strip it for display, keep originals, then commit and push". lib-A.mjs now writes credential-free display renditions (C2PA RIFF chunk removed, no re-encode; 30 files, 2.1 MB) to stardust/prototypes/assets/media and drops stale ones; JSON-LD keeps the original URLs. Recorded in direction.md as a 2026-12-23 amendment.
+- Lighthouse: maui mobile 98 (LCP 2.3 s), desktop 100; index mobile and desktop 100. Click checks, detector, mobile-first lint all pass on both pages.

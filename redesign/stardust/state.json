@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "writtenBy": "stardust:prototype",
-    "writtenAt": "2026-12-23T05:28:08Z",
+    "writtenAt": "2026-12-23T06:00:03Z",
     "stardustVersion": "1.1.5"
   },
   "site": {
@@ -76,7 +76,7 @@
       "url": "https://www.fourseasons.com/maui/",
       "title": "Maui Luxury 5 Star Beach Resort | Four Seasons Maui at Wailea",
       "type": "property",
-      "status": "directed",
+      "status": "prototyped",
       "history": [
         {
           "status": "extracted",
@@ -89,12 +89,16 @@
         {
           "status": "directed",
           "at": "2026-12-23T04:48:32Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-23T06:00:03Z"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/maui.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/maui-A-proposed.html",
       "migratedPath": null
     },
     {

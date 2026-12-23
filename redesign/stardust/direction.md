@@ -104,7 +104,7 @@ From `stardust/research/market-scan.md`: 10 homepages captured live, plus trade 
 
 ## Named deviation
 
-- **Record-generated prototypes (2026-12-22).** Prototype HTML for Concept A is produced by a generator (stardust/.work/prototype/build-index-A.mjs) that reads the SC records and writes the page and its markdown alternate, under impeccable new-work. Reason: the demo's hero moment is an SC Studio edit (Sunrise Yoga 60→90 min) showing on every surface; a generator re-renders on --live without hand edits. Craft decisions live in the generator's CSS and markup; contract gates run on its output.
+- **Record-generated prototypes (2026-12-22).** Prototype HTML for Concept A is produced by a generator (stardust/.work/prototype/build-index-A.mjs) that reads the SC records and writes the page and its markdown alternate, under impeccable new-work. Reason: the demo's hero moment is an SC Studio edit (Sunrise Yoga 60→90 min) showing on every surface; a generator re-renders on --live without hand edits. Craft decisions live in the generator's CSS and markup; contract gates run on its output. Since the Maui page (2026-12-22) the shared parts (records, cards, hand-off, offer, header, footer, base CSS) live in stardust/.work/prototype/lib-A.mjs, with one generator per page (build-index-A.mjs, build-maui-A.mjs).
 
 Unchanged: three UX theses on a reimagined IA, with no same-IA variant (see History).
 
@@ -120,6 +120,12 @@ Unchanged: three UX theses on a reimagined IA, with no same-IA variant (see Hist
 
 > "rerun stardust direct with the new looks", 2026-12-22.
 
+### 2026-12-23 · Display images without Content Credentials
+
+> "strip it for display, keep originals, then commit and push"
+
+The record images are AI-generated and carry a ~300 KB C2PA manifest at every width the media service returns. Prototypes now show display renditions with only the C2PA chunk removed (stardust/prototypes/assets/media/, written by lib-A.mjs). JSON-LD and the markdown alternates link the originals, which keep their credentials. Maui mobile Lighthouse: 88 → 98.
+
 ## Pages in scope
 
 `index`, `maui`, `maui-experiences` (rendered as the Oceanfront Sunrise Yoga detail) and `mobileapp`. No pages were prototyped yet, so none are marked stale.
@@ -132,6 +138,15 @@ Unchanged: three UX theses on a reimagined IA, with no same-IA variant (see Hist
 - Hand-off: "{owner} can take it from here." · button "Chat with the team" ({owner} from the record)
 - How it works (H2 "How it works"): "Ask in your own words." · "See the places and moments that fit, from each hotel's own team." · "A person at the hotel takes it from there, on Four Seasons Chat."
 - Case rewrites to sentence case on captured labels (e.g. CHECK RATES → Check rates, A World That Knows You by Heart → A world that knows you by heart).
+
+### Authorised copy: Concept A, maui (user-approved 2026-12-22, "yes build it with the photo default")
+
+- Breadcrumb: "Four Seasons / Maui"
+- Hero secondary button: "Chat with the Maui team"
+- Scoped prompt H2: "Ask about Maui" (from DESIGN.md) · placeholder "Something calm before breakfast…"
+- Amenities H2: "At the resort"
+- Chips: the experience records' `category` values, capitalised ("Wellness", "Adventure")
+- Sub-nav "Resort Overview" shortened to "Overview"; captured story headings in sentence case ("Dining at its finest", "Connect with the rich Hawaiian culture")
 
 ---
 
