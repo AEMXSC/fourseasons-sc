@@ -106,16 +106,16 @@
           "reason": "Listed substitute for Inter; neutral UI that stays out of the conversation. OFL."
         },
         {
-          "font": "Bricolage Grotesque",
+          "font": "Libre Caslon Display",
           "variant": "B",
-          "position": "display + UI",
-          "reason": "Listed substitute for Space Grotesk; tight Extra Bold cover lines give the magazine register. OFL, variable."
+          "position": "display (cover line, headlines)",
+          "reason": "User pick (2026-12-22, \"B2 · Caslon classic\") after rejecting Bricolage as not luxury. Classic Caslon gives the magazine register without the reflex Didone/Playfair; roman only (impeccable italic-serif-display rule). OFL, self-hosted."
         },
         {
-          "font": "Source Serif 4",
+          "font": "Libre Caslon Text + Jost",
           "variant": "B",
-          "position": "reading + standfirst",
-          "reason": "Listed substitute for Newsreader/Lora; editorial reading face. OFL."
+          "position": "reading, titles, standfirst (Caslon Text); kickers, chips, buttons (Jost, uppercase)",
+          "reason": "Caslon Text pairs with the Display cut at reading sizes; Jost (geometric, Futura lineage) carries the uppercase wayfinding labels in the passion colours. OFL."
         },
         {
           "font": "Saol Display, Monotype Garamond, Neue Helvetica",

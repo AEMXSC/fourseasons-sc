@@ -35,3 +35,9 @@
 - Kept: name, tree mark, photography, people-first voice, booking path, improvements floor. Avoided owned colours: gold/bronze, Belmond terracotta, Aman sand.
 - Fonts default: OFL self-hosted for A/B (question interrupted); Adobe Fonts swap possible. Each candidate validator 0 errors. No stale pages.
 - Next: `prototype index` for A.
+
+## 2026-12-22 · direct · Concept B type amendment
+- User: "Concept B doesn't feel luxury hotel. The fonts just don't work with me." Showed three OFL pairings in B's palette (.work/direct/b-fonts.html): Didone cover, Caslon classic, sans caps. User picked **B2 · Caslon classic**.
+- B tokens: display Libre Caslon Display (400, roman cover lines), text Libre Caslon Text (body, 24px titles, italic deck), ui Jost (uppercase kickers, labels, chips). Validator 0 errors. direction.md § Amendments and direction.json divergence_justifications updated.
+- Docs: Bricolage/Source Serif woff2 replaced by Caslon/Jost in docs/assets/fonts/oss; site rebuilt. Sample copy fixed to record values (Sunrise Yoga 60 min).
+- Next: `prototype index` for A (shape brief in progress).

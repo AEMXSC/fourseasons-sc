@@ -77,7 +77,7 @@ From `stardust/research/market-scan.md`: 10 homepages captured live, plus trade 
   - Marquetry became C's Sunrise keyline.
 - **font deck:** off-deck, one per concept, each justified (the toolkit's listed substitutes plus the Four Seasons faces):
   - **A:** Spectral and Hanken Grotesk.
-  - **B:** Bricolage Grotesque and Source Serif 4.
+  - **B:** Libre Caslon Display, Libre Caslon Text and Jost (was Bricolage Grotesque and Source Serif 4; changed 2026-12-22 at the user's call, see Amendments).
   - **C:** Saol Display, Monotype Garamond and Neue Helvetica.
 - **palette:** designed per concept from Four Seasons places, with every text pair at AA:
   - **A:** Sea mist, Foam, Deep water, Tide, Ocean.
@@ -93,10 +93,14 @@ From `stardust/research/market-scan.md`: 10 homepages captured live, plus trade 
 | | Concept | Look | Market gap taken | Builds on (captured) | Motion |
 |---|---|---|---|---|---|
 | **A** | Concierge | A cool Sea mist page, Spectral in sentence case at 64px, one Ocean action colour and soft 12px corners. Photography appears only inside answers | 1 (no luxury site opens on a question) and 5 (service as story) | Four Seasons Chat, people-first | none |
-| **B** | Journeys | White Paper, four passion colours as wayfinding, Bricolage Extra Bold cover lines at 88px and a magazine grid | 2 (no passion-led homepage) and 3 (no colour wayfinding) | The experience catalogue with durations and prices | none |
+| **B** | Journeys | White Paper, four passion colours as wayfinding, Libre Caslon cover lines at 88px and a magazine grid | 2 (no passion-led homepage) and 3 (no colour wayfinding) | The experience catalogue with durations and prices | none |
 | **C** | Arrival | A Basalt night page, Bone text, Sunrise keylines, Saol upright at 104px and a chaptered film | 3 (the category's colour story) and 4 (speed and readability) | The property film hero | `arrival` |
 
 **Differentiation:** each pair now differs in palette, type family, shape language and hero layout, as well as IA priority. The shared IA priorities and the improvements floor are unchanged from the prior direction.
+
+## Amendments
+
+- **2026-12-22, Concept B type.** User: "Concept B doesn't feel luxury hotel. The fonts just don't work with me." Three OFL options were shown side by side (Didone cover, Caslon classic, sans caps); the user picked **B2 · Caslon classic**. B now sets Libre Caslon Display (roman cover lines and headlines), Libre Caslon Text (reading, titles, italic standfirst) and Jost (uppercase kickers, chips, buttons). Palette, layout and thesis unchanged. Overlap with C (also a serif display) is held apart by ground (Paper vs Basalt), the passion colour blocks and Caslon vs Saol.
 
 ## Named deviation
 

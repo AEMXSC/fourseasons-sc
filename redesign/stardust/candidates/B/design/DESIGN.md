@@ -18,58 +18,58 @@ colors:
   link: "#17150F"
 typography:
   hero:
-    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
+    fontFamily: "\"Libre Caslon Display\", Georgia, serif"
     fontSize: "88px"
-    fontWeight: 800
-    letterSpacing: "-2.5px"
-    lineHeight: 0.95
+    fontWeight: 400
+    letterSpacing: "-1px"
+    lineHeight: 1.02
   display:
-    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
+    fontFamily: "\"Libre Caslon Display\", Georgia, serif"
     fontSize: "56px"
-    fontWeight: 700
-    letterSpacing: "-1.5px"
-    lineHeight: 1
-  headline:
-    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
-    fontSize: "36px"
-    fontWeight: 700
-    letterSpacing: "-0.8px"
+    fontWeight: 400
+    letterSpacing: "-0.5px"
     lineHeight: 1.05
+  headline:
+    fontFamily: "\"Libre Caslon Display\", Georgia, serif"
+    fontSize: "36px"
+    fontWeight: 400
+    letterSpacing: "-0.2px"
+    lineHeight: 1.1
   title:
-    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
+    fontFamily: "\"Libre Caslon Text\", Georgia, serif"
     fontSize: "24px"
-    fontWeight: 600
-    letterSpacing: "-0.3px"
-    lineHeight: 1.15
+    fontWeight: 400
+    letterSpacing: "0px"
+    lineHeight: 1.2
   kicker:
-    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
+    fontFamily: "Jost, \"Helvetica Neue\", Arial, sans-serif"
     fontSize: "13px"
-    fontWeight: 700
-    letterSpacing: "1.5px"
+    fontWeight: 500
+    letterSpacing: "2px"
     lineHeight: 1.2
   label:
-    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
+    fontFamily: "Jost, \"Helvetica Neue\", Arial, sans-serif"
     fontSize: "12px"
-    fontWeight: 600
-    letterSpacing: "0.4px"
+    fontWeight: 500
+    letterSpacing: "1.6px"
     lineHeight: 1.3
   deck:
-    fontFamily: "\"Source Serif 4\", Georgia, serif"
+    fontFamily: "\"Libre Caslon Text\", Georgia, serif"
     fontSize: "22px"
     fontWeight: 400
     letterSpacing: "0px"
     lineHeight: 1.4
   body:
-    fontFamily: "\"Source Serif 4\", Georgia, serif"
+    fontFamily: "\"Libre Caslon Text\", Georgia, serif"
     fontSize: "18px"
     fontWeight: 400
     letterSpacing: "0px"
     lineHeight: 1.6
   caption:
-    fontFamily: "\"Bricolage Grotesque\", \"Helvetica Neue\", Arial, sans-serif"
+    fontFamily: "Jost, \"Helvetica Neue\", Arial, sans-serif"
     fontSize: "15px"
-    fontWeight: 500
-    letterSpacing: "0px"
+    fontWeight: 400
+    letterSpacing: "0.2px"
     lineHeight: 1.4
 rounded:
   primary: "0px"
@@ -135,7 +135,7 @@ components:
 
 **Captured trait amplified:** the experience catalogue with durations and prices ("Haleakala Classic Sunrise Tour · 10 hours · From CAD 339 /person"), which today is three levels deep.
 
-**Category break:** a magazine, not a hotel brochure. Big, tight grotesk headlines, colour blocks, an editorial grid and white space.
+**Category break:** a magazine, not a hotel brochure. Big Caslon cover lines, colour blocks, an editorial grid and white space.
 
 Voice: sensory and specific, with times of day, durations and places.
 
@@ -155,9 +155,10 @@ Voice: sensory and specific, with times of day, durations and places.
 - **Paper carries the rest.** UI chrome stays Night on Paper so the four colours read as wayfinding.
 
 ## Typography
-- **Bricolage Grotesque** (OFL, variable): Extra Bold 800 for the cover line (88px, -2.5px tracking), and Bold for displays and headlines. It is tight and confident, like a magazine cover.
-- **Source Serif 4** (OFL): reading text, plus an italic standfirst ("deck", 22px) under each headline.
-- **Kicker:** the passion name in uppercase, 13px, set in its colour. These are the only capitals.
+- **Libre Caslon Display** (OFL): the cover line (88px, -1px tracking), displays and headlines, always roman. A classic book-and-magazine Caslon, cut for large sizes. Chosen by the user over a Didone and a sans-caps option (2026-12-22): "Caslon classic".
+- **Libre Caslon Text** (OFL): reading text, card titles (24px), and the italic standfirst ("deck", 22px). Italic may set one phrase of a cover line; the cover line itself stays roman.
+- **Jost** (OFL): kickers, labels, chips and buttons, uppercase and tracked.
+- **Kicker:** the passion name in Jost uppercase, 13px, set in its colour. Capitals live only in Jost: kickers, chips and buttons.
 - **Scale:** 88 / 56 / 36 / 24, body 18px.
 
 ## Layout
@@ -177,8 +178,8 @@ Flat. Depth comes from colour blocks and scale, not shadows.
 Square corners on panels, cards and photography; 6px on buttons and inputs only. A 4px passion-coloured rule sits above every experience card.
 
 ## Components
-- **Passion panel:** a colour block (the passion colour), a photo, the kicker and a Bricolage headline. The whole panel is a link.
-- **Experience card:** a passion rule, the image, a Bricolage title and Driftwood meta (duration, place, price from the record). The whole card is one link.
+- **Passion panel:** a colour block (the passion colour), a photo, the kicker and a Caslon Display headline. The whole panel is a link.
+- **Experience card:** a passion rule, the image, a Caslon Text title and Driftwood meta (duration, place, price from the record). The whole card is one link.
 - **Passion chips:** filter a row by passion. Outlined in the passion colour, filled when selected, and each is a real URL.
 - **Fact list:** a `<dl>` of duration, time of day and price.
 
