@@ -651,15 +651,27 @@
   "voiceTable": {
     "ctaFrequency": [
       {
+        "label": "legal notice",
+        "count": 13
+      },
+      {
+        "label": "cookie preferences",
+        "count": 13
+      },
+      {
         "label": "load more",
         "count": 13
       },
       {
-        "label": "legal notice",
+        "label": "residences",
         "count": 12
       },
       {
-        "label": "cookie preferences",
+        "label": "dining",
+        "count": 12
+      },
+      {
+        "label": "contact us",
         "count": 12
       },
       {
@@ -667,38 +679,26 @@
         "count": 12
       },
       {
-        "label": "dining",
+        "label": "private jet",
         "count": 11
-      },
-      {
-        "label": "contact us",
-        "count": 11
-      },
-      {
-        "label": "residences",
-        "count": 10
-      },
-      {
-        "label": "details",
-        "count": 10
       }
     ],
     "headingFrequency": [
       {
         "text": "about",
-        "pages": 7
+        "pages": 8
       },
       {
         "text": "reservations",
-        "pages": 7
+        "pages": 8
       },
       {
         "text": "news",
-        "pages": 7
+        "pages": 8
       },
       {
         "text": "more",
-        "pages": 7
+        "pages": 8
       },
       {
         "text": "featured offers",
@@ -712,7 +712,7 @@
     "toneMetrics": {
       "headingsUppercasePercent": 3,
       "headingsUppercaseNote": "DOM text; most headings are uppercased by CSS text-transform, so the visual share is higher",
-      "distinctHeadings": 81,
+      "distinctHeadings": 82,
       "distinctCtaLabels": 114
     }
   },
