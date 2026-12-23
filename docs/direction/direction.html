@@ -71,7 +71,7 @@ section[id]{scroll-margin-top:120px}
 @media (width < 700px){.fs-nav{position:static}.fs-bar{padding:12px 16px;gap:8px}.fs-step{padding:6px 8px;letter-spacing:1.5px}.fs-sub{padding:10px 16px}.fs-pager{grid-template-columns:1fr}.fs-pager .fs-next{text-align:left}}
 @media print{.fs-nav{position:static}.fs-pager{display:none}}
 /*fs-nav:end*/</style></head><body>
-<!--fs-nav:start--><header class="fs-nav"><div class="fs-bar"><a class="fs-home" href="../index.html">Four Seasons <span>· RFP redesign</span></a><nav aria-label="Project steps"><ol><li><a class="fs-step" href="../index.html"><i>01</i>Current state</a></li><li><a class="fs-step" href="baseline.html"><i>02</i>Baseline</a></li><li><a class="fs-step" href="market.html"><i>03</i>Market</a></li><li><a class="fs-step is-active" href="index.html" aria-current="true"><i>04</i>Direction</a></li><li><a class="fs-step" href="concept-a.html"><i>05</i>Concepts</a></li><li><span class="fs-step is-upcoming" aria-disabled="true"><i>06</i>Prototypes<em>next</em></span></li></ol></nav></div><nav class="fs-sub" aria-label="Direction"><a href="index.html">Overview</a><a href="direction.html" aria-current="page">Full direction</a><a href="improvements.html">Improvements</a><a href="product.html">Product</a></nav></header><!--fs-nav:end-->
+<!--fs-nav:start--><header class="fs-nav"><div class="fs-bar"><a class="fs-home" href="../index.html">Four Seasons <span>· RFP redesign</span></a><nav aria-label="Project steps"><ol><li><a class="fs-step" href="../index.html"><i>01</i>Current state</a></li><li><a class="fs-step" href="baseline.html"><i>02</i>Baseline</a></li><li><a class="fs-step" href="market.html"><i>03</i>Market</a></li><li><a class="fs-step is-active" href="index.html" aria-current="true"><i>04</i>Direction</a></li><li><a class="fs-step" href="concept-a.html"><i>05</i>Concepts</a></li><li><a class="fs-step" href="prototypes.html"><i>06</i>Prototypes</a></li></ol></nav></div><nav class="fs-sub" aria-label="Direction"><a href="index.html">Overview</a><a href="direction.html" aria-current="page">Full direction</a><a href="improvements.html">Improvements</a><a href="product.html">Product</a></nav></header><!--fs-nav:end-->
 <main><header class="mast"><p class="eyebrow">Active direction · December 22, 2026</p><h1>Three concepts, three looks: Concierge, Journeys, Arrival</h1></header>
 <div class="links"><a href="data/direction.json">direction.json</a><a href="improvements.html">Improvements floor</a></div><h2>Phrase</h2>
 <blockquote>
@@ -192,6 +192,9 @@ section[id]{scroll-margin-top:120px}
 <li><strong>2026-12-22, Concept B type.</strong> User: &quot;Concept B doesn&#39;t feel luxury hotel. The fonts just don&#39;t work with me.&quot; Three OFL options were shown side by side (Didone cover, Caslon classic, sans caps); the user picked <strong>B2 · Caslon classic</strong>. B now sets Libre Caslon Display (roman cover lines and headlines), Libre Caslon Text (reading, titles, italic standfirst) and Jost (uppercase kickers, chips, buttons). Palette, layout and thesis unchanged. Overlap with C (also a serif display) is held apart by ground (Paper vs Basalt), the passion colour blocks and Caslon vs Saol.</li>
 </ul>
 <h2>Named deviation</h2>
+<ul>
+<li><strong>Record-generated prototypes (2026-12-22).</strong> Prototype HTML for Concept A is produced by a generator (stardust/.work/prototype/build-index-A.mjs) that reads the SC records and writes the page and its markdown alternate, under impeccable new-work. Reason: the demo&#39;s hero moment is an SC Studio edit (Sunrise Yoga 60→90 min) showing on every surface; a generator re-renders on --live without hand edits. Craft decisions live in the generator&#39;s CSS and markup; contract gates run on its output.</li>
+</ul>
 <p>Unchanged: three UX theses on a reimagined IA, with no same-IA variant (see History).</p>
 <h2>Command sequence (proposed)</h2>
 <ol>
@@ -207,6 +210,15 @@ section[id]{scroll-margin-top:120px}
 </blockquote>
 <h2>Pages in scope</h2>
 <p><code>index</code>, <code>maui</code>, <code>maui-experiences</code> (rendered as the Oceanfront Sunrise Yoga detail) and <code>mobileapp</code>. No pages were prototyped yet, so none are marked stale.</p>
+<h3>Authorised copy: Concept A, index (user-approved 2026-12-22, &quot;yes build it&quot;)</h3>
+<ul>
+<li>Prompt placeholder: &quot;Somewhere warm, with a quiet morning…&quot;</li>
+<li>Prompt button: &quot;Ask&quot;</li>
+<li>Chips: &quot;By the ocean&quot; · &quot;Start the day moving&quot; · &quot;A city morning&quot;</li>
+<li>Hand-off: &quot;{owner} can take it from here.&quot; · button &quot;Chat with the team&quot; ({owner} from the record)</li>
+<li>How it works (H2 &quot;How it works&quot;): &quot;Ask in your own words.&quot; · &quot;See the places and moments that fit, from each hotel&#39;s own team.&quot; · &quot;A person at the hotel takes it from there, on Four Seasons Chat.&quot;</li>
+<li>Case rewrites to sentence case on captured labels (e.g. CHECK RATES → Check rates, A World That Knows You by Heart → A world that knows you by heart).</li>
+</ul>
 <hr>
 <h1>History</h1>
 <h2>Prior direction (2026-12-22, brand-faithful Mode A) — superseded</h2>

@@ -44,5 +44,31 @@
       "mutability": "movable"
     }
   ],
-  "capOverrides": []
+  "capOverrides": [],
+  "divergence": {
+    "anti_toolbox_hits": [
+      {
+        "page": "index",
+        "move": "sticky header",
+        "justification": "booking (Check rates) must stay one tap away: iaPriorities commercial-conversion; plain sticky (no scroll-up script) to keep zero JS",
+        "audit": "kept"
+      }
+    ]
+  },
+  "prototypes": {
+    "index": {
+      "path": "stardust/prototypes/index-A-proposed.html",
+      "shape": "stardust/prototypes/index-A-shape.md",
+      "lighthouse": {
+        "mobile": "100/100/100/100 (agentic 100), LCP 1.0s, CLS 0",
+        "desktop": "100/100/100/100 (agentic 100), LCP 0.3s, CLS 0"
+      },
+      "finishReview": "inline (no subagent); fix → ship (card-title wrap)",
+      "openNotes": [
+        "record images carry ~240KB embedded metadata each (image-delivery insight ~1MB); strip on upload for the EDS build",
+        "offer CTA renders the record label \"Check Rates\" verbatim; header uses sentence-case \"Check rates\"",
+        "Chat with the team links to /mobileapp/ until the Brand Concierge embed"
+      ]
+    }
+  }
 }

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four Seasons redesign · Page shape: index, Concept A (Concierge)</title><link rel="icon" href="../assets/favicon.png">
+<style>@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/18fbcb9a-96e4-4820-8f60-312aadce6d35.woff2) format("woff2");font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/08b57253-2e0d-4c12-9c57-107f6c67bc49.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Neue Helvetica";src:url(../assets/fonts/f350f87a-2ea2-408b-98bb-580827d1a634.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/2facc835-78c9-4456-b5dc-807374ccbaa4.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Monotype Garamond";src:url(../assets/fonts/b25db2e7-6a38-4599-9f7a-9672078d6278.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-Light.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Saol Display";src:url(../assets/fonts/SaolDisplay-LightItalic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../assets/fonts/oss/HankenGrotesk-400.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-300i.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-300.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Spectral";src:url(../assets/fonts/oss/Spectral-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Caslon Display";src:url(../assets/fonts/oss/LibreCaslonDisplay-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Caslon Text";src:url(../assets/fonts/oss/LibreCaslonText-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Caslon Text";src:url(../assets/fonts/oss/LibreCaslonText-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost";src:url(../assets/fonts/oss/Jost-var.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap}
+
+:root{--ink:#000;--linen:#fff;--pewter:#4d4d4d;--stone:#d8d8d8;--shale:#6b6b6b;--alt:#f5f5f5;
+--sans:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Monotype Garamond",Garamond,"Times New Roman",serif;--saol:"Saol Display",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;font:18px/1.55 var(--serif);letter-spacing:.3px;color:var(--ink);background:var(--linen)}
+main{max-width:1040px;margin:0 auto;padding:0 24px 96px}
+.mast{padding:64px 0 32px;border-bottom:1px solid var(--stone);margin-bottom:24px}
+.eyebrow{font:italic 300 22px var(--saol);color:var(--pewter);margin:0}
+h1,h2,h3,h4{font-family:var(--sans);text-transform:uppercase;font-weight:200;line-height:1.2}
+h1{font-size:clamp(26px,6vw,40px);letter-spacing:clamp(3px,1vw,6px);margin:.25em 0;overflow-wrap:anywhere}h2{font-size:24px;letter-spacing:4px;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--stone)}
+h3{font-size:15px;font-weight:700;letter-spacing:3px;margin:1.8em 0 .5em}h4{font-size:12px;font-weight:700;letter-spacing:3px}
+a{color:var(--ink)}p,li{max-width:75ch}li{margin:.25em 0}
+code{font:14px ui-monospace,Consolas,monospace;background:var(--alt);padding:1px 5px;overflow-wrap:anywhere}pre{background:var(--alt);padding:16px;overflow:auto}pre code{padding:0}
+blockquote{margin:1em 0;padding:4px 20px;border-left:2px solid var(--ink);color:var(--pewter);font-style:italic}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--stone)}
+th{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px}
+@media (width < 700px){table{display:block;overflow-x:auto}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:24px 0}
+.card{position:relative;border:1px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:20px;font-weight:200;letter-spacing:4px}.card p{margin:0;font-size:16px}
+.card a.go{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:3px;text-decoration:none;margin-top:auto;padding-top:12px}
+.card a.go::after{content:"";position:absolute;inset:0}.card:hover{background:var(--ink);color:#fff}.card:hover a{color:#fff}
+.meta{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:2px;color:var(--shale)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.links a{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;text-decoration:none;border:1px solid var(--ink);padding:10px 16px}
+.links a:hover{background:var(--ink);color:#fff}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;margin:16px 0}.sw div{font-size:14px}.sw i{display:block;height:72px;border:1px solid var(--stone);margin-bottom:6px}
+.spec{padding:14px 0;border-bottom:1px solid var(--stone)}.spec code{background:none;padding:0;color:var(--shale);font-size:12px}
+.notice{border:1px solid #000;background:#f5f5f5;padding:14px 18px;margin:0 0 24px;font-size:16px}.notice b{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;margin-right:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin:24px 0}.gallery figure{margin:0;position:relative}.gallery img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--stone);display:block}.gallery figcaption{font-size:14px;padding-top:8px}.gallery figcaption b{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:2px;display:block}.gallery a::after{content:'';position:absolute;inset:0}.gallery i{display:inline-block;width:14px;height:14px;border:1px solid var(--stone);vertical-align:-2px;margin-right:3px}
+.cc{padding:0;gap:0}.cc .pv{min-height:250px}.cc-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}.pv{margin:0 0 8px;overflow:hidden}
+.note{font-size:15px !important;color:var(--pewter)}.card:hover .note{color:#fff}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--stone);font-size:14px;color:var(--pewter)}
+/*fs-nav:start*/
+.fs-nav{position:sticky;top:0;z-index:20;background:#000;color:#fff;font-family:"Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif}
+.fs-bar{display:flex;align-items:center;gap:8px 32px;flex-wrap:wrap;padding:14px 24px}
+.fs-home{color:#fff;text-decoration:none;font-weight:200;font-size:13px;letter-spacing:4px;text-transform:uppercase;white-space:nowrap}.fs-home span{color:#aaa}
+.fs-nav ol{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:0;padding:0}
+.fs-step{display:flex;align-items:baseline;gap:8px;color:#fff;text-decoration:none;font-weight:700;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;padding:8px 14px;border:1px solid transparent}
+.fs-step i{font-style:normal;font-weight:200;color:#aaa;letter-spacing:1px}
+.fs-step:hover{border-color:#fff}.fs-step.is-active{background:#fff;color:#000}.fs-step.is-active i{color:#4d4d4d}
+.fs-step.is-upcoming{color:#8a8a8a;cursor:default}.fs-step em{font:italic 300 13px "Saol Display",Georgia,serif;letter-spacing:0;text-transform:none}
+.fs-sub{display:flex;gap:4px 22px;overflow-x:auto;padding:10px 24px 12px;border-top:1px solid #2d2d2d;background:#111;scrollbar-width:none}
+.fs-sub a{color:#ccc;text-decoration:none;font-weight:700;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;white-space:nowrap;padding:3px 0;border-bottom:1px solid transparent}
+.fs-sub a:hover,.fs-sub a[aria-current]{color:#fff;border-bottom-color:#fff}
+.fs-nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.fs-pager{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:64px 0 0;padding-top:24px;border-top:1px solid #d8d8d8}
+.fs-pager a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#000;border:1px solid #000;padding:18px 22px;font:200 20px "Neue Helvetica","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+.fs-pager a small{font-weight:700;font-size:10px;letter-spacing:2.5px;color:#6b6b6b}.fs-pager .fs-next{text-align:right}
+.fs-pager a:hover{background:#000;color:#fff}.fs-pager a:hover small{color:#ccc}
+section[id]{scroll-margin-top:120px}
+@media (width < 700px){.fs-nav{position:static}.fs-bar{padding:12px 16px;gap:8px}.fs-step{padding:6px 8px;letter-spacing:1.5px}.fs-sub{padding:10px 16px}.fs-pager{grid-template-columns:1fr}.fs-pager .fs-next{text-align:left}}
+@media print{.fs-nav{position:static}.fs-pager{display:none}}
+/*fs-nav:end*/</style></head><body>
+<!--fs-nav:start--><header class="fs-nav"><div class="fs-bar"><a class="fs-home" href="../index.html">Four Seasons <span>· RFP redesign</span></a><nav aria-label="Project steps"><ol><li><a class="fs-step" href="../index.html"><i>01</i>Current state</a></li><li><a class="fs-step" href="baseline.html"><i>02</i>Baseline</a></li><li><a class="fs-step" href="market.html"><i>03</i>Market</a></li><li><a class="fs-step" href="index.html"><i>04</i>Direction</a></li><li><a class="fs-step" href="concept-a.html"><i>05</i>Concepts</a></li><li><a class="fs-step is-active" href="prototypes.html" aria-current="true"><i>06</i>Prototypes</a></li></ol></nav></div><nav class="fs-sub" aria-label="Prototypes"><a href="prototypes.html">Overview</a><a href="proto-a-index-plan.html" aria-current="page">A · Home plan</a></nav></header><!--fs-nav:end-->
+<main><header class="mast"><p class="eyebrow">Page plan (shape brief) · approved December 22, 2026</p><h1>Page shape: index, Concept A (Concierge)</h1></header>
+<p><strong>Thesis on this page:</strong> the homepage is a question, and every answer is built from records. The first screen is type and air: no photo, no booking bar. Photography arrives inside the answers, and each answer ends with a named team.</p>
+<p><strong>Content source:</strong> the records on <code>main--sc-studio-h6--aemxsc.aem.page</code>, not the captured page&#39;s marketing tiles. They are the demo&#39;s content model: change Sunrise Yoga from 60 to 90 min in SC Studio, and this page changes too.</p>
+<h2>Sections (in render order)</h2>
+<ol>
+<li><strong>header</strong> (system-component role <code>header</code>, from <code>_brand-extraction.json#systemComponents[kind=header]</code>)<ul>
+<li>Left: the tree mark and wordmark (<code>current/assets/logo.svg</code>).</li>
+<li>Middle: three sentence-case links (Hotels &amp; Resorts, Dining, Residences).</li>
+<li>Right: Sign in, then <strong>Check rates</strong> as the Ocean button.</li>
+<li>A skip link comes first. Sticky on scroll-up only (the anti-toolbox move already justified in direction.json: booking stays reachable).</li>
+</ul>
+</li>
+<li><strong>concierge</strong> (hero; H1)<ul>
+<li>&quot;Where would you like to wake up?&quot; in Spectral Light 64px (40px mobile), left-aligned in a 65ch column.</li>
+<li>Below it, the captured lede, then the prompt: a large Foam field in Spectral Italic with the Ask button.</li>
+<li>Then three intent chips and one plain link, &quot;All hotels and resorts&quot;. This keeps destination access in the first viewport (IA priority: search-led).</li>
+<li>No image here.</li>
+</ul>
+</li>
+<li><strong>answers</strong> (ARIA live region; H2 per answer). It holds four answer panels, all rendered in the HTML so agents and no-JS readers see every one:<ul>
+<li><strong>Default answer, the Global Wellness Journey</strong> (campaign record):<ul>
+<li>The campaign&#39;s <code>messaging</code> in the concierge voice (Spectral Italic 22px).</li>
+<li>Three property cards: Maui, Paris, Tokyo.</li>
+<li>The team hand-off.</li>
+</ul>
+</li>
+<li><strong>&quot;By the ocean&quot;</strong>: the Maui property card, then its three experience cards (Sunrise Yoga, Lomi Lomi, Outrigger Canoe), then the Maui hand-off.</li>
+<li><strong>&quot;Start the day moving&quot;</strong>: three wellness experience cards across properties (Oceanfront Sunrise Yoga, Morning Pilates, Mindful Garden Walk), then a hand-off naming each card&#39;s team.</li>
+<li><strong>&quot;A city morning&quot;</strong>: the Paris and Tokyo property cards, then the hand-off.</li>
+<li>Chips link to <code>#by-the-ocean</code> etc. The targeted panel shows, and the default hides through <code>:has(:target)</code>. This is CSS only.</li>
+</ul>
+</li>
+<li><strong>team-handoff</strong> (component inside each answer, Deep water panel)<ul>
+<li>&quot;{record.owner} can take it from here.&quot; plus a <strong>Chat with the team</strong> button (Ocean on Deep water would fail contrast, so the button is Foam with Ocean text).</li>
+<li>The team name always comes from the record&#39;s <code>owner</code> field. No staff names and no &quot;online&quot; claim.</li>
+</ul>
+</li>
+<li><strong>offer</strong> (H2)<ul>
+<li>The campaign&#39;s featured offer, <em>Wellness Journey in Wailea</em>.</li>
+<li>Image left, text right on desktop, stacked on mobile. Headline, body, <code>included[]</code> as a list, and a meta line from <code>minimumStay</code> and <code>ends</code> (&quot;3-night minimum · until June 30, 2027&quot;).</li>
+<li>The record&#39;s CTA (<strong>Check Rates</strong> → the record URL) as an Ocean button. The whole card is not one link, because it holds a list; the CTA is the action.</li>
+</ul>
+</li>
+<li><strong>how-it-works</strong> (H2)<ul>
+<li>Three short numbered lines in Spectral, as plain text, with no icons or tiles.</li>
+<li>They explain the concierge to guests in guest language, never &quot;records&quot; or &quot;AI&quot;.</li>
+</ul>
+</li>
+<li><strong>story</strong> (H2, captured)<ul>
+<li>&quot;A world that knows you by heart&quot; with the captured paragraph and <strong>Learn more</strong>, as a Spectral plate on Foam.</li>
+<li>Closes the page on the service promise that this concept amplifies.</li>
+</ul>
+</li>
+<li><strong>footer</strong> (system-component role <code>footer</code>, captured)<ul>
+<li>The four captured link groups (About, Reservations, News, More), legal links and the copyright, on Deep water.</li>
+</ul>
+</li>
+</ol>
+<h2>Layout strategy</h2>
+<ul>
+<li><strong>Container:</strong> 1200px, with 24px side padding under 700px.</li>
+<li><strong>Concierge:</strong> a single column of max 65ch, aligned left with the logo. The empty right side on desktop is intentional: the question owns the screen.</li>
+<li><strong>Answers:</strong><ul>
+<li>On ≥1024px, the concierge line sits in a 4-column rail with the cards in an 8-column grid beside it (3 cards in a row, or the property card plus 3 experience cards as 1 + 3).</li>
+<li>On &lt;1024px, everything stacks; cards are 1 column under 700px and 2 between 700 and 1023px.</li>
+</ul>
+</li>
+<li><strong>Spacing:</strong> 80px between sections (<code>--space-2xl</code>), 48px on mobile. Cards are Foam, 12px radius, with no shadow.</li>
+<li><strong>Images:</strong> 4:3 inside cards, 12px top radius, aspect ratio reserved (CLS 0), <code>loading=lazy</code> except the first answer&#39;s first card.</li>
+</ul>
+<h2>Key states</h2>
+<ul>
+<li><strong>Default:</strong> the Global Wellness Journey answer is shown.</li>
+<li><strong>Chip targeted:</strong> that answer shows and the default hides; the chip shows <code>aria-current</code>.</li>
+<li><strong>Prompt submitted (no JS):</strong> a GET to <code>#answers</code> with <code>?q=</code> scrolls to the answers. The real Brand Concierge embed (Matt Hall&#39;s tenant) replaces this in the Edge Delivery build.</li>
+<li><strong>Record without an image:</strong> the card shows a Sea mist block with the record title, never a stock photo.</li>
+</ul>
+<h2>Interaction model</h2>
+<ul>
+<li><strong>Every card is one link:</strong> the title link&#39;s <code>::after</code> stretches over the card (improvement 1).<ul>
+<li>Property cards link to the record&#39;s <code>bookingUrl</code>.</li>
+<li>Experience cards link to the record&#39;s <code>bookingUrl</code>. In the Edge Delivery build they link to the experience page.</li>
+</ul>
+</li>
+<li><strong>Chips</strong> are <code>&lt;a&gt;</code> elements with 44px minimum height. <strong>Chat with the team</strong> links to the captured <code>/mobileapp/</code> page, where Four Seasons Chat lives today; see open questions.</li>
+<li><strong>No carousels, no arrows</strong> (improvement 2).</li>
+</ul>
+<h2>Data attributes</h2>
+<ul>
+<li><code>header[data-section=&quot;header&quot;][data-intent=&quot;navigate and book&quot;][data-layout=&quot;contained&quot;]</code></li>
+<li><code>section[data-section=&quot;concierge&quot;][data-intent=&quot;ask the first question&quot;][data-layout=&quot;stack&quot;][data-interactive=&quot;form&quot;][data-media=&quot;none&quot;]</code></li>
+<li><code>section[data-section=&quot;answers&quot;][data-intent=&quot;answer from records&quot;][data-layout=&quot;side-rail&quot;][data-items=&quot;4&quot;][data-media=&quot;image&quot;][data-interactive=&quot;tabs&quot;]</code></li>
+<li><code>div[data-module=&quot;answer-card&quot;][data-fragment=&quot;record-card&quot;][data-fragment-role=&quot;reuse&quot;]</code> (each card; <code>data-fragment-source</code> is the record path)</li>
+<li><code>aside[data-module=&quot;team-handoff&quot;][data-section=&quot;team-handoff&quot;][data-intent=&quot;hand off to a person&quot;][data-layout=&quot;contained&quot;]</code></li>
+<li><code>section[data-section=&quot;offer&quot;][data-intent=&quot;drive action&quot;][data-layout=&quot;split-media&quot;][data-items=&quot;1&quot;][data-media=&quot;image&quot;]</code></li>
+<li><code>section[data-section=&quot;how-it-works&quot;][data-intent=&quot;explain mechanic&quot;][data-layout=&quot;stack&quot;][data-items=&quot;3&quot;][data-media=&quot;none&quot;]</code></li>
+<li><code>section[data-section=&quot;story&quot;][data-intent=&quot;build trust&quot;][data-layout=&quot;contained&quot;][data-media=&quot;none&quot;]</code></li>
+<li><code>footer[data-section=&quot;footer&quot;][data-intent=&quot;navigate&quot;][data-layout=&quot;grid&quot;][data-items=&quot;4&quot;]</code></li>
+<li><code>body[data-template=&quot;landing&quot;]</code></li>
+</ul>
+<h2>Agent-readable layer (improvement 4)</h2>
+<ul>
+<li><strong>JSON-LD:</strong><ul>
+<li><code>WebSite</code> and <code>Organization</code> (name, url, logo).</li>
+<li>An <code>ItemList</code> of the three properties as <code>Resort</code> (Maui) and <code>Hotel</code> (Paris, Tokyo), with name, description, image, address locality and country, and url, all from the records.</li>
+<li><code>Offer</code> for <em>Wellness Journey in Wailea</em> (name, description, url, <code>validThrough</code> 2027-06-30).</li>
+<li>Each experience as <code>TouristTrip</code>, with <code>duration</code> from <code>durationMinutes</code> (ISO 8601, e.g. <code>PT60M</code>).</li>
+</ul>
+</li>
+<li><code>&lt;link rel=&quot;alternate&quot; type=&quot;text/markdown&quot;&gt;</code> points at the page <code>.md</code>. <code>llms.txt</code> is site-level and is written with the Edge Delivery build, not in this file.</li>
+<li><strong>Headings:</strong> one H1, an H2 per section and per answer, H3 for card titles. All content is in the HTML; none is injected by script.</li>
+</ul>
+<h2>Performance budget (improvement 5)</h2>
+<ul>
+<li><strong>LCP:</strong> the H1 text (type-only first screen), with the Spectral 300 woff2 preloaded.</li>
+<li><strong>Fonts:</strong> Spectral 300 / 300i / 400 and Hanken Grotesk, self-hosted from <code>prototypes/assets/fonts/</code> with <code>font-display: swap</code>.</li>
+<li><strong>Scripts:</strong> none, except the ≤10-line nav script if Phase 2.7 applies the mobile menu.</li>
+<li><strong>Images:</strong> record images from aem.page at <code>?width=750&amp;format=webply&amp;optimize=medium</code> (and <code>width=1500</code> for 2x), lazy below the fold.</li>
+<li><strong>Target:</strong> Lighthouse 95+ on mobile.</li>
+</ul>
+<h2>New copy for you to approve (goes into direction.md § Pages in scope once approved)</h2>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Copy</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prompt placeholder</td>
+<td>&quot;Somewhere warm, with a quiet morning…&quot;</td>
+</tr>
+<tr>
+<td>Prompt button</td>
+<td>&quot;Ask&quot;</td>
+</tr>
+<tr>
+<td>Chips</td>
+<td>&quot;By the ocean&quot; · &quot;Start the day moving&quot; · &quot;A city morning&quot;</td>
+</tr>
+<tr>
+<td>Hand-off</td>
+<td>&quot;{owner} can take it from here.&quot; · button &quot;Chat with the team&quot;</td>
+</tr>
+<tr>
+<td>How it works, H2</td>
+<td>&quot;How it works&quot;</td>
+</tr>
+<tr>
+<td>How it works, 1</td>
+<td>&quot;Ask in your own words.&quot;</td>
+</tr>
+<tr>
+<td>How it works, 2</td>
+<td>&quot;See the places and moments that fit, from each hotel&#39;s own team.&quot;</td>
+</tr>
+<tr>
+<td>How it works, 3</td>
+<td>&quot;A person at the hotel takes it from there, on Four Seasons Chat.&quot;</td>
+</tr>
+</tbody></table>
+<p>Everything else is captured or comes from records (see voice classification). Case changes (CHECK RATES → Check rates) are rewrites authorised by the rebrand&#39;s sentence-case rule.</p>
+<h2>Unsourced content (placeholder list)</h2>
+<p>(none). Every value comes from the records, the captured page or the approved copy above. Prices are not shown: the records carry none, and the design does not demand them.</p>
+<h2>Open questions for craft</h2>
+<ul>
+<li><strong>Chat target:</strong> the captured <code>/mobileapp/</code> page or the property <code>bookingUrl</code>? Default: <code>/mobileapp/</code>, since that page describes chat with a person. The Edge Delivery build swaps in the Brand Concierge hand-off.</li>
+<li><strong>Offer card text:</strong> Spectral 32px headline, body at 19px.</li>
+</ul>
+<pre><code class="language-yaml">_provenance:
+  capturedSourceLineage:
+    - { section: header, source: &quot;site-wide system-component (_brand-extraction.json#systemComponents[kind=header]; labels from pages/index.json#ctas)&quot; }
+    - { section: concierge, source: &quot;direction-authorized new: direction.md Variants A (the question as the whole first screen, market gap 1); lede from _brand-extraction.json#voice.firstParagraph&quot; }
+    - { section: answers, source: &quot;consolidates captured Featured Properties carousel (pages/index.json headings h2 &#39;Featured Properties&#39;) into record-driven answers; records listed in readArtifacts&quot; }
+    - { section: team-handoff, source: &quot;captured Four Seasons Chat box (pages/index.json + pages/mobileapp.json &#39;Chat box&#39;), promoted from a floating widget to an inline panel; team names from record.owner&quot; }
+    - { section: offer, source: &quot;record /offers/maui-wellness (campaign featuredOffers); replaces captured hero CTA box tiles&quot; }
+    - { section: how-it-works, source: &quot;direction-authorized new: candidates/A/design/DESIGN.md § Layout (Home: How it works)&quot; }
+    - { section: story, source: &quot;captured h2 &#39;The Four Seasons story&#39; block: &#39;A World That Knows You by Heart&#39; + paragraph + Learn More (pages/index.json body)&quot; }
+    - { section: footer, source: &quot;site-wide system-component (_brand-extraction.json#systemComponents[kind=footer])&quot; }
+  antiTemplatePass:
+    - pattern: hero composition
+      defaultReflex: &quot;full-bleed photo + centred wordmark + booking bar (captured; 9/10 of the market scan)&quot;
+      alternatives: [&quot;question-only first screen with prompt&quot;, &quot;split: question left, photo right&quot;, &quot;photo hero with prompt overlaid (Ask Bonvoy style)&quot;]
+      picked: &quot;question-only first screen with prompt&quot;
+      rationale: &quot;DESIGN.md named rule &#39;Photography lives in answers&#39;; market gap 1; the photo-overlay option is the category template&quot;
+      reference: &quot;research/market-scan.md (Ask Bonvoy, Explora &#39;Talk to an Ambassador&#39;)&quot;
+    - pattern: property cards
+      defaultReflex: &quot;arrow carousel, 3-4 visible (captured Featured Properties)&quot;
+      alternatives: [&quot;answer rail + 3-card grid, whole-card links&quot;, &quot;ledger list of names&quot;, &quot;scroll-snap row&quot;]
+      picked: &quot;answer rail + 3-card grid&quot;
+      rationale: &quot;each answer returns 1-4 records; a grid shows them all (improvement 2); the rail carries the concierge&#39;s voice&quot;
+    - pattern: booking bar
+      defaultReflex: &quot;dates + guests bar in the hero (captured)&quot;
+      alternatives: [&quot;Check rates in header + offer CTA&quot;, &quot;sticky bottom bar on mobile&quot;, &quot;inline bar after the first answer&quot;]
+      picked: &quot;Check rates in header + offer CTA&quot;
+      rationale: &quot;booking stays one tap away (IA priority commercial-conversion, movable) without taking the question&#39;s screen&quot;
+    - pattern: chat entry
+      defaultReflex: &quot;floating chat bubble bottom-right (captured &#39;Chat box&#39;)&quot;
+      alternatives: [&quot;inline team hand-off panel per answer&quot;, &quot;header link&quot;, &quot;bubble with avatar&quot;]
+      picked: &quot;inline team hand-off panel per answer&quot;
+      rationale: &quot;PRODUCT.md anti-reference: chatbot clichés; the hand-off names the record&#39;s team&quot;
+    - pattern: closing CTA band
+      defaultReflex: &quot;image + text &#39;story&#39; band with Learn More (captured)&quot;
+      alternatives: [&quot;Spectral type plate on Foam&quot;, &quot;image/text split&quot;, &quot;drop it&quot;]
+      picked: &quot;Spectral type plate on Foam&quot;
+      rationale: &quot;keeps photography inside answers; the captured copy is the service promise this concept amplifies&quot;
+  substrateTransitions:
+    default: &quot;Sea mist (--bg)&quot;
+    exceptions:
+      - { section: team-handoff, substrate: &quot;Deep water&quot;, purpose: &quot;marks the moment a person takes over&quot; }
+      - { section: footer, substrate: &quot;Deep water&quot;, purpose: &quot;closes the page; same substrate as the hand-off so the dark surface always means &#39;people&#39;&quot; }
+    note: &quot;Foam cards and the story plate are surfaces on the ground, not substrate changes&quot;
+  voiceClassification:
+    - { section: header, classification: captured-verbatim, source: &quot;pages/index.json#ctas (case rewritten to sentence case: direction-authorized rewrite)&quot; }
+    - { section: concierge, classification: direction-authorized rewrite, copy: &quot;Where would you like to wake up?&quot;, source: &quot;direction.md Variants A; DESIGN.md Overview&quot; }
+    - { section: concierge, classification: captured-verbatim, copy: &quot;Whether staying for business or leisure, discover our most inspiring properties all around the world.&quot;, source: &quot;_brand-extraction.json#voice.firstParagraph&quot; }
+    - { section: concierge, classification: direction-authorized rewrite, copy: &quot;placeholder, Ask, chips&quot;, source: &quot;this brief&#39;s approved-copy table → direction.md § Pages in scope&quot; }
+    - { section: answers, classification: captured-verbatim, source: &quot;records (campaign.messaging, property.summary, experience.summary/schedule/durationMinutes)&quot; }
+    - { section: team-handoff, classification: direction-authorized rewrite, copy: &quot;{owner} can take it from here. / Chat with the team&quot;, source: &quot;approved-copy table; owner from records&quot; }
+    - { section: offer, classification: captured-verbatim, source: &quot;record /offers/maui-wellness&quot; }
+    - { section: how-it-works, classification: direction-authorized rewrite, source: &quot;approved-copy table&quot; }
+    - { section: story, classification: captured-verbatim, source: &quot;pages/index.json body (&#39;A World That Knows You by Heart&#39;); case rewritten&quot; }
+    - { section: footer, classification: captured-verbatim, source: &quot;_brand-extraction.json#systemComponents[kind=footer]&quot; }
+  signatureElements: []
+  signatureNote: &quot;homepage hero is a still (_brand-extraction.json#voice.heroMedium: video only on property pages); no site-wide motif survives the rebrand (uppercase labels lifted by direction.md Movements)&quot;
+  compositionDelta_vs_B:
+    - &quot;first screen: a question and a form vs B&#39;s Caslon cover line over four passion colour panels&quot;
+    - &quot;answers in a voice rail + card grid vs B&#39;s magazine grid of passion panels and experience cards&quot;
+    - &quot;wayfinding by asking (chips are intents) vs wayfinding by colour (passions)&quot;
+  compositionDelta_vs_C:
+    - &quot;type-only first screen on Sea mist vs C&#39;s full-bleed property film on Basalt&quot;
+    - &quot;one scrolling answer surface vs C&#39;s chaptered place-first scroll&quot;
+    - &quot;static vs the arrival motion register&quot;
+  unsourcedContent: []
+</code></pre>
+
+<!--fs-pager:start--><nav class="fs-pager" aria-label="Previous and next"><a class="fs-prev" href="prototypes.html"><small>← Previous · 06 Prototypes</small>Overview</a><span></span></nav><!--fs-pager:end-->
+<footer>Generated from <code>redesign/stardust/</code> on branch <code>redesign-stardust</code> of AEMXSC/fourseasons-sc · Stardust 1.1.5 · 2026-12-23. Demo material for the Four Seasons CMS RFP; not a live Four Seasons property.</footer>
+</main></body></html>

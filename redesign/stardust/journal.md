@@ -41,3 +41,11 @@
 - B tokens: display Libre Caslon Display (400, roman cover lines), text Libre Caslon Text (body, 24px titles, italic deck), ui Jost (uppercase kickers, labels, chips). Validator 0 errors. direction.md § Amendments and direction.json divergence_justifications updated.
 - Docs: Bricolage/Source Serif woff2 replaced by Caslon/Jost in docs/assets/fonts/oss; site rebuilt. Sample copy fixed to record values (Sunrise Yoga 60 min).
 - Next: `prototype index` for A (shape brief in progress).
+
+## 2026-12-22 · prototype · index, Concept A (Concierge)
+- Shape brief stardust/prototypes/index-A-shape.md approved ("yes build it"); new copy recorded in direction.md § Authorised copy: Concept A.
+- Rendered stardust/prototypes/index-A-proposed.html (+ index-A-proposed.md for agents) from the SC records by a generator (stardust/.work/prototype/build-index-A.mjs, --live refreshes records), under impeccable new-work, code-led, seed pinned by the approved brief. Named deviation: the proposed HTML is generated from records by script rather than hand-authored, so an SC Studio edit (Sunrise Yoga 60→90) re-renders it.
+- Gates: :root verbatim; data-* on every section; 1 h1, no skipped levels; whole-card 22/22; CSS-only answers switch (:target + :has); mobile-first lint clean; 360–1920 no overflow, nav 16px/24px gap; detector clean; Lighthouse mobile and desktop 100/100/100/100, agentic browsing 100 (LCP 1.0 s / 0.3 s, CLS 0).
+- Finish review ran inline (no subagent): fix (card titles split "George / V") → ship.
+- Open: record images carry ~240 KB metadata each (strip for EDS); "Check Rates" on the offer is the record label verbatim; chat links to /mobileapp/ until Brand Concierge.
+- Next: maui, then the Sunrise Yoga detail and the app screen for A; then B and C.

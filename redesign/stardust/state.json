@@ -1,7 +1,7 @@
 {
   "_provenance": {
-    "writtenBy": "stardust:direct",
-    "writtenAt": "2026-12-23T04:48:32Z",
+    "writtenBy": "stardust:prototype",
+    "writtenAt": "2026-12-23T05:28:08Z",
     "stardustVersion": "1.1.5"
   },
   "site": {
@@ -46,7 +46,7 @@
       "url": "https://www.fourseasons.com/",
       "title": "Four Seasons Hotels and Resorts | Luxury Hotels | Four Seasons",
       "type": "landing",
-      "status": "directed",
+      "status": "prototyped",
       "history": [
         {
           "status": "extracted",
@@ -59,12 +59,16 @@
         {
           "status": "directed",
           "at": "2026-12-23T04:48:32Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-23T05:28:08Z"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/index.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/index-A-proposed.html",
       "migratedPath": null
     },
     {

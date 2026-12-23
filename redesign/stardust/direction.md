@@ -104,6 +104,8 @@ From `stardust/research/market-scan.md`: 10 homepages captured live, plus trade 
 
 ## Named deviation
 
+- **Record-generated prototypes (2026-12-22).** Prototype HTML for Concept A is produced by a generator (stardust/.work/prototype/build-index-A.mjs) that reads the SC records and writes the page and its markdown alternate, under impeccable new-work. Reason: the demo's hero moment is an SC Studio edit (Sunrise Yoga 60→90 min) showing on every surface; a generator re-renders on --live without hand edits. Craft decisions live in the generator's CSS and markup; contract gates run on its output.
+
 Unchanged: three UX theses on a reimagined IA, with no same-IA variant (see History).
 
 ## Command sequence (proposed)
@@ -121,6 +123,15 @@ Unchanged: three UX theses on a reimagined IA, with no same-IA variant (see Hist
 ## Pages in scope
 
 `index`, `maui`, `maui-experiences` (rendered as the Oceanfront Sunrise Yoga detail) and `mobileapp`. No pages were prototyped yet, so none are marked stale.
+
+### Authorised copy: Concept A, index (user-approved 2026-12-22, "yes build it")
+
+- Prompt placeholder: "Somewhere warm, with a quiet morning…"
+- Prompt button: "Ask"
+- Chips: "By the ocean" · "Start the day moving" · "A city morning"
+- Hand-off: "{owner} can take it from here." · button "Chat with the team" ({owner} from the record)
+- How it works (H2 "How it works"): "Ask in your own words." · "See the places and moments that fit, from each hotel's own team." · "A person at the hotel takes it from there, on Four Seasons Chat."
+- Case rewrites to sentence case on captured labels (e.g. CHECK RATES → Check rates, A World That Knows You by Heart → A world that knows you by heart).
 
 ---
 

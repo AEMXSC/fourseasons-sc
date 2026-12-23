@@ -16,3 +16,5 @@
 {"ts":"2026-12-23T02:37:59Z","skill":"stardust:extract","phase":"state-and-report","event":"end","detail":"7 extracted, 1 redirect"}
 {"ts":"2026-12-23T03:56:43Z","skill":"stardust:direct","phase":"reason","event":"end","detail":"3 candidates A/B/C written; validator 0 errors"}
 {"ts":"2026-12-23T04:48:32Z","skill":"stardust:direct","phase":"reason","event":"end","detail":"re-direct rebrand: A/B/C distinct systems; validator 0 errors"}
+{"ts":"2026-12-23T05:07:37Z","skill":"stardust:prototype","phase":"plan","event":"end","detail":"index-A-shape.md written; awaiting user confirmation"}
+{"ts":"2026-12-23T05:28:08Z","skill":"stardust:prototype","phase":"render","event":"end","detail":"index variant A rendered; LH mobile/desktop 100x4 + agentic 100; mobile-first lint clean; whole-card 22/22"}
