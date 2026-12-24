@@ -28,6 +28,33 @@ published content. The hero moment: one experience record (Oceanfront Sunrise Yo
 - Record images are demo stand-ins made with ew-image-studio (Gemini), stored on the site under `/media/fs/`; in the demo the Bynder picker replaces them. A record without an image shows a plain placeholder.
 - Property pages add a gallery of the property's and its experiences' images; offer pages list their experiences as cards; experience pages list the other experiences at the same hotel.
 
+## Journeys (Concept B) on `aemxsc/fourseasons`
+
+A React front end standing in for Four Seasons' own TypeScript/React site, on the same records as
+the EDS site (`AEMXSC/fourseasons-eds`), with a different design and structure: the EDS site is
+place-first (Design C), Journeys is passion-first (Design B). The CMS stores structured content; each
+front end decides its templates.
+
+| URL | Shows |
+|---|---|
+| `/journeys` | "What do you want to feel?": five passion panels, the campaign as a journey, its offer, the destinations |
+| `/journeys/passions/{wellness,adventure,culinary,culture,leisure}` | one passion across every property, grouped by destination |
+| `/journeys{record path}` | a record's page by its model: `/journeys/properties/maui`, `/journeys/experiences/maui-sunrise-yoga`, `/journeys/restaurants/maui-ferraros`, offers, campaigns |
+| `/journeys/app{record path}` | the guest app's stay screen for a property, or for the property of an experience, restaurant or offer (highlighted) |
+
+- Published content (aem.live) by default; `?tier=preview` reads aem.page, and links keep it.
+- Passions are the records' categories: an experience's `category`; Culinary is the restaurants plus
+  the dining experience. Colours: Sea glass, Dusk, Saffron, Lacquer (`#8B2F3A`, new for Culture) and
+  Lagoon (Leisure; it was Family's, and the records have no Family category).
+- Lists come from the site's `records-index.json`; every card reads its record server-side
+  (`src/lib/journeys/data.ts`), JSON-LD is rendered on the server (`src/lib/journeys/ld.ts`).
+- Editors: framed by SC Studio it applies Studio's drafts; framed by Experience Workspace Live
+  Preview it loads the preview SDK (da.live, falling back to the `sclive--da-nx` branch until da-nx
+  #1174 ships), applies each record and enables click-to-select (`src/components/journeys/LiveRecords.tsx`).
+  Fields carry both editors' marks (`data-sc-path`/`data-sc-pointer` and `data-content-path`/`data-aue-*`).
+- Its own root layout (`src/app/(journeys)`), so fourseasons.com's stylesheets in `src/app/(classic)`
+  don't load here. Fonts: Libre Caslon Display and Text, Jost (OFL), in `public/journeys/fonts`.
+
 ## How it works
 
 - `src/lib/load.ts` reads `<path>.json` from aem.page (`tier=preview`) or aem.live server-side, and
