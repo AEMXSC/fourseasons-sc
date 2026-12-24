@@ -42,3 +42,18 @@ export function relatedOf(rows: IndexRow[], self: string, ownProperty: string, n
   }
   return picked;
 }
+
+/**
+ * Short labels for destination chips: the city, and where two destinations share a city, the
+ * city plus the area from the name ("Four Seasons Hotel Tokyo at Otemachi" → "Tokyo · Otemachi").
+ */
+export function placeLabels(places: { city: string; name: string; fallback: string }[]): string[] {
+  const seen = new Map<string, number>();
+  for (const p of places) if (p.city) seen.set(p.city, (seen.get(p.city) ?? 0) + 1);
+  return places.map(({ city, name, fallback }) => {
+    if (!city) return name || fallback;
+    if ((seen.get(city) ?? 0) < 2) return city;
+    const area = name.match(/\bat\s+(.+)$/)?.[1]?.trim();
+    return area ? `${city} · ${area}` : name || city;
+  });
+}

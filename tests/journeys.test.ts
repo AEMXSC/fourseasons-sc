@@ -6,7 +6,7 @@ import {
 import {
   fieldMarks, formatPrice, hrefOf, rendition, toExperienceB, toRestaurant,
 } from '../src/lib/journeys/model.ts';
-import { byProperty, featureOf, relatedOf } from '../src/lib/journeys/pick.ts';
+import { byProperty, featureOf, placeLabels, relatedOf } from '../src/lib/journeys/pick.ts';
 
 const row = (path: string, schema: string, property: string, category = ''): IndexRow => ({
   path, page: '', schema, title: '', property, category, city: '',
@@ -85,4 +85,13 @@ test('related records travel across destinations before repeating one', () => {
   assert.deepEqual(relatedOf(rows, '/e/self', '/p/maui', 3), ['/e/p1', '/e/t1', '/e/m2']);
   assert.equal(relatedOf(rows, '/e/self', '/p/maui').includes('/e/self'), false);
   assert.deepEqual(byProperty(rows, ['/p/tokyo', '/p/rome', '/p/paris']).map((g) => [g.property, g.items.length]), [['/p/tokyo', 1], ['/p/paris', 2]]);
+});
+
+test("destination chips add the area only when two destinations share a city", () => {
+  assert.deepEqual(placeLabels([
+    { city: "Tokyo", name: "Four Seasons Hotel Tokyo at Otemachi", fallback: "tokyo" },
+    { city: "Paris", name: "Four Seasons Hotel George V, Paris", fallback: "paris" },
+    { city: "Tokyo", name: "Four Seasons Hotel Tokyo at Marunouchi", fallback: "marunouchi" },
+    { city: "", name: "", fallback: "kyoto" },
+  ]), ["Tokyo · Otemachi", "Paris", "Tokyo · Marunouchi", "kyoto"]);
 });

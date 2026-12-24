@@ -6,6 +6,7 @@
  */
 import { passionById } from '@/lib/journeys/passions';
 import { fieldMarks, hrefOf, passionHref, recordMarks, toPropertyB } from '@/lib/journeys/model';
+import { placeLabels } from '@/lib/journeys/pick';
 import { PassionCard } from './Cards';
 import { Breadcrumb, CHAT_URL, Footer, Header, passionStyle } from './Chrome';
 import { useRecords, useWhere } from './LiveRecords';
@@ -19,6 +20,10 @@ export default function PassionView({ passion, count, groups }: { passion: strin
   const { tier, base } = useWhere();
   const p = passionById(passion);
   if (!p) return null;
+  const labels = placeLabels(groups.map((g) => {
+    const prop = toPropertyB(graph[g.property]?.data, base);
+    return { city: prop.city, name: prop.name, fallback: anchor(g.property) };
+  }));
   return (
     <>
       <Header tier={tier} active={p.id} />
@@ -35,8 +40,8 @@ export default function PassionView({ passion, count, groups }: { passion: strin
         <section className="exps" aria-label={`${p.name} by destination`} style={passionStyle(p.color)}>
           <div className="wrap">
             <ul className="chips" aria-label="Destinations">
-              {groups.map((g) => (
-                <li key={g.property}><a className="chip" href={`#${anchor(g.property)}`}>{toPropertyB(graph[g.property]?.data, base).city || anchor(g.property)}</a></li>
+              {groups.map((g, i) => (
+                <li key={g.property}><a className="chip" href={`#${anchor(g.property)}`}>{labels[i]}</a></li>
               ))}
             </ul>
             {groups.map((g) => {
